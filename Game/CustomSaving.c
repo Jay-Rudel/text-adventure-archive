@@ -34,7 +34,25 @@ void CreateContentHolders(){
     fputs("Name\t|\tType\t|\tHealth\t|\tasdfa\t|\ttemp\n", file);
     fclose(file);
 
+    FILE *file = fopen(fileWeapons, "w");
+    fputs("Name\t|\tType\t|\tHealth\t|\tasdfa\t|\ttemp\n", file);
+    fclose(file);
 
+    FILE *file = fopen(fileBosses, "w");
+    fputs("Name\t|\tType\t|\tHealth\t|\tasdfa\t|\ttemp\n", file);
+    fclose(file);
+
+    FILE *file = fopen(fileLow, "w");
+    fputs("Name\t|\tType\t|\tHealth\t|\tasdfa\t|\ttemp\n", file);
+    fclose(file);
+
+    FILE *file = fopen(fileMid, "w");
+    fputs("Name\t|\tType\t|\tHealth\t|\tasdfa\t|\ttemp\n", file);
+    fclose(file);
+
+    FILE *file = fopen(fileHigh, "w");
+    fputs("Name\t|\tType\t|\tHealth\t|\tasdfa\t|\ttemp\n", file);
+    fclose(file);
 }
 
 int main(){
