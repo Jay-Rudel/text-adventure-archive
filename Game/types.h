@@ -7,10 +7,15 @@ struct player {
     bool isAlive;
     bool canRest;
     char typeClass[30];
-    int hp;
+    int currentHP;
+    int MAXHP;
     int currentDamage;
     int numHealthPotions;
+
     int mana;
+    int spellSlots;
+
+    double damageResistance;
 
 };
 typedef struct player Player;
@@ -21,7 +26,8 @@ struct enemy {
     char monsterType[30];
     int hp;
     int damage;
-
+    double damageResistance;
+    char weakness[30]; //Fire, Water, 
 };
 typedef struct enemy Enemy;
 

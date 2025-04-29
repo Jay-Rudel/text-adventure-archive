@@ -11,3 +11,33 @@ void airEnemy(Enemy *newEnemy){
 void groundEnemy(Enemy *newEnemy){
 
 }
+
+void bosses(Enemy *newEnemy){
+    int randomNumber;
+    
+    if(randomNumber == 1){
+        strcpy(newEnemy->monsterName, "Frost Lich");
+        strcpy(newEnemy->monsterType, "Boss");
+    }
+    else if(randomNumber == 2){
+        strcpy(newEnemy->monsterName, "Dark Lich");
+        strcpy(newEnemy->monsterType, "Boss");
+    }
+    else if(randomNumber == 3){
+        strcpy(newEnemy->monsterName, "Dragon");
+        strcpy(newEnemy->monsterType, "Boss");
+    }
+    else if(randomNumber == 4){
+        strcpy(newEnemy->monsterName, "Naga");
+        strcpy(newEnemy->monsterType, "Boss");
+    }
+    else{
+        strcpy(newEnemy->monsterName, "Necromancer");
+        strcpy(newEnemy->monsterType, "Boss");
+    }
+
+    newEnemy->damage = 25;
+    newEnemy->hp = 500;
+    newEnemy->isAlive = true;
+    newEnemy->damageResistance = 0.3; // 30% damage Resist. If hit for 100 only 70 actually gets applied;
+} 
