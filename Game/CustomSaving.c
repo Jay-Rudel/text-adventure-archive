@@ -10,29 +10,31 @@ void SaveToFile(int type){
 void LoadFromFile(int type){
 
 }
-
-void CreateContentHolders(){
+void createFolders(){
     const char *hostFolder = "Custom-Content";
     const char *mobs = "Custom-Content/Custom-Mobs";
     const char *armor = "Custom-Content/Custom-Equipment";
 
-    if (mkdir(hostFolder, 0755) == 0 || mkdir(mobs, 0755) == 0 || mkdir(armor, 0755) == 0) {
-        printf("Directory created successfully.\n");
-    } else {
-        perror("Error creating directory");
-    }
+    mkdir(hostFolder, 0755);
+    mkdir(mobs, 0755);
+    mkdir(armor, 0755);
+}
+void CreateContentHolders(){
+    createFolders();
 
     //Creating files
-    char *fileArmor = "Custom-Armor.txt";
-    char *fileWeapons = "Custom-Weapons.txt";
-    char *fileBosses = "Custom-Bosses.txt";
-    char *fileLow = "Custom-LowTier-Enemies.txt";
-    char *fileMid = "Custom-MidTier-Enemies.txt";
-    char *fileHigh = "Custom-HighTier-Enemies.txt";
+    char *fileArmor = "Custom-Content/Custom-Equipment/Custom-Armor.txt";
+    char *fileWeapons = "Custom-Content/Custom-Equipment/Custom-Weapons.txt";
+    char *fileBosses = "Custom-Content/Custom-Mobs/Custom-Bosses.txt";
+    char *fileLow = "Custom-Content/Custom-Mobs/Custom-LowTier-Enemies.txt";
+    char *fileMid = "Custom-Content/Custom-Mobs/Custom-MidTier-Enemies.txt";
+    char *fileHigh = "Custom-Content/Custom-Mobs/Custom-HighTier-Enemies.txt";
 
     FILE *file = fopen(fileArmor, "w");
-    fputs("Name | tests | lasts | asdfa | temp\n", file);
+    fputs("Name\t|\tType\t|\tHealth\t|\tasdfa\t|\ttemp\n", file);
     fclose(file);
+
+
 }
 
 int main(){
