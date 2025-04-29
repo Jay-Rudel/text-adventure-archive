@@ -1,18 +1,30 @@
 #include "types.h"
 
-void waterEnemy(Enemy *newEnemy){
+/**
+ * choice: if 0 then it will randomize
+ */
+void LowTier(Enemy *newEnemy, int choice){
 
 }
 
-void airEnemy(Enemy *newEnemy){
+/**
+ * choice: if 0 then it will randomize
+ */
+void MidTier(Enemy *newEnemy, int choice){
 
 }
 
-void groundEnemy(Enemy *newEnemy){
+/**
+ * choice: if 0 then it will randomize
+ */
+void HighTier(Enemy *newEnemy, int choice){
 
 }
 
-void bosses(Enemy *newEnemy){
+/**
+ * choice: if 0 then it will randomize
+ */
+void bosses(Enemy *newEnemy, int choice){
     int randomNumber;
     
     if(randomNumber == 1){
