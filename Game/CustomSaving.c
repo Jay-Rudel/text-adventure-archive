@@ -23,7 +23,7 @@ void CreateContentHolders(){
     createFolders();
 
     //Creating files
-    char *fileArmor = "Custom-Content/Custom-Equipment/Custom-Armor.txt";
+    char *fileArmor = "Custom-Content/Custom-Equipment/Custom-Armor.csv";
     char *fileWeapons = "Custom-Content/Custom-Equipment/Custom-Weapons.txt";
     char *fileBosses = "Custom-Content/Custom-Mobs/Custom-Bosses.txt";
     char *fileLow = "Custom-Content/Custom-Mobs/Custom-LowTier-Enemies.txt";
