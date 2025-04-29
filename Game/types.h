@@ -15,10 +15,39 @@ struct player {
     int mana;
     int spellSlots;
 
+    Armor armorSet;
     double damageResistance;
 
 };
 typedef struct player Player;
+
+struct armor {
+    typeHelm helm;
+    typeChest chest;
+    typeLegs legs;
+    typeBoots boots;
+};
+typedef struct armor Armor;
+
+struct helment {
+    
+};
+typedef struct helment typeHelm;
+
+struct chest {
+
+};
+typedef struct chest typeChest;
+
+struct legging {
+
+};
+typedef struct legging typeLegs;
+
+struct boots {
+
+};
+typedef struct boots typeBoots;
 
 struct enemy {
     bool isAlive;
