@@ -4,8 +4,9 @@
 #define __types_H
 
 struct player {
-    bool alive;
-    char[30] typeClass;
+    bool isAlive;
+    bool canRest;
+    char typeClass[30];
     int hp;
     int currentDamage;
     int numHealthPotions;
@@ -15,12 +16,11 @@ struct player {
 typedef struct player Player;
 
 struct enemy {
-    bool alive;
-    char[30] monsterName;
-    char[30] monsterType;
+    bool isAlive;
+    char monsterName[30];
+    char monsterType[30];
     int hp;
     int damage;
-    
 
 };
 typedef struct enemy Enemy;
