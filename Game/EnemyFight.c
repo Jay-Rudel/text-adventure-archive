@@ -10,6 +10,7 @@ void enemyFight(Enemy *enemy){
 
     printf("You have encountered a %s. Good luck in your fight.", enemy->monsterName);
     while(enemy->isAlive == true){
+        choice = "";
         printf("Your enemy has %d health remaining. What would you like to do? (fight, run, heal)", enemy->hp);
         fgets();
         

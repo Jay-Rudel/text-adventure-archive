@@ -78,6 +78,18 @@ struct armor {
 };
 typedef struct armor Armor;
 
+struct likiness{
+    int king; // Do you want to lose your head?
+    int goodsMerchants; // make things cheaper? or more expensive
+    int Smithie; // make things cheaper? or more expensive
+    
+    int narrator; // Dont be mean to the narrator
+
+    double chanceOfPosSpread; // Chance of positive spread
+    double chanceOfNegSpread; // Chance of negative spread
+};
+typedef struct likiness Friendly;
+
 struct player {
     bool isAlive;
     bool canRest;
@@ -85,6 +97,7 @@ struct player {
     int currentHP;
     int MAXHP; // Can be modified based on equipement armor
     int numHealthPotions;
+    int currentGold;
 
     int mana;
     int spellSlots;
@@ -92,6 +105,8 @@ struct player {
     Armor armorSet;
     double OverallDamageResistance; //Total Damage Resistance of all armor
     Weapon usingWeapon;
+
+    Friendly friendly; // How friendly you are to other people
 };
 typedef struct player Player;
 
