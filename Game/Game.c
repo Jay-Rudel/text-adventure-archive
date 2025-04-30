@@ -65,7 +65,7 @@ int main(){
     // Set random town(s)
 
     setHomeLocation(playArea, gameSize);
-    //setRandomCastles(playArea, gameSize);
-    //setRandomTowns(playArea, gameSize);
+    setRandomCastles(playArea, gameSize);
+    setRandomTowns(playArea, gameSize);
     printGameField(playArea, gameSize);
 }
