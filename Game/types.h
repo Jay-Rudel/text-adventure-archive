@@ -8,18 +8,24 @@ struct player {
     bool canRest;
     char typeClass[30];
     int currentHP;
-    int MAXHP;
-    int currentDamage;
+    int MAXHP; // Can be modified based on equipement armor
     int numHealthPotions;
 
     int mana;
     int spellSlots;
 
     Armor armorSet;
-    double damageResistance;
-
+    double OverallDamageResistance; //Total Damage Resistance of all armor
+    Weapon usingWeapon;
 };
 typedef struct player Player;
+
+struct weapon {
+    char name[30];
+    int damage;
+    double bonusDamage;
+};
+typedef struct weapon Weapon;
 
 struct armor {
     typeHelm helm;
@@ -30,22 +36,38 @@ struct armor {
 typedef struct armor Armor;
 
 struct helment {
-    
+    char helmName[30];
+    int increaseHealth;
+    double totalDamageResist;
+    int increaseMana; //Can have this
+    int increaseDamage; //can have this
 };
 typedef struct helment typeHelm;
 
 struct chest {
-
+    char chestName[30];
+    int increaseHealth;
+    double totalDamageResist;
+    int increaseMana; //Can have this
+    int increaseDamage; //can have this
 };
 typedef struct chest typeChest;
 
 struct legging {
-
+    char leggingName[30];
+    int increaseHealth;
+    double totalDamageResist;
+    int increaseMana; //Can have this
+    int increaseDamage; //can have this
 };
 typedef struct legging typeLegs;
 
 struct boots {
-
+    char bootName[30];
+    int increaseHealth;
+    double totalDamageResist;
+    int increaseMana; //Can have this
+    int increaseDamage; //can have this
 };
 typedef struct boots typeBoots;
 
@@ -59,6 +81,5 @@ struct enemy {
     char weakness[30]; //Fire, Water, 
 };
 typedef struct enemy Enemy;
-
 
 #endif
