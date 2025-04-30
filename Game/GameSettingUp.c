@@ -32,11 +32,24 @@ void setRandomCastles(PlayGrid **homeGrid, int gameSize){
     if(gameSize == 1){ // 1 by 1 grid
         printf("PlayGrid is too small to be able to add more items. No more space for a Castle.\n");
     }
-    else if(gameSize == 2){
-
-    }
     else{
+        int CastlesToPlace;
+    
+        if(1.0 > (gameSize * gameSize) / 60){
+            CastlesToPlace = 1;
+        }
+        else{
+            CastlesToPlace =  (gameSize * gameSize) / 60;
+        }
 
+        while(CastlesToPlace > 0){
+            int rand1 = rand() % gameSize;
+            int rand2 = rand() % gameSize;
+            if(!homeGrid[rand1][rand2].currentLocation){
+                homeGrid[rand1][rand2].isCastle = true;
+                CastlesToPlace--;
+            }
+        }
     }
 }
 

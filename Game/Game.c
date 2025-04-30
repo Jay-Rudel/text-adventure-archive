@@ -51,14 +51,13 @@ int main(){
             if(i == gameSize - 1){
                 playArea[i][j].canMoveSouth = false;
             }
+            if(j == 0){
+                playArea[i][0].canMoveWest = false;
+            }
+            if(j == gameSize - 1){
+                playArea[i][j].canMoveEast = false;
+            }
         }
-        //need to set up the edge cases :)
-        // North side is when the row = 0;
-        // if(i == 0){
-        //     playArea
-        // }
-        // playArea[i][0] = ;
-        // playArea[i][0] = ;
     }
     // Set the Home location
     // Set random castle(s)
