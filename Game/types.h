@@ -3,37 +3,12 @@
 #ifndef __types_H
 #define __types_H
 
-struct player {
-    bool isAlive;
-    bool canRest;
-    char typeClass[30];
-    int currentHP;
-    int MAXHP; // Can be modified based on equipement armor
-    int numHealthPotions;
-
-    int mana;
-    int spellSlots;
-
-    Armor armorSet;
-    double OverallDamageResistance; //Total Damage Resistance of all armor
-    Weapon usingWeapon;
-};
-typedef struct player Player;
-
 struct weapon {
     char name[30];
     int damage;
     double bonusDamage;
 };
 typedef struct weapon Weapon;
-
-struct armor {
-    typeHelm helm;
-    typeChest chest;
-    typeLegs legs;
-    typeBoots boots;
-};
-typedef struct armor Armor;
 
 struct helment {
     char helmName[30];
@@ -74,7 +49,7 @@ typedef struct boots typeBoots;
 struct enemy {
     bool isAlive;
     char monsterName[30];
-    char monsterType[30];
+    int monsterType; //0: low, 1: mid, 2: high, 3: boss
     int hp;
     int damage;
     double damageResistance;
@@ -82,4 +57,41 @@ struct enemy {
 };
 typedef struct enemy Enemy;
 
+struct grid {
+    bool canMoveNorth;
+    bool canMoveEast;
+    bool canMoveSouth;
+    bool canMoveWest;
+
+    bool currentLocation;
+    bool visited;
+    bool isCastle;
+    bool isTown;
+};
+
+struct armor {
+    typeHelm helm;
+    typeChest chest;
+    typeLegs legs;
+    typeBoots boots;
+};
+typedef struct armor Armor;
+
+struct player {
+    bool isAlive;
+    bool canRest;
+    char typeClass[30];
+    int currentHP;
+    int MAXHP; // Can be modified based on equipement armor
+    int numHealthPotions;
+
+    int mana;
+    int spellSlots;
+
+    Armor armorSet;
+    double OverallDamageResistance; //Total Damage Resistance of all armor
+    Weapon usingWeapon;
+};
+typedef struct player Player;
+typedef struct grid PlayGrid;
 #endif
