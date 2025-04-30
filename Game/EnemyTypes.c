@@ -1,4 +1,5 @@
 #include "types.h"
+#include <stdlib.h>
 
 /**
  * choice: if 0 then it will randomize
@@ -23,9 +24,21 @@ void HighTier(Enemy *newEnemy, int choice){
 
 /**
  * choice: if 0 then it will randomize
+ * 1: Frost Lich
+ * 2: Dark Lich
+ * 3: Dragon
+ * 4: Naga
+ * 5: Necramancer
  */
 void bosses(Enemy *newEnemy, int choice){
     int randomNumber;
+    if(choice == 0){
+        randomNumber = choice;
+    }
+    else{
+        randomNumber = rand() % 5;
+        randomNumber++;
+    }
     
     if(randomNumber == 1){
         strcpy(newEnemy->monsterName, "Frost Lich");
