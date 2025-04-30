@@ -68,6 +68,7 @@ struct grid {
     bool isCastle;
     bool isTown;
 };
+typedef struct grid PlayGrid;
 
 struct armor {
     typeHelm helm;
@@ -93,5 +94,5 @@ struct player {
     Weapon usingWeapon;
 };
 typedef struct player Player;
-typedef struct grid PlayGrid;
+
 #endif
