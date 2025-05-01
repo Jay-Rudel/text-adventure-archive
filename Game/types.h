@@ -108,6 +108,6 @@ struct player {
 
     Friendly friendly; // How friendly you are to other people
 };
-typedef struct player Player;
+typedef struct player User;
 
 #endif

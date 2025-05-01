@@ -1,10 +1,10 @@
 // This will be the main file for the game :)
 // #include "EnemyTypes.c"
-// #include "ClassTypes.c"
 // #include "EnemyFight.c"
 #include "ShopKeep.c"
 #include "prints.c"
 #include "GameSettingUp.c"
+#include "PlayerCMDS.c"
 #include "types.h"
 
 #include <stdlib.h>
@@ -63,11 +63,14 @@ int main(){
     printGameField(playArea, gameSize);
 
     // Time to start sorting the game
-    Player *player = (Player *)malloc(sizeof(Player));
-    if (player == NULL) {
+    User *player = (User *)malloc(sizeof(User));
+
+    if(player == NULL) {
         fprintf(stderr, "Memory allocation failed\n");
         exit(EXIT_FAILURE);
     }
+    
+    PlayerCMDS_Setup(player);
 
     // Currently this is ran so makes it so we skip the forever circle
     char choice[30] = "quit";

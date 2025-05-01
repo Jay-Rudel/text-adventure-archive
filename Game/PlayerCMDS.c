@@ -1,0 +1,44 @@
+#include "ClassTypes.c"
+#include "types.h"
+
+void PlayerCMDS_Setup(User *player){
+    //Armor
+
+    //Weapon
+
+    //Friendly
+
+    //Normal Setup
+    player->isAlive = true;
+    player->canRest = true;
+    player->currentHP = 100;
+    player->MAXHP = 100;
+    player->currentGold = 50;
+    player->numHealthPotions = 10;
+
+    player->mana = 100;
+    player->spellSlots = 10;
+
+    player->OverallDamageResistance = 0;
+}
+
+void PlayerCMDS_UseHealthPotion(User *player){
+    if(player->numHealthPotions > 0){
+        if(player->currentHP == player->MAXHP){
+            printf("Health potion will have no effect. Effect not applied.\n");
+            return;
+        }
+
+        
+    }
+    else{
+        printf("Unforuntatly you don't have any health potions that you can use.\n");
+    }
+}
+
+/**
+ * This is a template formula. This does not do any code. DON'T USE THIS CODE
+ */
+void PlayerCMDS_Template(User *player){
+
+}
