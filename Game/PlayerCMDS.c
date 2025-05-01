@@ -33,11 +33,16 @@ void PlayerCMDS_Setup(User *player){
 void PlayerCMDS_UseHealthPotion(User *player){
     if(player->numHealthPotions > 0){
         if(player->currentHP == player->MAXHP){
-            printf("Health potion will have no effect. Effect not applied.\n");
+            printf("Health potion will have no effect. Potion was not used.\n");
             return;
         }
 
+        player->currentHP += 20;
+        player->numHealthPotions--;
         
+        if(player->currentHP > player->MAXHP){
+            player->currentHP = player->MAXHP;
+        }
     }
     else{
         printf("Unforuntatly you don't have any health potions that you can use.\n");
