@@ -10,7 +10,12 @@ void PlayerCMDS_Setup(User *player){
     //Weapon
 
     //Friendly
-
+    player->friendly.chanceOfNegSpread = 0.3; // 3 %
+    player->friendly.chanceOfPosSpread = 0.3; // 3 %
+    player->friendly.goodsMerchants = 0; // Neutral
+    player->friendly.Smithie = 0;
+    player->friendly.king = 0;
+    player->friendly.narrator = 100; // Starts at max and can go down
     //Normal Setup
     player->isAlive = true;
     player->canRest = true;
@@ -50,6 +55,13 @@ void PlayerCMDS_ChosingClass(User *player){
 /**
  * This is a template formula. This does not do any code. DON'T USE THIS CODE
  */
-void PlayerCMDS_Template(User *player){
+static void PlayerCMDS_Template(User *player){
+
+}
+
+/**
+ * @param amount can be both negative or positive
+ */
+static void PlayerCMDS_StaticAddFriendly(User *player, int amount){
 
 }
