@@ -1,25 +1,25 @@
 #include "types.h"
 
-void Cleric(Player *Cleric){
+void Cleric(User *Cleric){
 
 }
 
-void Rogue(Player *rogue){
+void Rogue(User *rogue){
 
 }
 
-void Warlock(Player *warlock){
+void Warlock(User *warlock){
 
 }
 
-void Knight(Player *knight){
+void Knight(User *knight){
 
 }
 
-void Mage(Player *mage){
+void Mage(User *mage){
 
 }
 
-void Healer(Player *healer){
+void Healer(User *healer){
     
 }

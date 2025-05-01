@@ -1,6 +1,9 @@
 #include "types.h"
 
-void GoodMerchant(Player *player){
+#include <stdlib.h>
+#include <stdio.h>
+
+void GoodMerchant(User *player){
     int annoyLevel = player->friendly.goodsMerchants;
     char choice[] = "";
 
@@ -41,7 +44,7 @@ void GoodMerchant(Player *player){
     }
 }
 
-void SmithieMerchant(Player *player){
+void SmithieMerchant(User *player){
     int annoyLevel = player->friendly.Smithie;
     char choice[] = "";
 

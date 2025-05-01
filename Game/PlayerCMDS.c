@@ -1,6 +1,9 @@
 #include "ClassTypes.c"
 #include "types.h"
 
+#include <stdlib.h>
+#include <stdio.h>
+
 void PlayerCMDS_Setup(User *player){
     //Armor
 
@@ -33,6 +36,14 @@ void PlayerCMDS_UseHealthPotion(User *player){
     }
     else{
         printf("Unforuntatly you don't have any health potions that you can use.\n");
+    }
+}
+
+void PlayerCMDS_ChosingClass(User *player){
+    bool classChosen = false;
+
+    while(classChosen == false){
+        printf("Time to choose a class. \n");
     }
 }
 
