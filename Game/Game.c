@@ -2,6 +2,7 @@
 // #include "EnemyTypes.c"
 // #include "ClassTypes.c"
 // #include "EnemyFight.c"
+#include "ShopKeep.c"
 #include "prints.c"
 #include "GameSettingUp.c"
 #include "types.h"
@@ -28,7 +29,6 @@ int main(){
             exit(EXIT_FAILURE);
         }
     }
-    
 
     for(int i = 0; i < gameSize - 1; i++){
         for(int j = 0; j < gameSize - 1; j++){
@@ -42,8 +42,6 @@ int main(){
             playArea[i][j].isCastle = false;
             playArea[i][j].isTown = false;
             playArea[i][j].visited = false;
-
-
 
             if(i == 0){
                 playArea[0][j].canMoveNorth = false;
@@ -59,12 +57,25 @@ int main(){
             }
         }
     }
-    // Set the Home location
-    // Set random castle(s)
-    // Set random town(s)
-
     setHomeLocation(playArea, gameSize);
     setRandomCastles(playArea, gameSize);
     setRandomTowns(playArea, gameSize);
     printGameField(playArea, gameSize);
+
+    // Time to start sorting the game
+    Player *player = (Player *)malloc(sizeof(Player));
+    if (player == NULL) {
+        fprintf(stderr, "Memory allocation failed\n");
+        exit(EXIT_FAILURE);
+    }
+
+    // Currently this is ran so makes it so we skip the forever circle
+    char choice[30] = "quit";
+    while(player->isAlive && choice != "quit"){
+        if(choice == "enter"){ //when prompted to go into a shop keep 
+            SmithieMerchant(player);
+            // OR
+            GoodMerchant(player);
+        }
+    }
 }

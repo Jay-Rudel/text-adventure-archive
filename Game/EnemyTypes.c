@@ -32,7 +32,7 @@ void HighTier(Enemy *newEnemy, int choice){
  */
 void bosses(Enemy *newEnemy, int choice){
     int randomNumber;
-    if(choice == 0){
+    if(choice != 0){
         randomNumber = choice;
     }
     else{

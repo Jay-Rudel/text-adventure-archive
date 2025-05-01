@@ -9,14 +9,11 @@ void printGameField(PlayGrid **homeGrid, int gameSize){
             if(homeGrid[i][j].currentLocation){
                 printf("[x] ");
             }
-            else if(homeGrid[i][j].isCastle){
+            else if(homeGrid[i][j].isCastle && homeGrid[i][j].visited){
                 printf("[C] ");
             }
-            else if(homeGrid[i][j].isTown){
+            else if(homeGrid[i][j].isTown && homeGrid[i][j].visited){
                 printf("[T] ");
-            }
-            else if(homeGrid[i][j].visited){
-                printf("[v] ");
             }
             else{
                 printf("[ ] ");
