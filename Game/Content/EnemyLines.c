@@ -1,5 +1,5 @@
 #include "..types.h"
-
+#include <stdio.h>
 
 void EnemyLines_LowTier_Greetings(Enemy *enemy){
     int randomChoice; // Total number of options within each section: 3+ 

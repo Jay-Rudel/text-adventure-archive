@@ -1,4 +1,5 @@
 #include "../types.h"
+#include <stdio.h>
 
 /**
  * What the king will say when it enters the castle
@@ -8,11 +9,11 @@ void KingLines_Greating(User *player){
 
     if(player->friendly.king > 100){ // King likes you! good job!
         printf("Ahh there you are! My day just keeps getting brighter!");
-        printf();
-        printf();
-        printf();
-        printf();
-        printf();
+        printf("");
+        printf("");
+        printf("");
+        printf("");
+        printf("");
     }
     else if(player->friendly.king >50){ // King doesnt hate you but doesnt fully like you either
         printf("The line you walk is thin, yet you have kept your balance. Good work.\n");

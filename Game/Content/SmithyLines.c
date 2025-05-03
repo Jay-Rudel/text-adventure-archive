@@ -1,4 +1,5 @@
 #include "../types.h"
+#include <stdio.h>
 
 void SmithyLines_Greating(User *player){
     int randomChoice; // Total number of options within each section: 3+ 

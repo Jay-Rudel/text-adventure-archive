@@ -5,7 +5,7 @@
 void InformationPrints_PrintGameField(PlayGrid **homeGrid, int gameSize){
     for(int i = 0; i < gameSize; i++){
         for(int j = 0; j < gameSize; j++){
-            if(homeGrid[i][j].currentLocation){
+            if(homeGrid[i][j].isCurrentLocation){
                 printf("[x] ");
             }
             else if(homeGrid[i][j].isCastleTile && homeGrid[i][j].visited){
