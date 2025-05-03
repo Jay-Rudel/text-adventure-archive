@@ -70,7 +70,10 @@ static void GameSetUp_setRandomTowns(PlayGrid **homeGrid, int gameSize){
         while(numberTownsToPlace > 0){
             int rand1 = rand() % gameSize;
             int rand2 = rand() % gameSize;
-            if(!homeGrid[rand1][rand2].isCastleTile && !homeGrid[rand1][rand2].isCurrentLocation){
+            if(!homeGrid[rand1][rand2].isCastleTile && 
+                !homeGrid[rand1][rand2].isCurrentLocation && 
+                !homeGrid[rand1][rand2].isBossTile){
+                    
                 homeGrid[rand1][rand2].isTownTile = true;
                 numberTownsToPlace--;
             }
@@ -78,7 +81,20 @@ static void GameSetUp_setRandomTowns(PlayGrid **homeGrid, int gameSize){
     }
 }
 
-
+static void GameSetUp_setBossMonster(PlayGrid **homeGrid, int gameSize){
+    srand(time(NULL));
+    
+    if(gameSize == 1){ // 1 by 1 grid
+        printf("PlayGrid is too small to be able to add more items. No more space for a Boss.\n");
+    }
+    else{
+        int rand1 = rand() % gameSize;
+        int rand2 = rand() % gameSize;
+        if(!homeGrid[rand1][rand2].isCastleTile && !homeGrid[rand1][rand2].isCurrentLocation){
+            homeGrid[rand1][rand2].isBossTile = true;
+        }
+    }
+}
 
 void GameSetUp_SetPlayGridToReady(PlayGrid **homeGrid, int gameSize){
     GameSetUp_setHomeLocation(homeGrid, gameSize);
