@@ -63,10 +63,12 @@ struct grid {
     bool canMoveSouth;
     bool canMoveWest;
 
-    bool currentLocation;
+    bool isCurrentLocation;
     bool visited;
-    bool isCastle;
-    bool isTown;
+
+    bool isCastleTile;
+    bool isTownTile;
+    bool isBossTile;
 };
 typedef struct grid PlayGrid;
 
