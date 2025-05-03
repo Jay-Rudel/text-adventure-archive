@@ -2,8 +2,8 @@
 // #include "EnemyTypes.c"
 // #include "EnemyFight.c"
 #include "ShopKeep.c"
-#include "prints.c"
-#include "GameSettingUp.c"
+#include "InformationPrints.c"
+#include "GameSetUp.c"
 #include "PlayerCMDS.c"
 #include "types.h"
 
@@ -57,10 +57,8 @@ int main(){
             }
         }
     }
-    setHomeLocation(playArea, gameSize);
-    setRandomCastles(playArea, gameSize);
-    setRandomTowns(playArea, gameSize);
-    printGameField(playArea, gameSize);
+    GameSetUp_SetPlayGridToReady(playArea, gameSize)
+    InformationPrints_PrintGameField(playArea, gameSize);
 
     // Time to start sorting the game
     User *player = (User *)malloc(sizeof(User));
