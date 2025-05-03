@@ -1,11 +1,16 @@
 // This will be the main file for the game :)
 // #include "EnemyTypes.c"
 // #include "EnemyFight.c"
-#include "ShopKeep.c"
+
 #include "InformationPrints.c"
 #include "GameSetUp.c"
 #include "PlayerCMDS.c"
 #include "types.h"
+
+// #include "Content/ShopKeepLines.c"
+// #include "Content/SmithyLines.c"
+// #include "Content/KingLines.c"
+// #include "Content/EnemyLines.c"
 
 #include <stdlib.h>
 #include <stdio.h>
@@ -32,15 +37,16 @@ int main(){
 
     for(int i = 0; i < gameSize - 1; i++){
         for(int j = 0; j < gameSize - 1; j++){
-            playArea[i][j].currentLocation = false;
+            playArea[i][j].isCurrentLocation = false;
 
             playArea[i][j].canMoveNorth = true;
             playArea[i][j].canMoveEast = true;
             playArea[i][j].canMoveSouth = true;
             playArea[i][j].canMoveWest = true;
             
-            playArea[i][j].isCastle = false;
-            playArea[i][j].isTown = false;
+            playArea[i][j].isCastleTile = false;
+            playArea[i][j].isTownTile = false;
+            playArea[i][j].isBossTile = false;
             playArea[i][j].visited = false;
 
             if(i == 0){
@@ -57,7 +63,7 @@ int main(){
             }
         }
     }
-    GameSetUp_SetPlayGridToReady(playArea, gameSize)
+    GameSetUp_SetPlayGridToReady(playArea, gameSize);
     InformationPrints_PrintGameField(playArea, gameSize);
 
     // Time to start sorting the game
@@ -72,11 +78,12 @@ int main(){
 
     // Currently this is ran so makes it so we skip the forever circle
     char choice[30] = "quit";
-    while(player->isAlive && choice != "quit"){
+    bool quit = true;
+    while(player->isAlive && quit != true){
         if(choice == "enter"){ //when prompted to go into a shop keep 
-            SmithieMerchant(player);
+            // SmithieMerchant(player);
             // OR
-            GoodMerchant(player);
+            // GoodMerchant(player);
         }
     }
 }
