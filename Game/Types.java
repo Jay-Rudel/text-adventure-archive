@@ -274,7 +274,7 @@ public class Types {
         private Boolean isBossTile;
     }
 
-    public static class User {
+    public static class Player {
         private Boolean isAlive;
         private Boolean canRest;
         private String typeClass;
