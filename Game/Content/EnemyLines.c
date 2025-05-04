@@ -25,30 +25,6 @@ void EnemyLines_LowTier_GettingDefeated(Enemy *enemy){
     printf();
 }
 
-void EnemyLines_LowTier_Greetings(Enemy *enemy){
-    int randomChoice; // Total number of options within each section: 3+ 
-
-    printf();
-    printf();
-    printf();
-}
-
-void EnemyLines_LowTier_DefeatingPlayer(Enemy *enemy){
-    int randomChoice; // Total number of options within each section: 3+
-
-    printf();
-    printf();
-    printf();
-}
-
-void EnemyLines_LowTier_GettingDefeated(Enemy *enemy){
-    int randomChoice; // Total number of options within each section: 3+ 
-
-    printf();
-    printf();
-    printf();
-}
-
 // =============================================================================== //
 
 void EnemyLines_MidTier_Greetings(Enemy *enemy){
