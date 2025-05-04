@@ -5,6 +5,32 @@ public class Types {
         private String name;
         private int damage;
         private double bonusDamage;
+
+        public void Weapon_setName(String name){
+            this.name = name;
+        }
+
+        public void Weapon_setDamage(int damage){
+            this.damage = damage;
+        }
+
+        public void Weapon_setBonusDamage(double amount){
+            bonusDamage = amount;
+        }
+
+// =====================================================
+
+        public String Weapon_getName(){
+            return name;
+        }
+
+        public int Weapon_getDamage(){
+            return damage;
+        }
+
+        public double Weapon_getBonusDamage(){
+            return bonusDamage;
+        }
     }
 
     public static class Helmet{
@@ -13,6 +39,48 @@ public class Types {
         private int increaseMana;
         private int increaseDamage;
         private double damageResistPercentage;
+
+        public void Helmet_setName(String newName){
+            name = newName;
+        }
+
+        public void Helmet_setIncreaseHealth(int hpUp){
+            increaseHealth = hpUp;
+        }
+
+        public void Helmet_setIncreaseMana(int manaUp){
+            increaseMana = manaUp;
+        }
+
+        public void Helmet_setIncreaseDamage(int dmgUp){
+            increaseDamage = dmgUp;
+        }
+
+        public void Helmet_setDamageResistPercent(double dmgResistPercent){
+            damageResistPercentage = dmgResistPercent;
+        }
+       
+// =====================================================
+
+        public String Helmet_getName(){
+            return name;
+        }
+
+        public int Helmet_getIncreaseHP(){
+            return increaseHealth;
+        }
+
+        public int Helmet_getMana(){
+            return increaseMana;
+        }
+
+        public int Helmet_getIncreaseDMG(){
+            return increaseDamage;
+        }
+
+        public double Helmet_getDamageResistPercent(){
+            return damageResistPercentage;
+        }
     }
     
     public static class Chest{
@@ -21,6 +89,48 @@ public class Types {
         private int increaseMana;
         private int increaseDamage;
         private double damageResistPercentage;
+        
+        public void Chest_setName(String newName){
+            name = newName;
+        }
+
+        public void Chest_setIncreaseHealth(int hpUp){
+            increaseHealth = hpUp;
+        }
+
+        public void Chest_setIncreaseMana(int manaUp){
+            increaseMana = manaUp;
+        }
+
+        public void Chest_setIncreaseDamage(int dmgUp){
+            increaseDamage = dmgUp;
+        }
+
+        public void Chest_setDamageResistPercent(double dmgResistPercent){
+            damageResistPercentage = dmgResistPercent;
+        }
+       
+// =====================================================
+
+        public String Chest_getName(){
+            return name;
+        }
+        
+        public int Chest_getIncreaseHP(){
+            return increaseHealth;
+        }
+
+        public int Chest_getMana(){
+            return increaseMana;
+        }
+
+        public int Chest_getIncreaseDMG(){
+            return increaseDamage;
+        }
+
+        public double Chest_getDamageResistPercent(){
+            return damageResistPercentage;
+        }
     }
     
     public static class Legging{
@@ -29,6 +139,48 @@ public class Types {
         private int increaseMana;
         private int increaseDamage;
         private double damageResistPercentage;
+                
+        public void Legging_setName(String newName){
+            name = newName;
+        }
+
+        public void Legging_setIncreaseHealth(int hpUp){
+            increaseHealth = hpUp;
+        }
+
+        public void Legging_setIncreaseMana(int manaUp){
+            increaseMana = manaUp;
+        }
+
+        public void Legging_setIncreaseDamage(int dmgUp){
+            increaseDamage = dmgUp;
+        }
+
+        public void Legging_setDamageResistPercent(double dmgResistPercent){
+            damageResistPercentage = dmgResistPercent;
+        }
+       
+// =====================================================
+
+        public String Legging_getName(){
+            return name;
+        }
+        
+        public int Legging_getIncreaseHP(){
+            return increaseHealth;
+        }
+
+        public int Legging_getMana(){
+            return increaseMana;
+        }
+
+        public int Legging_getIncreaseDMG(){
+            return increaseDamage;
+        }
+
+        public double Legging_getDamageResistPercent(){
+            return damageResistPercentage;
+        }
     }
 
     public static class Boots{
@@ -37,6 +189,48 @@ public class Types {
         private int increaseMana;
         private int increaseDamage;
         private double damageResistPercentage;
+                
+        public void Boots_setName(String newName){
+            name = newName;
+        }
+
+        public void Boots_setIncreaseHealth(int hpUp){
+            increaseHealth = hpUp;
+        }
+
+        public void Boots_setIncreaseMana(int manaUp){
+            increaseMana = manaUp;
+        }
+
+        public void Boots_setIncreaseDamage(int dmgUp){
+            increaseDamage = dmgUp;
+        }
+
+        public void Boots_setDamageResistPercent(double dmgResistPercent){
+            damageResistPercentage = dmgResistPercent;
+        }
+        
+// =====================================================
+
+        public String Boots_getName(){
+            return name;
+        }
+
+        public int Boots_getIncreaseHP(){
+            return increaseHealth;
+        }
+
+        public int Boots_getMana(){
+            return increaseMana;
+        }
+
+        public int Boots_getIncreaseDMG(){
+            return increaseDamage;
+        }
+
+        public double Boots_getDamageResistPercent(){
+            return damageResistPercentage;
+        }
     }
 
     public static class Enemy{
