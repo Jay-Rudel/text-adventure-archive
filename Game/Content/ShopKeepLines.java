@@ -1,7 +1,9 @@
 package Game.Content;
 
+import Game.Types.*;
+
 public class ShopKeepLines {
-    void ShopKeepersGreating(User player){
+    void ShopKeepersGreating(Player player){
         int randomChoice; // Total number of options within each section: 3+ 
     
         if(player.getFriendshipShopKeep() > 100){ // Shope Keepers likes you! good job!
@@ -31,7 +33,7 @@ public class ShopKeepLines {
         }
     }
     
-    void ShopKeepersLeaving(User player){
+    void ShopKeepersLeaving(Player player){
         int randomChoice; // Total number of options within each section: 3+ 
     
         if(player.getFriendshipShopKeep() > 100){ // Shope Keepers likes you! good job!
@@ -66,7 +68,7 @@ public class ShopKeepLines {
      * The following code is a template. This is can not be used outside this file.
      * On its own this function does nothing. You must change and provide things for it to work.
      */
-    static void ShopKeeperLines_Template(User player){
+    static void ShopKeeperLines_Template(Player player){
         int randomChoice; // Total number of options within each section: 3+ 
         //This template has an example of at least 3 options
     

@@ -1,10 +1,12 @@
 package Game.Content;
 
+import Game.Types.*;
+
 public class KingLines {
     /**
      * What the king will say when it enters the castle
      */
-    public void KingLines_Greating(User player) {
+    public void KingLines_Greating(Player player) {
         int randomGreeting; // Total number of options within each section: 6 rand() % 6 + 1 will make a 1-6;
 
         if (player.getFriendshipKing() > 100) { // King likes you! good job!
@@ -52,7 +54,7 @@ public class KingLines {
     /**
      * What the king will say when the player leaves the castle.
      */
-    public  void KingLines_PlayerLeaving(User player) {
+    public  void KingLines_PlayerLeaving(Player player) {
         int randomChoice; // Total number of options within each section: 3+
 
         if (player.getFriendshipKing() > 100) { // King likes you! good job!
@@ -87,7 +89,7 @@ public class KingLines {
     /**
      * What the king will say when the player starts a brand new quest
      */
-    public void KingLines_StartingQuest(User player) {
+    public void KingLines_StartingQuest(Player player) {
         int randomChoice; // Total number of options within each section: 3+
 
         if (player.getFriendshipKing() > 100) { // King likes you! good job!
@@ -121,7 +123,7 @@ public class KingLines {
      * What the king will say when a player returns to the castle while a quest is
      * still going
      */
-    public void KingLines_ReturnsWhileOnQuest(User player) {
+    public void KingLines_ReturnsWhileOnQuest(Player player) {
         int randomChoice; // Total number of options within each section: 3+
 
         if (player.getFriendshipKing() > 100) { // King likes you! good job!
@@ -151,7 +153,7 @@ public class KingLines {
         }
     }
 
-    public void KingLines_LeavingWhileOnQuest(User player) {
+    public void KingLines_LeavingWhileOnQuest(Player player) {
         int randomChoice; // Total number of options within each section: 3+
 
         if (player.getFriendshipKing() > 100) { // King likes you! good job!
@@ -184,7 +186,7 @@ public class KingLines {
     /**
      * What the king will randomly say when a player completes a quest
      */
-    public void KingLines_ReturnsAtEndOfQuest(User player) {
+    public void KingLines_ReturnsAtEndOfQuest(Player player) {
         int randomChoice; // Total number of options within each section: 3+
         // This template has an example of at least 3 options
 
@@ -222,7 +224,7 @@ public class KingLines {
      * On its own this function does nothing. You must change and provide things for
      * it to work.
      */
-    private void KingLines_Template(User player) {
+    private void KingLines_Template(Player player) {
         int randomChoice; // Total number of options within each section: 3+
         // This template has an example of at least 3 options
 

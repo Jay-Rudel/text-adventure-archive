@@ -1,8 +1,10 @@
 package Game.Content;
 
+import Game.Types.*;
+
 public class SmithyLines {
 
-    public void SmithyLines_Greating(User player){
+    public void SmithyLines_Greating(Player player){
         int randomChoice; // Total number of options within each section: 3+ 
     
         if(player.getFriendshipSmithy() > 100){ // Smithy likes you! good job!
@@ -32,7 +34,7 @@ public class SmithyLines {
         }
     }
     
-    public void SmithyLines_Leaving(User player){
+    public void SmithyLines_Leaving(Player player){
         int randomChoice; // Total number of options within each section: 3+ 
     
         if(player.getFriendshipSmithy() > 100){ // Smithy likes you! good job!
@@ -68,7 +70,7 @@ public class SmithyLines {
      * The following code is a template. This is can not be used outside this file.
      * On its own this function does nothing. You must change and provide things for it to work.
      */
-    private void SmithyLines_Template(User player){
+    private void SmithyLines_Template(Player player){
         int randomChoice; // Total number of options within each section: 3+ 
         //This template has an example of at least 3 options
     
