@@ -1,0 +1,34 @@
+package Game;
+
+public class EnemyFight {
+    public void BossFight(Enemy boss){
+
+    }
+    
+    public void enemyFight(Enemy enemy){
+        int type = enemy.getType();
+        String choice;
+    
+        System.out.println("You have encountered a "+ enemy.getName() +". Good luck in your fight.");
+        while(enemy.isAlive == true){
+            choice = "";
+            System.out.println("Your enemy has " + enemy.getHealth() + " health remaining. What would you like to do? (fight, run, heal)");
+            // fgets();
+            
+            if(choice == "fight"){
+                System.out.println("You have chosen to fight. How would you like to engage?");
+                // fgets();
+            }
+            else if(choice == "run"){
+    
+            }
+            else if(choice == "heal"){
+    
+            }
+            else{
+                System.out.println("Hmm. That doesnt seem like a choice that you have here. Try to chose between fighting, running, or healing at this time");
+                System.out.println("So what would you like to do?");
+            }
+        }
+    }
+}
