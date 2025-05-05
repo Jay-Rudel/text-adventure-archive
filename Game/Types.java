@@ -234,12 +234,14 @@ public class Types {
     }
 
     public static class Enemy{
-        private Boolean isAlive;
+        private boolean isAlive;
         private String MonsterName;
         private int hp;
         private int damge;
         private double damageResistance;
         private String weakness;
+
+        
     }
 
     public static class Armor{
@@ -261,22 +263,97 @@ public class Types {
     }
 
     public static class PlayGrid{
-        private Boolean canMoveNorth;
-        private Boolean canMoveEast;
-        private Boolean canMoveSouth;
-        private Boolean canMoveWest;
+        private boolean canMoveNorth;
+        private boolean canMoveEast;
+        private boolean canMoveSouth;
+        private boolean canMoveWest;
 
-        private Boolean isCurrentLocation;
-        private Boolean visited;
+        private boolean isCurrentLocation;
+        private boolean visited;
 
-        private Boolean isCastleTile;
-        private Boolean isTownTile;
-        private Boolean isBossTile;
+        private boolean isCastleTile;
+        private boolean isTownTile;
+        private boolean isBossTile;
+
+// ===================================================== Setters
+
+        public void setCanMoveNorth(boolean status){
+            canMoveNorth = status;
+        }
+        
+        public void setCanMoveEast(boolean status){
+            canMoveEast = status;
+        }
+
+        public void setCanMoveSouth(boolean status){
+            canMoveSouth = status;
+        }
+
+        public void setCanMoveWest(boolean status){
+            canMoveWest = status;
+        }
+
+        public void setIsCurrentLocation(boolean status){
+            isCurrentLocation = status;
+        }
+
+        public void setHasVisited(boolean status){
+            visited = status;
+        }
+
+        public void setCastleTile(boolean status){
+            isCastleTile = status;
+        }
+
+        public void setTownTile(boolean status){
+            isTownTile = status;
+        }
+
+        public void setBossTile(boolean status){
+            isBossTile = status;
+        }
+// ===================================================== Getters
+
+        public boolean getCanMoveNorth(){
+            return canMoveNorth;
+        }
+        
+        public boolean getCanMoveEast(){
+            return canMoveEast;
+        }
+
+        public boolean getCanMoveWest(){
+            return canMoveWest;
+        }
+
+        public boolean getCanMoveSouth(){
+            return canMoveSouth;
+        }
+       
+        public boolean getIsCurrentLocation(){
+            return isCurrentLocation;
+        }
+        
+        public boolean getHasVisited(){
+            return visited;
+        }
+
+        public boolean getIsCastleTile(){
+            return isCastleTile;
+        }
+
+        public boolean getIsTownTile(){
+            return isTownTile;
+        }
+
+        public boolean getIsBossTile(){
+            return isBossTile;
+        }
     }
 
     public static class Player {
-        private Boolean isAlive;
-        private Boolean canRest;
+        private boolean isAlive;
+        private boolean canRest;
         private String typeClass;
         private int currentHP;
         private int MAXHP; // Can be modified based on equipement armor
@@ -294,11 +371,11 @@ public class Types {
 
 // ===================================================== Setters
 
-        public void setIsAlive(Boolean temp){
+        public void setIsAlive(boolean temp){
             isAlive = temp;
         }
 
-        public void setCanRest(Boolean temp){
+        public void setCanRest(boolean temp){
             canRest = temp;
         }
 
@@ -332,11 +409,11 @@ public class Types {
 
 // ===================================================== Getters
         
-        public Boolean getIsAlive(){
+        public boolean getIsAlive(){
             return isAlive;
         }
 
-        public Boolean getCanRest(){
+        public boolean getCanRest(){
             return canRest;
         }
 
