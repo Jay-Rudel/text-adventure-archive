@@ -1,5 +1,7 @@
 package Game;
 
+import Game.Types.*;
+
 public class EnemyFight {
     public void BossFight(Enemy boss){
 

@@ -1,5 +1,7 @@
 package Game.Content;
 
+import Game.Types.*;
+
 public class EnemyLines {
     public void EnemyLines_LowTier_Greetings(Enemy enemy){
         int randomChoice; // Total number of options within each section: 3+ 

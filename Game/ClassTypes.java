@@ -1,27 +1,29 @@
 package Game;
 
+import Game.Types.*;
+
 public class ClassTypes {
-    public void Cleric(User Cleric){
+    public void Cleric(Player Cleric){
 
     }
     
-    public void Rogue(User rogue){
+    public void Rogue(Player rogue){
     
     }
     
-    public void Warlock(User warlock){
+    public void Warlock(Player warlock){
     
     }
     
-    public void Knight(User knight){
+    public void Knight(Player knight){
     
     }
     
-    public void Mage(User mage){
+    public void Mage(Player mage){
     
     }
     
-    public void Healer(User healer){
+    public void Healer(Player healer){
         
     }
 }
