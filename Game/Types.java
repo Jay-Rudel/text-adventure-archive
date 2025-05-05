@@ -291,5 +291,81 @@ public class Types {
         Weapon usingWeapon;
 
         private Likable friendly;
+
+// ===================================================== Setters
+
+        public void setIsAlive(Boolean temp){
+            isAlive = temp;
+        }
+
+        public void setCanRest(Boolean temp){
+            canRest = temp;
+        }
+
+        public void setTypeClass(String temp){
+            typeClass = temp;
+        }
+
+        public void setCurrHP(int temp){
+            currentHP = temp;
+        }
+
+        public void setMaxHP(int temp){
+            MAXHP = temp;
+        }
+
+        public void setNumHealthPots(int amount){
+            numHealthPotions = amount;
+        }
+
+        public void setCurrGold(int amount){
+            currentGold = amount;
+        }
+
+        public void setMana(int mana){
+            this.mana = mana;
+        }
+
+        public void setSpellSlots(int amount){
+            spellSlots = amount;
+        }
+
+// ===================================================== Getters
+        
+        public Boolean getIsAlive(){
+            return isAlive;
+        }
+
+        public Boolean getCanRest(){
+            return canRest;
+        }
+
+        public String getTypeClass(){
+            return typeClass;
+        }
+
+        public int getCurrHP(){
+            return currentHP;
+        }
+
+        public int getMaxHP(){
+            return MAXHP;
+        }
+
+        public int getNumHealthPots(){
+            return numHealthPotions;
+        }
+
+        public int getCurrGold(){
+            return currentGold;
+        }
+
+        public int getMana(){
+            return mana;
+        }
+
+        public int getSpellSlots(){
+            return spellSlots;
+        }
     }
 }
