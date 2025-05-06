@@ -6,27 +6,27 @@ public class ShopKeepLines {
     void ShopKeepersGreating(Player player){
         int randomChoice; // Total number of options within each section: 3+ 
     
-        if(player.getFriendshipShopKeep() > 100){ // Shope Keepers likes you! good job!
+        if(player.friendly.getLikableGoodsMercScore() > 100){ // Shope Keepers likes you! good job!
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipShopKeep() >50){ // Shop Keepers dont hate you but dont fully like you either
+        else if(player.friendly.getLikableGoodsMercScore() >50){ // Shop Keepers dont hate you but dont fully like you either
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipShopKeep() > -50 && player.getFriendshipShopKeep()){ // Completely Neutral
+        else if((player.friendly.getLikableGoodsMercScore() > -50) && (player.friendly.getLikableGoodsMercScore())){ // Completely Neutral
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipShopKeep() < -50){ // upset at the player but doesnt neccessarly want to kill you
+        else if(player.friendly.getLikableGoodsMercScore() < -50){ // upset at the player but doesnt neccessarly want to kill you
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipShopKeep() < -100){ // Shop Keeers are pissed off with you
+        else if(player.friendly.getLikableGoodsMercScore() < -100){ // Shop Keeers are pissed off with you
             System.out.println("");
             System.out.println("");
             System.out.println("");
@@ -36,27 +36,27 @@ public class ShopKeepLines {
     void ShopKeepersLeaving(Player player){
         int randomChoice; // Total number of options within each section: 3+ 
     
-        if(player.getFriendshipShopKeep() > 100){ // Shope Keepers likes you! good job!
+        if(player.friendly.getLikableGoodsMercScore() > 100){ // Shope Keepers likes you! good job!
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipShopKeep() >50){ // Shop Keepers dont hate you but dont fully like you either
+        else if(player.friendly.getLikableGoodsMercScore() >50){ // Shop Keepers dont hate you but dont fully like you either
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipShopKeep() > -50 && player.getFriendshipShopKeep() < 50){ // Completely Neutral
+        else if(player.friendly.getLikableGoodsMercScore() > -50 && player.friendly.getLikableGoodsMercScore() < 50){ // Completely Neutral
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipShopKeep() < -50){ // upset at the player but doesnt neccessarly want to kill you
+        else if(player.friendly.getLikableGoodsMercScore() < -50){ // upset at the player but doesnt neccessarly want to kill you
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipShopKeep() < -100){ // Shop Keeers are pissed off with you
+        else if(player.friendly.getLikableGoodsMercScore() < -100){ // Shop Keeers are pissed off with you
             System.out.println("");
             System.out.println("");
             System.out.println("");
@@ -72,27 +72,27 @@ public class ShopKeepLines {
         int randomChoice; // Total number of options within each section: 3+ 
         //This template has an example of at least 3 options
     
-        if(player.getFriendshipShopKeep() > 100){ // Shope Keepers likes you! good job!
+        if(player.friendly.getLikableGoodsMercScore() > 100){ // Shope Keepers likes you! good job!
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipShopKeep() >50){ // Shop Keepers dont hate you but dont fully like you either
+        else if(player.friendly.getLikableGoodsMercScore() >50){ // Shop Keepers dont hate you but dont fully like you either
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipShopKeep() > -50 && player.getFriendshipShopKeep() < 50){ // Completely Neutral
+        else if(player.friendly.getLikableGoodsMercScore() > -50 && player.friendly.getLikableGoodsMercScore() < 50){ // Completely Neutral
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipShopKeep() < -50){ // upset at the player but doesnt neccessarly want to kill you
+        else if(player.friendly.getLikableGoodsMercScore() < -50){ // upset at the player but doesnt neccessarly want to kill you
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipShopKeep() < -100){ // Shop Keeers are pissed off with you
+        else if(player.friendly.getLikableGoodsMercScore() < -100){ // Shop Keeers are pissed off with you
             System.out.println("");
             System.out.println("");
             System.out.println("");
