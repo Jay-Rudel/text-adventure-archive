@@ -8,13 +8,13 @@ public class EnemyFight {
     }
     
     public void enemyFight(Enemy enemy){
-        int type = enemy.getType();
+        int type = enemy.getEnemyType();
         String choice;
     
-        System.out.println("You have encountered a "+ enemy.getName() +". Good luck in your fight.");
-        while(enemy.isAlive == true){
+        System.out.println("You have encountered a "+ enemy.getEnemyName() +". Good luck in your fight.");
+        while(enemy.getIsEnemyAlive() == true){
             choice = "";
-            System.out.println("Your enemy has " + enemy.getHealth() + " health remaining. What would you like to do? (fight, run, heal)");
+            System.out.println("Your enemy has " + enemy.getEnemyHP() + " health remaining. What would you like to do? (fight, run, heal)");
             // fgets();
             
             if(choice == "fight"){
