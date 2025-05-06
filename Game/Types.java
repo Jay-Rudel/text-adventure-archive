@@ -235,13 +235,73 @@ public class Types {
 
     public static class Enemy{
         private boolean isAlive;
-        private String MonsterName;
+        private String enemyName;
         private int hp;
-        private int damge;
+        private int damage;
+        private int type; //0: low, 1: mid, 2: high, 3: boss
         private double damageResistance;
         private String weakness;
 
-        
+        public void setIsEnemyAlive(boolean status){
+            isAlive = status;
+        }
+
+        public void setEnemyName(String name){
+            enemyName = name;
+        }
+
+        public void setEnemyHP(int health){
+            hp = health;
+        }
+
+        public void setEnemyDamge(int damage){
+            this.damage = damage;
+        }
+
+        /**
+         * @param type 0: low, 1: mid, 2: high, 3: boss
+         */
+        public void setEnemyType(int type){
+            this.type = type;
+        }
+
+        public void setEnemyDmgResist(double dmgResist){
+            damageResistance = dmgResist;
+        }
+
+        public void setEnemyWeakness(String type){
+            weakness = type;
+        }
+
+        // Getters
+
+        public boolean getIsEnemyAlive(){
+            return isAlive;
+        }
+
+        public String getEnemyName(){
+            return enemyName;
+        }
+
+        public String getEnemyWeakness(){
+            return weakness;
+        }
+
+        public int getEnemyHP(){
+            return hp;
+        }
+
+        public int getEnemyDamage(){
+            return damage;
+        }
+
+        public int getEnemyType(){
+            return type;
+        }
+
+        public double getEnemDmgResist(){
+            return damageResistance;
+        }
     }
 
     public static class Armor{
@@ -254,12 +314,81 @@ public class Types {
     public static class Likable{
         private int king;
         private int goodsMerchants;
-        private int Smithy;
+        private int smithy;
 
-        private int Narrator;
+        private int narrator;
 
         private double chanceOfPosSpread;
         private double chanceOfNegSpread;
+
+
+        // Actual functions
+        public void changeOfLikenessKing(int change){
+            king += change;
+        }
+
+        public void changeOfLikenessGoodsMercs(int change){
+            goodsMerchants += change;
+        }
+
+        public void changeOfLikenessSmithy(int change){
+            smithy += change;
+        }
+
+        public void changeOfLikenessNarrator(int change){
+            narrator += change;
+        }
+
+        // Setters
+
+        public void setLikableKingScore(int score){
+            king = score;
+        }
+
+        public void setLikableGoodsMercScore(int score){
+            goodsMerchants = score;
+        }
+
+        public void setLikableSmithyScore(int score){
+            smithy = score;
+        }
+
+        public void setLikableNarratorScore(int score){
+            narrator = score;
+        }
+
+        public void setLikablePosSpreadChance(double chance){
+            chanceOfPosSpread = chance;
+        }
+
+        public void setLikableNegSpreadChance(double chance){
+            chanceOfNegSpread = chance;
+        }
+
+        // Getters
+        public int getLikableKingScore(){
+            return king;
+        }
+
+        public int getLikableGoodsMercScore(){
+            return goodsMerchants;
+        }
+
+        public int getLikableSmithyScore(){
+            return smithy;
+        }
+
+        public int getLikableNarratorScore(){
+            return narrator;
+        }
+
+        public double getLikablePosSpreadChance(){
+            return chanceOfPosSpread;
+        }
+
+        public double getLikableNegSpreadChance(){
+            return chanceOfNegSpread;
+        }
     }
 
     public static class PlayGrid{
