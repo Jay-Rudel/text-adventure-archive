@@ -305,10 +305,10 @@ public class Types {
     }
 
     public static class Armor{
-        private Helmet helm;
-        private Chest chest;
-        private Legging legs;
-        private Boots boots;
+        public Helmet helm;
+        public Chest chest;
+        public Legging legs;
+        public Boots boots;
     }
 
     public static class Likable{
@@ -492,7 +492,7 @@ public class Types {
         private int mana;
         private int spellSlots;
 
-        private Armor armorSet;
+        public Armor armorSet;
         private double OverallDamageResistance; //Total Damage Resistance of all armor
         Weapon usingWeapon;
 
