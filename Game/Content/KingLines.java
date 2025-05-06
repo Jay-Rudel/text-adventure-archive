@@ -9,7 +9,7 @@ public class KingLines {
     public void KingLines_Greating(Player player) {
         int randomGreeting; // Total number of options within each section: 6 rand() % 6 + 1 will make a 1-6;
 
-        if (player.getFriendshipKing() > 100) { // King likes you! good job!
+        if (player.friendly.getLikableKingScore() > 100) { // King likes you! good job!
             System.out.println("Ahh there you are! My day just keeps getting brighter!");
             System.out.println("");
             System.out.println("");
@@ -17,7 +17,7 @@ public class KingLines {
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() > 50) { // King doesnt hate you but doesnt fully like you either
+        else if (player.friendly.getLikableKingScore() > 50) { // King doesnt hate you but doesnt fully like you either
             System.out.println("The line you walk is thin, yet you have kept your balance. Good work.\n");
             System.out.println("You have proven worthy. Let us see if you keep doing so.\n");
             System.out.println("");
@@ -25,7 +25,7 @@ public class KingLines {
             System.out.println("");
             System.out.println("");
         }
-        else if (player.getFriendshipKing() > -50 && player.getFriendshipKing() < 50) { // Completely Neutral
+        else if (player.friendly.getLikableKingScore() > -50 && player.friendly.getLikableKingScore() < 50) { // Completely Neutral
             System.out.println("I see you. Speak or begone.\n");
             System.out.println("Don't waste my time, I am very busy.\n");
             System.out.println("State your business. I have things to attend to.\n");
@@ -33,7 +33,7 @@ public class KingLines {
             System.out.println("You have been granted minutes, not my favor. Say what you need to and be gone. I have things to do.\n");
             System.out.println("We are not ally nor foe—though your next words may change that.\n");
         } 
-        else if (player.getFriendshipKing() < -50) { // upset at the player but doesnt neccessarly want you to die
+        else if (player.friendly.getLikableKingScore() < -50) { // upset at the player but doesnt neccessarly want you to die
             System.out.println("");
             System.out.println("");
             System.out.println("");
@@ -41,7 +41,7 @@ public class KingLines {
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() < -100) { // King is pissed off with you
+        else if (player.friendly.getLikableKingScore() < -100) { // King is pissed off with you
             System.out.println("Even silence would be better company. \n");
             System.out.println("OH? Have you come back to face your exucution? \n");
             System.out.println("Ah the gods have seem to forsaken me, because you still live.\n");
@@ -57,27 +57,27 @@ public class KingLines {
     public  void KingLines_PlayerLeaving(Player player) {
         int randomChoice; // Total number of options within each section: 3+
 
-        if (player.getFriendshipKing() > 100) { // King likes you! good job!
+        if (player.friendly.getLikableKingScore() > 100) { // King likes you! good job!
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() > 50) { // King doesnt hate you but doesnt fully like you either
+        else if (player.friendly.getLikableKingScore() > 50) { // King doesnt hate you but doesnt fully like you either
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() > -50 && player.getFriendshipKing() < 50) { // Completely Neutral
+        else if (player.friendly.getLikableKingScore() > -50 && player.friendly.getLikableKingScore() < 50) { // Completely Neutral
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() < -50) { // upset at the player but doesnt neccessarly want to kill you
+        else if (player.friendly.getLikableKingScore() < -50) { // upset at the player but doesnt neccessarly want to kill you
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() < -100) { // King is pissed off with you
+        else if (player.friendly.getLikableKingScore() < -100) { // King is pissed off with you
             System.out.println("");
             System.out.println("");
             System.out.println("");
@@ -92,27 +92,27 @@ public class KingLines {
     public void KingLines_StartingQuest(Player player) {
         int randomChoice; // Total number of options within each section: 3+
 
-        if (player.getFriendshipKing() > 100) { // King likes you! good job!
+        if (player.friendly.getLikableKingScore() > 100) { // King likes you! good job!
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() > 50) { // King doesnt hate you but doesnt fully like you either
+        else if (player.friendly.getLikableKingScore() > 50) { // King doesnt hate you but doesnt fully like you either
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() > -50 && player.getFriendshipKing() < 50) { // Completely Neutral
+        else if (player.friendly.getLikableKingScore() > -50 && player.friendly.getLikableKingScore() < 50) { // Completely Neutral
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() < -50) { // upset at the player but doesnt neccessarly want to kill you
+        else if (player.friendly.getLikableKingScore() < -50) { // upset at the player but doesnt neccessarly want to kill you
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() < -100) { // King is pissed off with you
+        else if (player.friendly.getLikableKingScore() < -100) { // King is pissed off with you
             System.out.println("");
             System.out.println("");
             System.out.println("");
@@ -126,27 +126,27 @@ public class KingLines {
     public void KingLines_ReturnsWhileOnQuest(Player player) {
         int randomChoice; // Total number of options within each section: 3+
 
-        if (player.getFriendshipKing() > 100) { // King likes you! good job!
+        if (player.friendly.getLikableKingScore() > 100) { // King likes you! good job!
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() > 50) { // King doesnt hate you but doesnt fully like you either
+        else if (player.friendly.getLikableKingScore() > 50) { // King doesnt hate you but doesnt fully like you either
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() > -50 && player.getFriendshipKing() < 50) { // Completely Neutral
+        else if (player.friendly.getLikableKingScore() > -50 && player.friendly.getLikableKingScore() < 50) { // Completely Neutral
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() < -50) { // upset at the player but doesnt neccessarly want to kill you
+        else if (player.friendly.getLikableKingScore() < -50) { // upset at the player but doesnt neccessarly want to kill you
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() < -100) { // King is pissed off with you
+        else if (player.friendly.getLikableKingScore() < -100) { // King is pissed off with you
             System.out.println("");
             System.out.println("");
             System.out.println("");
@@ -156,27 +156,27 @@ public class KingLines {
     public void KingLines_LeavingWhileOnQuest(Player player) {
         int randomChoice; // Total number of options within each section: 3+
 
-        if (player.getFriendshipKing() > 100) { // King likes you! good job!
+        if (player.friendly.getLikableKingScore() > 100) { // King likes you! good job!
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() > 50) { // King doesnt hate you but doesnt fully like you either
+        else if (player.friendly.getLikableKingScore() > 50) { // King doesnt hate you but doesnt fully like you either
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() > -50 && player.getFriendshipKing() < 50) { // Completely Neutral
+        else if (player.friendly.getLikableKingScore() > -50 && player.friendly.getLikableKingScore() < 50) { // Completely Neutral
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() < -50) { // upset at the player but doesnt neccessarly want to kill you
+        else if (player.friendly.getLikableKingScore() < -50) { // upset at the player but doesnt neccessarly want to kill you
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() < -100) { // King is pissed off with you
+        else if (player.friendly.getLikableKingScore() < -100) { // King is pissed off with you
             System.out.println("");
             System.out.println("");
             System.out.println("");
@@ -190,27 +190,27 @@ public class KingLines {
         int randomChoice; // Total number of options within each section: 3+
         // This template has an example of at least 3 options
 
-        if (player.getFriendshipKing() > 100) { // King likes you! good job!
+        if (player.friendly.getLikableKingScore() > 100) { // King likes you! good job!
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() > 50) { // King doesnt hate you but doesnt fully like you either
+        else if (player.friendly.getLikableKingScore() > 50) { // King doesnt hate you but doesnt fully like you either
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() > -50 && player.getFriendshipKing() < 50) { // Completely Neutral
+        else if (player.friendly.getLikableKingScore() > -50 && player.friendly.getLikableKingScore() < 50) { // Completely Neutral
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() < -50) { // upset at the player but doesnt neccessarly want to kill you
+        else if (player.friendly.getLikableKingScore() < -50) { // upset at the player but doesnt neccessarly want to kill you
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() < -100) { // King is pissed off with you
+        else if (player.friendly.getLikableKingScore() < -100) { // King is pissed off with you
             System.out.println("");
             System.out.println("");
             System.out.println("");
@@ -228,27 +228,27 @@ public class KingLines {
         int randomChoice; // Total number of options within each section: 3+
         // This template has an example of at least 3 options
 
-        if (player.getFriendshipKing() > 100) { // King likes you! good job!
+        if (player.friendly.getLikableKingScore() > 100) { // King likes you! good job!
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() > 50) { // King doesnt hate you but doesnt fully like you either
+        else if (player.friendly.getLikableKingScore() > 50) { // King doesnt hate you but doesnt fully like you either
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() > -50 && player.getFriendshipKing() < 50) { // Completely Neutral
+        else if (player.friendly.getLikableKingScore() > -50 && player.friendly.getLikableKingScore() < 50) { // Completely Neutral
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() < -50) { // upset at the player but doesnt neccessarly want to kill you
+        else if (player.friendly.getLikableKingScore() < -50) { // upset at the player but doesnt neccessarly want to kill you
             System.out.println("");
             System.out.println("");
             System.out.println("");
         } 
-        else if (player.getFriendshipKing() < -100) { // King is pissed off with you
+        else if (player.friendly.getLikableKingScore() < -100) { // King is pissed off with you
             System.out.println("");
             System.out.println("");
             System.out.println("");
