@@ -1,6 +1,5 @@
 package Game;
 import java.util.Random;
-
 import Game.Types.*;
 
 public class EnemyTypes {
@@ -9,21 +8,21 @@ public class EnemyTypes {
  * choice: if 0 then it will randomize
  */
 void LowTier(Enemy newEnemy, int choice){
-    newEnemy.setMonsterType(0);
+    newEnemy.setEnemyType(0);
 }
 
 /**
  * choice: if 0 then it will randomize
  */
 void MidTier(Enemy newEnemy, int choice){
-    newEnemy.setMonsterType(1);
+    newEnemy.setEnemyType(1);
 }
 
 /**
  * choice: if 0 then it will randomize
  */
 void HighTier(Enemy newEnemy, int choice){
-    newEnemy.setMonsterType(2);
+    newEnemy.setEnemyType(2);
 }
 
 /**
@@ -36,34 +35,35 @@ void HighTier(Enemy newEnemy, int choice){
  */
 void bosses(Enemy newEnemy, int choice){
     int randomNumber;
+    Random rand = new Random();
     if(choice != 0){
         randomNumber = choice;
     }
     else{
-        randomNumber = rand() % 5;
+        randomNumber = rand.nextInt(5) + 1;
         randomNumber++;
     }
     
     if(randomNumber == 1){
-        newEnemy.setMonsterName("Frost Lich");
+        newEnemy.setEnemyName("Frost Lich");
     }
     else if(randomNumber == 2){
-        newEnemy.setMonsterName("Dark Lich");
+        newEnemy.setEnemyName("Dark Lich");
     }
     else if(randomNumber == 3){
-        newEnemy.setMonsterName("Dragon");
+        newEnemy.setEnemyName("Dragon");
     }
     else if(randomNumber == 4){
-        newEnemy.setMonsterName("Naga");
+        newEnemy.setEnemyName("Naga");
     }
     else{
-        newEnemy.setMonsterName("Necromancer");
+        newEnemy.setEnemyName("Necromancer");
     }
 
-    newEnemy.setMonsterType(3);
-    newEnemy.setdamage(25);
-    newEnemy.setHP(500);
-    newEnemy.setAlive();
-    newEnemy.setDamageResist(0.3); // 30% damage Resist. If hit for 100 only 70 actually gets applied;
+    newEnemy.setEnemyType(3);
+    newEnemy.setEnemyDamge(25);
+    newEnemy.setEnemyHP(500);
+    newEnemy.setIsEnemyAlive(true);
+    newEnemy.setEnemyDmgResist(0.3); // 30% damage Resist. If hit for 100 only 70 actually gets applied;
 } 
 }
