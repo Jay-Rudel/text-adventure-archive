@@ -7,27 +7,27 @@ public class SmithyLines {
     public void SmithyLines_Greating(Player player){
         int randomChoice; // Total number of options within each section: 3+ 
     
-        if(player.getFriendshipSmithy() > 100){ // Smithy likes you! good job!
+        if(player.friendly.getLikableSmithyScore() > 100){ // Smithy likes you! good job!
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipSmithy() >50){ // Smithy doesnt hate you but doesnt fully like you either
+        else if(player.friendly.getLikableSmithyScore() >50){ // Smithy doesnt hate you but doesnt fully like you either
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipSmithy() > -50 && player.getFriendshipSmithy() < 50){ // Completely Neutral
+        else if(player.friendly.getLikableSmithyScore() > -50 && player.friendly.getLikableSmithyScore() < 50){ // Completely Neutral
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipSmithy() < -50){ // upset at the player but doesnt neccessarly want to kill you
+        else if(player.friendly.getLikableSmithyScore() < -50){ // upset at the player but doesnt neccessarly want to kill you
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipSmithy() < -100){ // Smithy is pissed off with you
+        else if(player.friendly.getLikableSmithyScore() < -100){ // Smithy is pissed off with you
             System.out.println("");
             System.out.println("");
             System.out.println("");
@@ -37,27 +37,27 @@ public class SmithyLines {
     public void SmithyLines_Leaving(Player player){
         int randomChoice; // Total number of options within each section: 3+ 
     
-        if(player.getFriendshipSmithy() > 100){ // Smithy likes you! good job!
+        if(player.friendly.getLikableSmithyScore() > 100){ // Smithy likes you! good job!
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipSmithy() >50){ // Smithy doesnt hate you but doesnt fully like you either
+        else if(player.friendly.getLikableSmithyScore() >50){ // Smithy doesnt hate you but doesnt fully like you either
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipSmithy() > -50 && player.getFriendshipSmithy() < 50){ // Completely Neutral
+        else if(player.friendly.getLikableSmithyScore() > -50 && player.friendly.getLikableSmithyScore() < 50){ // Completely Neutral
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipSmithy() < -50){ // upset at the player but doesnt neccessarly want to kill you
+        else if(player.friendly.getLikableSmithyScore() < -50){ // upset at the player but doesnt neccessarly want to kill you
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipSmithy() < -100){ // Smithy is pissed off with you
+        else if(player.friendly.getLikableSmithyScore() < -100){ // Smithy is pissed off with you
             System.out.println("");
             System.out.println("");
             System.out.println("");
@@ -74,27 +74,27 @@ public class SmithyLines {
         int randomChoice; // Total number of options within each section: 3+ 
         //This template has an example of at least 3 options
     
-        if(player.getFriendshipSmithy() > 100){ // Smithy likes you! good job!
+        if(player.friendly.getLikableSmithyScore() > 100){ // Smithy likes you! good job!
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipSmithy() >50){ // Smithy doesnt hate you but doesnt fully like you either
+        else if(player.friendly.getLikableSmithyScore() >50){ // Smithy doesnt hate you but doesnt fully like you either
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipSmithy() > -50 && player.getFriendshipSmithy() < 50){ // Completely Neutral
+        else if(player.friendly.getLikableSmithyScore() > -50 && player.friendly.getLikableSmithyScore() < 50){ // Completely Neutral
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipSmithy() < -50){ // upset at the player but doesnt neccessarly want to kill you
+        else if(player.friendly.getLikableSmithyScore() < -50){ // upset at the player but doesnt neccessarly want to kill you
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if(player.getFriendshipSmithy() < -100){ // Smithy is pissed off with you
+        else if(player.friendly.getLikableSmithyScore() < -100){ // Smithy is pissed off with you
             System.out.println("");
             System.out.println("");
             System.out.println("");

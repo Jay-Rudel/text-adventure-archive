@@ -11,12 +11,12 @@ public class ShopKeepLines {
             System.out.println("");
             System.out.println("");
         }
-        else if(player.friendly.getLikableGoodsMercScore() >50){ // Shop Keepers dont hate you but dont fully like you either
+        else if(player.friendly.getLikableGoodsMercScore() > 50){ // Shop Keepers dont hate you but dont fully like you either
             System.out.println("");
             System.out.println("");
             System.out.println("");
         }
-        else if((player.friendly.getLikableGoodsMercScore() > -50) && (player.friendly.getLikableGoodsMercScore())){ // Completely Neutral
+        else if(player.friendly.getLikableGoodsMercScore() > -50 && player.friendly.getLikableGoodsMercScore() < 50){ // Completely Neutral
             System.out.println("");
             System.out.println("");
             System.out.println("");
