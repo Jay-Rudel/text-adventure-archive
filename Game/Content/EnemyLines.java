@@ -199,6 +199,7 @@ public class EnemyLines {
      * Type = is the type of monster ie. Boss_
      * Template = what is happening; ie. Start()
      */
+    @SuppressWarnings("unused")
     private void EnemyLines_Type_Template(Enemy enemy){
         //This template has an example of at least 3 options
         Random rand = new Random();

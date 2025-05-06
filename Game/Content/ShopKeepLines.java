@@ -131,6 +131,7 @@ public class ShopKeepLines {
      * The following code is a template. This is can not be used outside this file.
      * On its own this function does nothing. You must change and provide things for it to work.
      */
+    @SuppressWarnings("unused")
     private void ShopKeeperLines_Template(Player player){
         Random rand = new Random();
         int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+ 

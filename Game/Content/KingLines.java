@@ -381,6 +381,7 @@ public class KingLines {
      * On its own this function does nothing. You must change and provide things for
      * it to work.
      */
+    @SuppressWarnings("unused")
     private void KingLines_Template(Player player) {
         Random rand = new Random();
         int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+
