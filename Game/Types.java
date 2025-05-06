@@ -496,7 +496,7 @@ public class Types {
         private double OverallDamageResistance; //Total Damage Resistance of all armor
         Weapon usingWeapon;
 
-        private Likable friendly;
+        public Likable friendly;
 
 // ===================================================== Setters
 
