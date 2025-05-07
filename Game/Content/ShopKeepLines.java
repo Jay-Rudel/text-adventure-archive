@@ -4,7 +4,7 @@ import Game.Types.*;
 import java.util.Random;
 
 public class ShopKeepLines {
-    void ShopKeepersGreating(Player player){
+    public void ShopKeepersGreating(Player player){
         Random rand = new Random();
         int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+ 
     
@@ -65,7 +65,7 @@ public class ShopKeepLines {
         }
     }
     
-    void ShopKeepersLeaving(Player player){
+    public void ShopKeepersLeaving(Player player){
         Random rand = new Random();
         int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+ 
     
