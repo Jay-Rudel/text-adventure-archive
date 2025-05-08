@@ -28,11 +28,15 @@ public class ImformationPrints {
     public void InformationPrints_CoolInformation(){
         System.out.println("Here is some cool information about this project:");
         System.out.println("\tHow many files: 14");
+        System.out.println("\t\tThere were a total of 14 files in c before being depricated and transfered to c");
         System.out.println("\tHow many custom lines:");
         System.out.println("\tTotal lines of code: ");
+        System.out.println("\tTotal number of commits: ");
     }
 
     public void InformationPrints_Acknowledgments(){
-
+        System.out.println("I Would like to give a special thank you to the people below.");
+        System.out.println("\tMy Good friend Edude, thank you for helping me with some of the lines");
+        System.out.println();
     }
 }

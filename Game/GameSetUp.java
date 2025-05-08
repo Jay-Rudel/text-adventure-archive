@@ -5,7 +5,7 @@ import Game.Types.*;
 public class GameSetUp {
 
 
-    private void GameSetUp_setHomeLocation(PlayGrid homeGrid[][], int gameSize){
+    private static void GameSetUp_setHomeLocation(PlayGrid homeGrid[][], int gameSize){
         // Want to set up the Starting location at the dead center of the board. with a few execeptions
         Random rand = new Random();
         if(gameSize == 1){ // 1 by 1 grid
@@ -29,7 +29,7 @@ public class GameSetUp {
         }  
     }
 
-    private void GameSetUp_setRandomCastles(PlayGrid homeGrid[][], int gameSize){
+    private static void GameSetUp_setRandomCastles(PlayGrid homeGrid[][], int gameSize){
         Random rand = new Random();
         if(gameSize == 1){ // 1 by 1 grid
             System.out.println("PlayGrid is too small to be able to add more items. No more space for a Castle.\n");
@@ -61,7 +61,7 @@ public class GameSetUp {
      * Grid 3x3 = 1
      * Grid 5x5 = 2.77 rounded down so 2
      */
-    private void GameSetUp_setRandomTowns(PlayGrid homeGrid[][], int gameSize){
+    private static void GameSetUp_setRandomTowns(PlayGrid homeGrid[][], int gameSize){
         Random rand = new Random();
         
         if(gameSize == 1){ // 1 by 1 grid
@@ -83,7 +83,7 @@ public class GameSetUp {
         }
     }
 
-    private void GameSetUp_setBossMonster(PlayGrid homeGrid[][], int gameSize){
+    private static void GameSetUp_setBossMonster(PlayGrid homeGrid[][], int gameSize){
         Random rand = new Random();
         
         if(gameSize == 1){ // 1 by 1 grid
@@ -98,8 +98,34 @@ public class GameSetUp {
         }
     }
 
-    private void GameSetUp_setEntireGridUp(PlayGrid homeGrid[][], int gameSize){
-
+    private static void GameSetUp_setEntireGridUp(PlayGrid homeGrid[][], int gameSize){
+        for(int i = 0; i < gameSize - 1; i++){
+            for(int j = 0; j < gameSize - 1; j++){
+                homeGrid[i][j].setIsCurrentLocation(false);    
+                homeGrid[i][j].setCanMoveNorth(true);
+                homeGrid[i][j].setCanMoveEast(true);;
+                homeGrid[i][j].setCanMoveSouth(true);
+                homeGrid[i][j].setCanMoveWest(true);
+                
+                homeGrid[i][j].setCastleTile(false);
+                homeGrid[i][j].setTownTile(false);
+                homeGrid[i][j].setBossTile(false);
+                homeGrid[i][j].setHasVisited(false);
+    
+                if(i == 0){
+                    homeGrid[0][j].setCanMoveNorth(true);
+                }
+                if(i == gameSize - 1){
+                    homeGrid[i][j].setCanMoveSouth(true);;
+                }
+                if(j == 0){
+                    homeGrid[i][0].setCanMoveWest(true);
+                }
+                if(j == gameSize - 1){
+                    homeGrid[i][j].setCanMoveEast(false);
+                }
+            }
+        }
     }
 
     /**
@@ -107,7 +133,7 @@ public class GameSetUp {
      * @param homeGrid the main grid :) 
      * @param gameSize size of the grid
      */
-    public void GameSetUp_SetPlayGridToReady(PlayGrid homeGrid[][], int gameSize){
+    public static void GameSetUp_SetPlayGridToReady(PlayGrid homeGrid[][], int gameSize){
         GameSetUp_setEntireGridUp(homeGrid, gameSize); // Sets all tiles to empty and what not :)
         GameSetUp_setHomeLocation(homeGrid, gameSize);
         GameSetUp_setRandomCastles(homeGrid, gameSize);
