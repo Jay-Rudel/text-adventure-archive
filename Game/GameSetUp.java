@@ -99,8 +99,8 @@ public class GameSetUp {
     }
 
     private static void GameSetUp_setEntireGridUp(PlayGrid homeGrid[][], int gameSize){
-        for(int i = 0; i < gameSize - 1; i++){
-            for(int j = 0; j < gameSize - 1; j++){
+        for(int i = 0; i < gameSize; i++){
+            for(int j = 0; j < gameSize; j++){
                 homeGrid[i][j].setIsCurrentLocation(false);    
                 homeGrid[i][j].setCanMoveNorth(true);
                 homeGrid[i][j].setCanMoveEast(true);;
@@ -134,6 +134,14 @@ public class GameSetUp {
      * @param gameSize size of the grid
      */
     public static void GameSetUp_SetPlayGridToReady(PlayGrid homeGrid[][], int gameSize){
+
+        // Setting the game up
+        for (int i = 0; i < gameSize; i++) {
+            for (int j = 0; j < gameSize; j++) {
+                homeGrid[i][j] = new PlayGrid();
+            }
+        }
+
         GameSetUp_setEntireGridUp(homeGrid, gameSize); // Sets all tiles to empty and what not :)
         GameSetUp_setHomeLocation(homeGrid, gameSize);
         GameSetUp_setRandomCastles(homeGrid, gameSize);

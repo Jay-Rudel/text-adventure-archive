@@ -1,27 +1,27 @@
 package Game;
 import Game.Types.*;
 
-public class ImformationPrints {
-    public void InformationPrints_PrintGameField(PlayGrid homeGrid[][], int gameSize){
+public class InformationPrints {
+    public static void InformationPrints_PrintGameField(PlayGrid homeGrid[][], int gameSize){
         for(int i = 0; i < gameSize; i++){
             for(int j = 0; j < gameSize; j++){
                 if(homeGrid[i][j].getIsCurrentLocation()){
-                    System.out.println("[x] ");
+                    System.out.print("[x] ");
                 }
                 else if(homeGrid[i][j].getIsCastleTile() && homeGrid[i][j].getHasVisited()){
-                    System.out.println("[C] ");
+                    System.out.print("[C] ");
                 }
                 else if(homeGrid[i][j].getIsTownTile() && homeGrid[i][j].getHasVisited()){
-                    System.out.println("[T] ");
+                    System.out.print("[T] ");
                 }
                 else if(homeGrid[i][j].getIsBossTile() && homeGrid[i][j].getHasVisited()){
-                    System.out.println("[B] ");
+                    System.out.print("[B] ");
                 }
                 else{
-                    System.out.println("[ ] ");
+                    System.out.print("[ ] ");
                 }
             }
-            System.out.println("");
+            System.out.println();
         }
     }
 

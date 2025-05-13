@@ -1,5 +1,6 @@
 package Game;
 
-public class GameLauncher {
+public class GameGridVisualizer {
     // Future file for a GUI for the GAME
+    //
 }
