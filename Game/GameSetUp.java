@@ -5,7 +5,7 @@ import Game.Types.*;
 public class GameSetUp {
 
 
-    private static void GameSetUp_setHomeLocation(PlayGrid homeGrid[][], int gameSize){
+    private static void GameSetUp_setHomeLocation(PlayGrid[][] homeGrid, int gameSize){
         // Want to set up the Starting location at the dead center of the board. with a few execeptions
         Random rand = new Random();
         if(gameSize == 1){ // 1 by 1 grid
@@ -29,7 +29,7 @@ public class GameSetUp {
         }  
     }
 
-    private static void GameSetUp_setRandomCastles(PlayGrid homeGrid[][], int gameSize){
+    private static void GameSetUp_setRandomCastles(PlayGrid[][] homeGrid, int gameSize){
         Random rand = new Random();
         if(gameSize == 1){ // 1 by 1 grid
             System.out.println("PlayGrid is too small to be able to add more items. No more space for a Castle.\n");
@@ -61,7 +61,7 @@ public class GameSetUp {
      * Grid 3x3 = 1
      * Grid 5x5 = 2.77 rounded down so 2
      */
-    private static void GameSetUp_setRandomTowns(PlayGrid homeGrid[][], int gameSize){
+    private static void GameSetUp_setRandomTowns(PlayGrid[][] homeGrid, int gameSize){
         Random rand = new Random();
         
         if(gameSize == 1){ // 1 by 1 grid
@@ -83,7 +83,7 @@ public class GameSetUp {
         }
     }
 
-    private static void GameSetUp_setBossMonster(PlayGrid homeGrid[][], int gameSize){
+    private static void GameSetUp_setBossMonster(PlayGrid[][] homeGrid, int gameSize){
         Random rand = new Random();
         
         if(gameSize == 1){ // 1 by 1 grid
@@ -98,7 +98,7 @@ public class GameSetUp {
         }
     }
 
-    private static void GameSetUp_setEntireGridUp(PlayGrid homeGrid[][], int gameSize){
+    private static void GameSetUp_setEntireGridUp(PlayGrid[][] homeGrid, int gameSize){
         for(int i = 0; i < gameSize; i++){
             for(int j = 0; j < gameSize; j++){
                 homeGrid[i][j].setIsCurrentLocation(false);    
@@ -133,7 +133,7 @@ public class GameSetUp {
      * @param homeGrid the main grid :) 
      * @param gameSize size of the grid
      */
-    public static void GameSetUp_SetPlayGridToReady(PlayGrid homeGrid[][], int gameSize){
+    public static void GameSetUp_SetPlayGridToReady(PlayGrid[][] homeGrid, int gameSize){
 
         // Setting the game up
         for (int i = 0; i < gameSize; i++) {

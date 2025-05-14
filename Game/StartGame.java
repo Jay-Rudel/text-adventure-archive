@@ -14,7 +14,7 @@ public class StartGame {
         System.out.println("Please enter a size for the play area: ");
         // scanf("%d", &gameSize);
 
-        PlayGrid playArea[][] = new PlayGrid[gameSize][gameSize];
+        PlayGrid[][] playArea = new PlayGrid[gameSize][gameSize];
 
         // User player = new User;
 
@@ -24,9 +24,9 @@ public class StartGame {
         boolean toQuit = false;
         String userInput = "";
         
-        while(!toQuit && player.getisAlive() != false){
+        // while(!toQuit && player.getisAlive() != false){
 
-        }
+        // }
         InformationPrints.InformationPrints_PrintGameField(playArea, gameSize);
     }
 }
