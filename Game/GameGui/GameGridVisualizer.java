@@ -1,4 +1,4 @@
-package Game;
+package Game.GameGui;
 
 import java.awt.Color;
 import java.awt.event.ActionEvent;
@@ -12,13 +12,4 @@ import javax.swing.JLabel;
 
 public class GameGridVisualizer extends JPanel{
     // Future file for a GUI for the GAME
-    // Colors
-        // Black - (FOG OF WAR)
-        // White - Visited
-        // Pruple - Castle
-        // Red - Enemy & Visited
-        // Blue - Town
-        // Green - Current Location
-
-
 }
