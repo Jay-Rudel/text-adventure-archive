@@ -1,12 +1,15 @@
 package Game.GameGui;
 
+import java.awt.Point;
+import javax.swing.JButton;
+
 /**
  * A custom Tile that knows it's row & col coordinates, What type of tile it is.
  * Ie. Boss, Castle, Current location, town, and if its been visited or not.
  * 
  * @author Jay Rudel
  */
-public class GameGridTile {
+public class GameGridTile extends JButton{
     private int row;
     private int col;
     private boolean bossTile;
@@ -88,5 +91,22 @@ public class GameGridTile {
      */
     public void setHidden(boolean status){
         isHidden = status;
+    }
+
+    /**
+	 * Return a Point with (x=row, y=column) coordinates corresponding to this
+	 * TileButton's location in a grid.
+	 * @return a Point with (x=row, y=column) coordinates
+	 */
+	public Point getLocation() {
+		return new Point(row, col);
+	}
+
+    public int getXCord(){
+        return row;
+    }
+
+    public int getYCord(){
+        return col;
     }
 }
