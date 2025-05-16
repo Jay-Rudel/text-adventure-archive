@@ -1,5 +1,3 @@
-package Game.Content;
-
 import Game.Types.*;
 import java.util.Random;
 

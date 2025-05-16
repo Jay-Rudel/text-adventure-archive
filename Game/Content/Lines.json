@@ -2,17 +2,17 @@
     "KingLines":{
         "greeting":{
             "favors":{
-                "size" : "2",
+                "size" : "1",
                 "lines":{
-                    "line1":{"text" : "Ahh there you are! My day just keeps getting brighter!"},
-                    "line2":{"text" : "Temp"}
+                    "line1":{"text" : "Ahh there you are! My day just keeps getting brighter!"}
                 }
             },
 
             "likes":{
-                "size" : "1",
+                "size" : "2",
                 "lines":{
-                    "line1":{"text" : "Temp"}
+                    "line1":{"text" : "The line you walk is thin, yet you have kept your balance. Good work."},
+                    "line2":{"text" : "You have proven worthy. Let us see if you keep doing so."}
                 }
             },
 
@@ -29,17 +29,21 @@
             },
 
             "dislikes":{
-                "size" : "2",
+                "size" : "1",
                 "lines":{
-                    "line1":{},
-                    "line2":{}
+                    "line1":{"text" : ""}
                 }
             },
 
-            "hates":{
-                "size" : "1",
+             "hates":{
+                "size" : "6",
                 "lines":{
-                    "line1":{"text" : "temp"}
+                    "line1":{"text" : "Even silence would be better company."},
+                    "line2":{"text" : "OH? Have you come back to face your exucution?"},
+                    "line3":{"text" : "Ah the gods have seem to forsaken me, because you still live."},
+                    "line4":{"text" : "You dare darken my delightful day once again?"},
+                    "line5":{"text" : "The jester returns at last. and yet no one is laughing."},
+                    "line6":{"text" : "You seem to be very brave, or very foolish to show your face so soon."}
                 }
             }
         }

@@ -1,7 +1,6 @@
-package Game.Content;
-
 import java.util.Random;
 
+import Game.Types;
 import Game.Types.*;
 
 public class KingLines {
