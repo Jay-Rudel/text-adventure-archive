@@ -1,0 +1,53 @@
+{
+    "KingLines":{
+        "greeting":{
+            "favors":{
+                "size" : "2",
+                "lines":{
+                    "line1":{"text" : "Ahh there you are! My day just keeps getting brighter!"},
+                    "line2":{"text" : "Temp"}
+                }
+            },
+
+            "likes":{
+                "size" : "1",
+                "lines":{
+                    "line1":{"text" : "Temp"}
+                }
+            },
+
+            "neutral":{
+                "size" : "6",
+                "lines":{
+                    "line1":{"text" : "I see you. Speak or begone."},
+                    "line2":{"text" : "Don't waste my time, I am very busy."},
+                    "line3":{"text" : "State your business. I have things to attend to."},
+                    "line4":{"text" : "You have an audience, say what you need to say, I am listening."},
+                    "line5":{"text" : "You have been granted minutes, not my favor. Say what you need to and be gone. I have things to do."},
+                    "line6":{"text" : "We are not ally nor foe—though your next words may change that."}
+                }
+            },
+
+            "dislikes":{
+                "size" : "2",
+                "lines":{
+                    "line1":{},
+                    "line2":{}
+                }
+            },
+
+            "hates":{
+                "size" : "1",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            }
+        }
+    },
+
+    "EnemyLines":{
+        "enters":{
+            "text": "hello There."
+        }
+    }
+}
