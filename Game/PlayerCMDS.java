@@ -1,31 +1,10 @@
 package Game;
-import Game.Types.*;
 
-public class PlayerCMDS {
-    public static void PlayerCMDS_Setup(Player player){
-        // Armor
+public class PlayerCMDS extends Player{
+    private Player player;
 
-        // Weapon
-
-        // Friendly
-        // player->friendly.chanceOfNegSpread = 0.3; // 3 %
-        // player->friendly.chanceOfPosSpread = 0.3; // 3 %
-        // player->friendly.goodsMerchants = 0; // Neutral
-        // player->friendly.Smithie = 0;
-        // player->friendly.king = 0;
-        // player->friendly.narrator = 100; // Starts at max and can go down
-        // Normal Setup;
-        player.setIsAlive(true);
-        player.setCanRest(true);
-        player.setCurrHP(100);
-        player.setMaxHP(100);
-        player.setCurrGold(50);
-        player.setNumHealthPots(10);
-
-        player.setMana(100);
-        player.setSpellSlots(10);
-
-        player.setOverallResist(0);
+    public PlayerCMDS(Player player){
+        this.player = player;
     }
 
     /**
@@ -33,7 +12,7 @@ public class PlayerCMDS {
      * @param player - The player
      * @return the total amount of damage
      */
-    public static int PlayerCMDS_TotalDMG(Player player){
+    public int PlayerCMDS_TotalDMG(){
         int totalDmg = 0;
         totalDmg += player.usingWeapon.Weapon_getDamage();
         totalDmg += player.armorSet.boots.Boots_getIncreaseDMG();
@@ -49,7 +28,7 @@ public class PlayerCMDS {
      * @param player - The player
      * @return total health using
      */
-    public static int PlayerCMDS_gettotalHealth(Player player){
+    public int PlayerCMDS_gettotalHealth(){
         int health = 0;
         health += player.getMaxHP();
         health += player.armorSet.boots.Boots_getIncreaseHP();
@@ -63,8 +42,8 @@ public class PlayerCMDS {
      * Sets up the max health of a player
      * @param player
      */
-    public static void PlayerCMDS_setTotalHealth(Player player){
-        player.setMaxHP(PlayerCMDS_gettotalHealth(player));
+    public void PlayerCMDS_setTotalHealth(){
+        player.setMaxHP(PlayerCMDS_gettotalHealth());
     }
 
     /**
@@ -72,7 +51,7 @@ public class PlayerCMDS {
      * @param player - The player
      * @return total dmgResist
      */
-    public static double PlayerCMDS_totalDMGResist(Player player){
+    public double PlayerCMDS_totalDMGResist(){
         double dmgResist = 0.0;
         // dmgResist += player.
         dmgResist += player.armorSet.boots.Boots_getDamageResistPercent();
@@ -83,11 +62,11 @@ public class PlayerCMDS {
         return dmgResist;
     }
 
-    public static void PlayerCMDS_setTotalDMGResist(Player player){
+    public static void PlayerCMDS_setTotalDMGResist(){
         // player.
     }
 
-    public static void PlayerCMDS_UseHealthPotion(Player player){
+    public static void PlayerCMDS_UseHealthPotion(){
         // if(player->numHealthPotions > 0){
         //     if(player->currentHP == player->MAXHP){
         //         printf("Health potion will have no effect. Potion was not used.\n");
@@ -109,15 +88,7 @@ public class PlayerCMDS {
     /**
      * @param amount can be both negative or positive
      */
-    static void PlayerCMDS_StaticAddFriendly(Player player, int amount){
-
-    }
-
-    /**
-     * This is a template formula. This does not do any code. DON'T USE THIS CODE
-     */
-    @SuppressWarnings("Unused")
-    static void PlayerCMDS_Template(Player player){
+    static void PlayerCMDS_StaticAddFriendly(int amount){
 
     }
 }

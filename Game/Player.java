@@ -1,0 +1,111 @@
+import Game.Types.Armor;
+import Game.Types.Likable;
+import Game.Types.Weapon;
+
+public class Player {
+        private boolean isAlive;
+        private boolean canRest;
+        private String typeClass;
+        private int currentHP;
+        private int MAXHP; // Can be modified based on equipement armor
+        private int numHealthPotions;
+        private int currentGold;
+
+        private int mana;
+        private int spellSlots;
+
+        public Armor armorSet;
+        private double OverallDamageResistance; //Total Damage Resistance of all armor
+        Weapon usingWeapon;
+
+        public Likable friendly;
+
+        public Player(){
+            this.isAlive = true;
+            this.canRest = true;
+            this.typeClass = "";
+            this.currentHP = 100;
+            this.MAXHP = 100;
+            this.numHealthPotions = 10;
+            this.currentGold = 50;
+
+            this.mana = 100;
+            this.spellSlots = 10;
+        }
+
+// ===================================================== Setters
+
+        public void setIsAlive(boolean temp){
+            isAlive = temp;
+        }
+
+        public void setCanRest(boolean temp){
+            canRest = temp;
+        }
+
+        public void setTypeClass(String temp){
+            typeClass = temp;
+        }
+
+        public void setCurrHP(int temp){
+            currentHP = temp;
+        }
+
+        public void setMaxHP(int temp){
+            MAXHP = temp;
+        }
+
+        public void setNumHealthPots(int amount){
+            numHealthPotions = amount;
+        }
+
+        public void setCurrGold(int amount){
+            currentGold = amount;
+        }
+
+        public void setMana(int mana){
+            this.mana = mana;
+        }
+
+        public void setSpellSlots(int amount){
+            spellSlots = amount;
+        }
+
+// ===================================================== Getters
+        
+        public boolean getIsAlive(){
+            return isAlive;
+        }
+
+        public boolean getCanRest(){
+            return canRest;
+        }
+
+        public String getTypeClass(){
+            return typeClass;
+        }
+
+        public int getCurrHP(){
+            return currentHP;
+        }
+
+        public int getMaxHP(){
+            return MAXHP;
+        }
+
+        public int getNumHealthPots(){
+            return numHealthPotions;
+        }
+
+        public int getCurrGold(){
+            return currentGold;
+        }
+
+        public int getMana(){
+            return mana;
+        }
+
+        public int getSpellSlots(){
+            return spellSlots;
+        }
+}

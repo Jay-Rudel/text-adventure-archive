@@ -2,12 +2,13 @@ package Game;
 
 import Game.Types.*;
 import Game.GameSetUp.*;
-import Game.PlayerCMDS.*;
 import Game.InformationPrints.*;
+
+import Game.PlayerCMDS;
 
 public class StartGame {
     public static void main(String[] args) {
-
+        PlayerCMDS player = new PlayerCMDS(new Player());
         int gameSize = 3;
 
     
@@ -24,9 +25,9 @@ public class StartGame {
         boolean toQuit = false;
         String userInput = "";
         
-        // while(!toQuit && player.getisAlive() != false){
+        while(!toQuit && player.getIsAlive() != false){
 
-        // }
+        }
         InformationPrints.InformationPrints_PrintGameField(playArea, gameSize);
     }
 }
