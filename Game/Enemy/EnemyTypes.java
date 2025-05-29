@@ -1,5 +1,7 @@
-package Game;
+package Game.Enemy;
 import java.util.Random;
+
+import Game.Types;
 import Game.Types.*;
 
 public class EnemyTypes {

@@ -1,5 +1,6 @@
-package Game;
+package Game.Enemy;
 
+import Game.Types;
 import Game.Types.*;
 
 public class EnemyFight {
