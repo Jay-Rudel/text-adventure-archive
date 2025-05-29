@@ -1,8 +1,11 @@
+package Game;
+
 import Game.Types.Armor;
 import Game.Types.Likable;
 import Game.Types.Weapon;
 
 public class Player {
+        private String playerName;
         private boolean isAlive;
         private boolean canRest;
         private String typeClass;
@@ -12,6 +15,7 @@ public class Player {
         private int currentGold;
 
         private int mana;
+        private int maxMana;
         private int spellSlots;
 
         public Armor armorSet;
@@ -19,6 +23,9 @@ public class Player {
         Weapon usingWeapon;
 
         public Likable friendly;
+
+        private int lvl;
+        private double nextLvl;
 
         public Player(){
             this.isAlive = true;
@@ -31,6 +38,8 @@ public class Player {
 
             this.mana = 100;
             this.spellSlots = 10;
+            this.lvl = 1;
+            this.nextLvl = 0.0;
         }
 
 // ===================================================== Setters

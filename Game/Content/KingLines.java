@@ -1,13 +1,17 @@
+package Game.Content;
+
 import java.util.Random;
 
 import Game.Types;
 import Game.Types.*;
 
+import Game.PlayerCMDS;
+
 public class KingLines {
     /**
      * What the king will say when it enters the castle
      */
-    public void KingLines_Greating(Player player) {
+    public void KingLines_Greating(PlayerCMDS player) {
         Random rand = new Random();
         int randomGreeting = rand.nextInt(6); // Total number of options within each section: 6 rand() % 6 will make a 0-5;
 
@@ -56,7 +60,7 @@ public class KingLines {
     /**
      * What the king will say when the player leaves the castle.
      */
-    public  void KingLines_PlayerLeaving(Player player) {
+    public  void KingLines_PlayerLeaving(PlayerCMDS player) {
         Random rand = new Random();
         int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+
 
@@ -122,7 +126,7 @@ public class KingLines {
     /**
      * What the king will say when the player starts a brand new quest
      */
-    public void KingLines_StartingQuest(Player player) {
+    public void KingLines_StartingQuest(PlayerCMDS player) {
         Random rand = new Random();
         int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+
 
@@ -187,7 +191,7 @@ public class KingLines {
      * What the king will say when a player returns to the castle while a quest is
      * still going
      */
-    public void KingLines_ReturnsWhileOnQuest(Player player) {
+    public void KingLines_ReturnsWhileOnQuest(PlayerCMDS player) {
         Random rand = new Random();
         int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+
 
@@ -248,7 +252,7 @@ public class KingLines {
         }
     }
 
-    public void KingLines_LeavingWhileOnQuest(Player player) {
+    public void KingLines_LeavingWhileOnQuest(PlayerCMDS player) {
         Random rand = new Random();
         int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+
 
@@ -312,7 +316,7 @@ public class KingLines {
     /**
      * What the king will randomly say when a player completes a quest
      */
-    public void KingLines_ReturnsAtEndOfQuest(Player player) {
+    public void KingLines_ReturnsAtEndOfQuest(PlayerCMDS player) {
         Random rand = new Random();
         int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+
 
@@ -381,7 +385,7 @@ public class KingLines {
      * it to work.
      */
     @SuppressWarnings("unused")
-    private void KingLines_Template(Player player) {
+    private void KingLines_Template(PlayerCMDS player) {
         Random rand = new Random();
         int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+
         // This template has an example of at least 3 options

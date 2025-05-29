@@ -1,8 +1,11 @@
+package Game.Content;
+
 import Game.Types.*;
 import java.util.Random;
 
+import Game.PlayerCMDS;
 public class ShopKeepLines {
-    public void ShopKeepersGreating(Player player){
+    public void ShopKeepersGreating(PlayerCMDS player){
         Random rand = new Random();
         int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+ 
     
@@ -63,7 +66,7 @@ public class ShopKeepLines {
         }
     }
     
-    public void ShopKeepersLeaving(Player player){
+    public void ShopKeepersLeaving(PlayerCMDS player){
         Random rand = new Random();
         int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+ 
     
@@ -130,7 +133,7 @@ public class ShopKeepLines {
      * On its own this function does nothing. You must change and provide things for it to work.
      */
     @SuppressWarnings("unused")
-    private void ShopKeeperLines_Template(Player player){
+    private void ShopKeeperLines_Template(PlayerCMDS player){
         Random rand = new Random();
         int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+ 
         //This template has an example of at least 3 options

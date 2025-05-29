@@ -1,9 +1,12 @@
+package Game.Content;
+
 import Game.Types.*;
 import java.util.Random;
 
+import Game.PlayerCMDS;
 public class SmithyLines {
 
-    public void SmithyLines_Greating(Player player){
+    public void SmithyLines_Greating(PlayerCMDS player){
         Random rand = new Random();
         int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+ 
     
@@ -64,7 +67,7 @@ public class SmithyLines {
         }
     }
     
-    public void SmithyLines_Leaving(Player player){
+    public void SmithyLines_Leaving(PlayerCMDS player){
         Random rand = new Random();
         int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+ 
     
@@ -132,7 +135,7 @@ public class SmithyLines {
      * On its own this function does nothing. You must change and provide things for it to work.
      */
     @SuppressWarnings("unused")
-    private void SmithyLines_Template(Player player){
+    private void SmithyLines_Template(PlayerCMDS player){
         Random rand = new Random();
         int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+ 
         //This template has an example of at least 3 options

@@ -8,6 +8,7 @@ import Game.PlayerCMDS;
 
 public class StartGame {
     public static void main(String[] args) {
+        String playerName = "temp"; // FIXME: Readline for this. -> adding the future Saving 
         PlayerCMDS player = new PlayerCMDS(new Player());
         int gameSize = 3;
 
