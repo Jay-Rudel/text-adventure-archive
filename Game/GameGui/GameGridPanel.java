@@ -2,6 +2,7 @@ package Game.GameGui;
 
 import java.awt.Color;
 
+@SuppressWarnings("unused")
 public class GameGridPanel {
     // Colors
         // Black - (FOG OF WAR)
@@ -22,8 +23,8 @@ public class GameGridPanel {
      * @return Green - Current Location
      */
     private Color colorBasedOnPosition(){
-        return Color.black; // TODO: figure out how to color based on position
-        // FIXME: Below is just a basic layout. Not sure if it will work
+        return Color.black; // TODo: figure out how to color based on position
+        // FIXMe: Below is just a basic layout. Not sure if it will work
     //     if(isHidden){
     //         return Color.black;
     //     }

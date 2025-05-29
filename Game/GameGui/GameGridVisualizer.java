@@ -10,6 +10,7 @@ import javax.swing.JButton;
 import javax.swing.JComboBox;
 import javax.swing.JLabel;
 
+@SuppressWarnings("unused")
 public class GameGridVisualizer extends JPanel{
     // Future file for a GUI for the GAME
 }
