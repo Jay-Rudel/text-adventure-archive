@@ -25,7 +25,8 @@ public class Player {
         public Likable friendly;
 
         private int lvl;
-        private double nextLvl;
+        private int xpNeeded;
+        private int currentXP;
 
         public Player(){
             this.isAlive = true;
@@ -39,10 +40,15 @@ public class Player {
             this.mana = 100;
             this.spellSlots = 10;
             this.lvl = 1;
-            this.nextLvl = 0.0;
+            this.xpNeeded = 1260; 
+            this.currentXP = 0;
         }
 
 // ===================================================== Setters
+
+        public void setPlayerName(String name){
+            playerName = name;
+        }
 
         public void setIsAlive(boolean temp){
             isAlive = temp;
@@ -76,12 +82,32 @@ public class Player {
             this.mana = mana;
         }
 
+        public void setMaxMana(int maxMana){
+            this.maxMana = maxMana;
+        }
+
         public void setSpellSlots(int amount){
             spellSlots = amount;
         }
 
+        public void setLevel(int lvl){
+            this.lvl = lvl;
+        }
+
+        public void setNeededXP(int amount){
+            this.xpNeeded = amount;
+        }
+        
+        public void setCurrentXP(int amount){
+            this.currentXP = amount;
+        }
+
 // ===================================================== Getters
         
+        public String getName(){
+            return playerName;
+        }
+
         public boolean getIsAlive(){
             return isAlive;
         }
@@ -114,7 +140,23 @@ public class Player {
             return mana;
         }
 
+        public int getMaxMana(){
+            return maxMana;
+        }
+
         public int getSpellSlots(){
             return spellSlots;
+        }
+
+        public int getCurrXP(){
+            return currentXP;
+        }
+
+        public int getNeededXP(){
+            return xpNeeded;
+        }
+
+        public int getLvl(){
+            return lvl;
         }
 }
