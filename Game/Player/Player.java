@@ -1,5 +1,6 @@
-package Game;
+package Game.Player;
 
+import Game.Types;
 import Game.Types.Armor;
 import Game.Types.Likable;
 import Game.Types.Weapon;

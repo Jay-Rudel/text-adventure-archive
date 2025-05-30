@@ -3,9 +3,8 @@ package Game.Content;
 import java.util.Random;
 
 import Game.Types;
+import Game.Player.PlayerCMDS;
 import Game.Types.*;
-
-import Game.PlayerCMDS;
 
 public class KingLines {
     /**

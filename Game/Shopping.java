@@ -2,6 +2,7 @@ package Game;
 import Game.Types.*;
 import Game.Content.ShopKeepLines;
 import Game.Content.SmithyLines;
+import Game.Player.Player;
 
 public class Shopping {
     public void Shopping_buyGoodsMerchant(Player player){

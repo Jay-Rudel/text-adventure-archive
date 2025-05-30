@@ -1,4 +1,4 @@
-package Game;
+package Game.Player;
 
 public class PlayerCMDS extends Player{
     private Player player;

@@ -3,8 +3,8 @@ package Game;
 import Game.Types.*;
 import Game.GameSetUp.*;
 import Game.InformationPrints.*;
-
-import Game.PlayerCMDS;
+import Game.Player.Player;
+import Game.Player.PlayerCMDS;
 
 import java.util.Scanner;
 

@@ -1,9 +1,8 @@
 package Game.Content;
 
+import Game.Player.PlayerCMDS;
 import Game.Types.*;
 import java.util.Random;
-
-import Game.PlayerCMDS;
 public class SmithyLines {
 
     public void SmithyLines_Greating(PlayerCMDS player){

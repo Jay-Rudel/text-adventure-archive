@@ -1,4 +1,4 @@
-package Game;
+package Game.Player;
 
 import Game.Types.*;
 

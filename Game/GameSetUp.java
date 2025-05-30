@@ -2,7 +2,7 @@ package Game;
 
 import java.util.Random;
 import Game.Types.*;
-public class GameSetUp {
+public class GameSetUp extends PlayGrid{
 
 
     private static void GameSetUp_setHomeLocation(PlayGrid[][] homeGrid, int gameSize){

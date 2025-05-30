@@ -1,9 +1,8 @@
 package Game.Content;
 
+import Game.Player.PlayerCMDS;
 import Game.Types.*;
 import java.util.Random;
-
-import Game.PlayerCMDS;
 public class ShopKeepLines {
     public void ShopKeepersGreating(PlayerCMDS player){
         Random rand = new Random();

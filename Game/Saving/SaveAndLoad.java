@@ -2,6 +2,7 @@ package Game.Saving;
 
 
 import Game.*;
+import Game.Player.PlayerCMDS;
 
 public class SaveAndLoad {
     private PlayerCMDS player;
