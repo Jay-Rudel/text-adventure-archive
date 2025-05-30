@@ -62,33 +62,42 @@ public class PlayerCMDS extends Player{
         return dmgResist;
     }
 
-    public static void PlayerCMDS_setTotalDMGResist(){
+    public void PlayerCMDS_setTotalDMGResist(){
         // player.
     }
 
-    public static void PlayerCMDS_UseHealthPotion(){
-        // if(player->numHealthPotions > 0){
-        //     if(player->currentHP == player->MAXHP){
-        //         printf("Health potion will have no effect. Potion was not used.\n");
-        //         return;
-        //     }
+    public void PlayerCMDS_UseHealthPotion(){
+        if(player.getNumHealthPots() > 0){
+            if(player.getCurrHP() == player.getMaxHP()){
+                System.out.println("Health potion will have no effect. Potion was not used.\n");
+                return;
+            }
     
-        //     player->currentHP += 20;
-        //     player->numHealthPotions--;
+            player.setCurrHP(player.getCurrHP() + 20);
+            player.setNumHealthPots(player.getNumHealthPots() - 1);
             
-        //     if(player->currentHP > player->MAXHP){
-        //         player->currentHP = player->MAXHP;
-        //     }
-        // }
-        // else{
-        //     printf("Unforuntatly you don't have any health potions that you can use.\n");
-        // }
+            if(player.getCurrHP() > player.getMaxHP()){
+                player.setCurrHP(player.getMaxHP());
+            }
+        }
+        else{
+            System.out.println("Unforuntatly you don't have any health potions that you can use.\n");
+        }
     }
 
     /**
      * @param amount can be both negative or positive
      */
-    static void PlayerCMDS_StaticAddFriendly(int amount){
+    public void PlayerCMDS_StaticAddFriendly(int amount){
 
+    }
+
+
+    public void PlayerCMDS_LvLCheck(){
+        if(player.getCurrXP() >= player.getNeededXP()){
+            player.setLevel(getLvl()+1);
+            player.setCurrentXP(0);
+            player.setNeededXP((int)(getNeededXP() * 1.5));
+        }
     }
 }
