@@ -28,6 +28,8 @@ public class Player {
         private int xpNeeded;
         private int currentXP;
 
+        private String rights;
+
         public Player(){
             this.isAlive = true;
             this.canRest = true;
@@ -42,6 +44,7 @@ public class Player {
             this.lvl = 1;
             this.xpNeeded = 1260; 
             this.currentXP = 0;
+            this.rights = "none";
         }
 
 // ===================================================== Setters
@@ -102,6 +105,10 @@ public class Player {
             this.currentXP = amount;
         }
 
+        public void setRights(String rights){
+            this.rights = rights;
+        }
+
 // ===================================================== Getters
         
         public String getName(){
@@ -158,5 +165,9 @@ public class Player {
 
         public int getLvl(){
             return lvl;
+        }
+
+        public String getRights(){
+            return rights;
         }
 }
