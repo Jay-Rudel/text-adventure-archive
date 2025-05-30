@@ -1,6 +1,6 @@
 package Game.Content;
 
-import Game.Types.*;
+import Game.Enemy.Enemy;
 import java.util.Random;
 
 public class EnemyLines {
