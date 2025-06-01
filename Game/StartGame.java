@@ -23,7 +23,8 @@ import java.util.Scanner;
  */
 public class StartGame {
     private static boolean useGUI = false;
-    private String rights = "none";
+    private String rights = "none"; // Unused unless in dev branch.
+    
     public static void main(String[] args) { //TODO: functionality to add GUI
 
         Scanner inputScanner = new Scanner(System.in);
