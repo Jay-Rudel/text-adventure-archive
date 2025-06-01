@@ -1,13 +1,26 @@
 package Game;
 
 import Game.Types.*;
-import Game.GameSetUp.*;
 import Game.InformationPrints.*;
+
+// The GameGrid Items
+import Game.GameGrid.GameSetUp;
+import Game.GameGrid.PlayGrid;
+
+// Player Items
 import Game.Player.Player;
 import Game.Player.PlayerCMDS;
 
+// Default built in imports used
 import java.util.Scanner;
 
+
+/**
+ * This is the Launcher for the entire text based game. 
+ * 
+ * @info There is no real "testing" done inside the main branch. Use "dev" to test functions.
+ * @author Texas
+ */
 public class StartGame {
     private static boolean useGUI = false;
     private String rights = "none";
@@ -68,5 +81,21 @@ public class StartGame {
 
     private void UpdateGUI(){
         //TODO: Add the functionality here;
+    }
+
+    private void goNorth(){ // Up by one
+
+    }
+
+    private void goSouth(){ // Down by one
+
+    }
+
+    private void goEast(){ // Right by one
+
+    }
+
+    private void goWest(){ // Left by one
+
     }
 }

@@ -1,9 +1,8 @@
-package Game;
+package Game.GameGrid;
 
 import java.util.Random;
-import Game.Types.*;
-public class GameSetUp extends PlayGrid{
 
+public class GameSetUp extends PlayGrid{
 
     private static void GameSetUp_setHomeLocation(PlayGrid[][] homeGrid, int gameSize){
         // Want to set up the Starting location at the dead center of the board. with a few execeptions
@@ -98,19 +97,9 @@ public class GameSetUp extends PlayGrid{
         }
     }
 
-    private static void GameSetUp_setEntireGridUp(PlayGrid[][] homeGrid, int gameSize){
+    private static void GameSetUp_setConditionals(PlayGrid[][] homeGrid, int gameSize){
         for(int i = 0; i < gameSize; i++){
             for(int j = 0; j < gameSize; j++){
-                homeGrid[i][j].setIsCurrentLocation(false);    
-                homeGrid[i][j].setCanMoveNorth(true);
-                homeGrid[i][j].setCanMoveEast(true);;
-                homeGrid[i][j].setCanMoveSouth(true);
-                homeGrid[i][j].setCanMoveWest(true);
-                
-                homeGrid[i][j].setCastleTile(false);
-                homeGrid[i][j].setTownTile(false);
-                homeGrid[i][j].setBossTile(false);
-                homeGrid[i][j].setHasVisited(false);
     
                 if(i == 0){
                     homeGrid[0][j].setCanMoveNorth(true);
@@ -142,7 +131,7 @@ public class GameSetUp extends PlayGrid{
             }
         }
 
-        GameSetUp_setEntireGridUp(homeGrid, gameSize); // Sets all tiles to empty and what not :)
+        GameSetUp_setConditionals(homeGrid, gameSize); // Sets all tiles to empty and what not :)
         GameSetUp_setHomeLocation(homeGrid, gameSize);
         GameSetUp_setRandomCastles(homeGrid, gameSize);
         GameSetUp_setBossMonster(homeGrid, gameSize);
