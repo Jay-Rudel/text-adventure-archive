@@ -1,6 +1,8 @@
 package Game;
 import Game.Types.*;
 
+import Game.GameGrid.*;
+
 public class InformationPrints {
     public static void InformationPrints_PrintGameField(PlayGrid homeGrid[][], int gameSize){
         for(int i = 0; i < gameSize; i++){

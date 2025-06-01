@@ -24,7 +24,7 @@ import java.util.Scanner;
 public class StartGame {
     private static boolean useGUI = false;
     private String rights = "none"; // Unused unless in dev branch.
-    
+
     public static void main(String[] args) { //TODO: functionality to add GUI
 
         Scanner inputScanner = new Scanner(System.in);
@@ -49,13 +49,33 @@ public class StartGame {
         String userInput = "";
 
         PlayerCMDS player = new PlayerCMDS(new Player());
-        // PlayerCMDS_Setup(player);
 
         player.setPlayerName(playerName);
 
         while(!toQuit && player.getIsAlive() != false){
 
+            userInput = ConsoleReading();
+            
+            if(userInput == "n" || userInput == "north"){
+
+            }
+
+            if(userInput == "e" || userInput == "east"){
+
+            }
+
+            if(userInput == "s" || userInput == "south"){
+
+            }
+
+            if(userInput == "w" || userInput == "west"){
+
+            }
+
+
+            InformationPrints.InformationPrints_PrintGameField(playArea, gameSize);
         }
+
         if(!useGUI){
             InformationPrints.InformationPrints_PrintGameField(playArea, gameSize);
         }
@@ -68,7 +88,7 @@ public class StartGame {
      * Reads from the console line and removes hanging space
      * @returns Cut version of console line (input: "go north" returns: north);
      */
-    private String ConsoleReading(){
+    private static String ConsoleReading(){
         String returnString = "";
         Scanner inputScanner = new Scanner(System.in);
 
@@ -80,8 +100,13 @@ public class StartGame {
         return returnString;
     }
 
-    private void UpdateGUI(){
-        //TODO: Add the functionality here;
+    private static void UpdateGUI(){
+        if(useGUI){
+            //TODO: Add the functionality here; (probably just call functions in gui class)
+        }
+        else{
+            return;
+        }
     }
 
     private void goNorth(){ // Up by one
