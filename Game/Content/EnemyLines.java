@@ -1,6 +1,5 @@
 package Game.Content;
 
-import Game.Content.DialogManager;
 import Game.Enemy.Enemy;
 
 public class EnemyLines {
