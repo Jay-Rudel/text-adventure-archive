@@ -50,26 +50,188 @@
 
         "leaving":{
             "favors":{
+                "size" : "0",
+                "lines":{
 
+                }
             },
-
+            
             "likes":{
+                "size" : "0",
+                "lines":{
 
+                }
             },
 
             "neutral":{
+                "size" : "0",
+                "lines":{
 
+                }
             },
 
             "dislikes":{
+                "size" : "0",
+                "lines":{
 
+                }
             },
 
             "hates":{
-                
+                "size" : "0",
+                "lines":{
+
+                }
+            }
+        },
+
+        "startquest":{
+            "favors":{
+                "size" : "0",
+                "lines":{
+
+                }
+            },
+
+            "likes":{
+                "size" : "0",
+                "lines":{
+
+                }
+            },
+
+            "neutral":{
+                "size" : "0",
+                "lines":{
+
+                }
+            },
+
+            "dislikes":{
+                "size" : "0",
+                "lines":{
+
+                }
+            },
+
+            "hates":{
+                "size" : "0",
+                "lines":{
+
+                }
+            }
+        },
+
+        "returnonquest":{
+            "favors":{
+                "size" : "0",
+                "lines":{
+
+                }
+            },
+            
+            "likes":{
+                "size" : "0",
+                "lines":{
+
+                }
+            },
+
+            "neutral":{
+                "size" : "0",
+                "lines":{
+
+                }
+            },
+
+            "dislikes":{
+                "size" : "0",
+                "lines":{
+
+                }
+            },
+
+            "hates":{
+                "size" : "0",
+                "lines":{
+
+                }
+            }
+        },
+
+        "leaveonquest":{
+            "favors":{
+                "size" : "0",
+                "lines":{
+
+                }
+            },
+            
+            "likes":{
+                "size" : "0",
+                "lines":{
+
+                }
+            },
+
+            "neutral":{
+                "size" : "0",
+                "lines":{
+
+                }
+            },
+
+            "dislikes":{
+                "size" : "0",
+                "lines":{
+
+                }
+            },
+
+            "hates":{
+                "size" : "0",
+                "lines":{
+
+                }
+            }
+        },
+
+        "finishquest":{
+            "favors":{
+                "size" : "0",
+                "lines":{
+
+                }
+            },
+            
+            "likes":{
+                "size" : "0",
+                "lines":{
+
+                }
+            },
+
+            "neutral":{
+                "size" : "0",
+                "lines":{
+
+                }
+            },
+
+            "dislikes":{
+                "size" : "0",
+                "lines":{
+
+                }
+            },
+
+            "hates":{
+                "size" : "0",
+                "lines":{
+
+                }
             }
         }
-
     },
 
     "EnemyLines":{
