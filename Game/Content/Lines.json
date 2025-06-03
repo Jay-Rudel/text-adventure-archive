@@ -35,7 +35,7 @@
                 }
             },
 
-             "hates":{
+            "hates":{
                 "size" : "6",
                 "lines":{
                     "line1":{"text" : "Even silence would be better company."},
@@ -46,12 +46,589 @@
                     "line6":{"text" : "You seem to be very brave, or very foolish to show your face so soon."}
                 }
             }
+        },
+
+        "leaving":{
+            "favors":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+            
+            "likes":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+
+            "neutral":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+
+            "dislikes":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+
+            "hates":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            }
+        },
+
+        "startquest":{
+            "favors":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+
+            "likes":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+
+            "neutral":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+
+            "dislikes":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+
+            "hates":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            }
+        },
+
+        "returnonquest":{
+            "favors":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+            
+            "likes":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+
+            "neutral":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+
+            "dislikes":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+
+            "hates":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            }
+        },
+
+        "leaveonquest":{
+            "favors":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+            
+            "likes":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+
+            "neutral":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+
+            "dislikes":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+
+            "hates":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            }
+        },
+
+        "finishquest":{
+            "favors":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+            
+            "likes":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+
+            "neutral":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+
+            "dislikes":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            },
+
+            "hates":{
+                "size" : "0",
+                "lines":{
+                    "line1":{"text" : ""}
+                }
+            }
         }
     },
 
     "EnemyLines":{
-        "enters":{
-            "text": "hello There."
+        "low":{
+            "enters":{
+                "size" : "1",
+                "lines":{
+                    "line1":{"text" : "Hello There."}
+                }
+            },
+            
+            "PlayerDefeat":{
+                "size": "1",
+                "lines":{
+                    "line1":{"text" : "As it turns out you are not the chosen one. Maybe next time."}
+                }
+            },
+
+            "PlayerVictory":{
+                "size" : "1",
+                "lines":{
+                    "line1":{"text" : "I have been defeated great job."}
+                }
+            }
+        },
+
+        "mid":{
+            "enters":{
+                "size" : "1",
+                "lines":{
+                    "line1":{"text" : "Hello There."}
+                }
+            },
+            
+            "PlayerDefeat":{
+                "size": "1",
+                "lines":{
+                    "line1":{"text" : "As it turns out you are not the chosen one. Maybe next time."}
+                }
+            },
+
+            "PlayerVictory":{
+                "size" : "1",
+                "lines":{
+                    "line1":{"text" : "I have been defeated great job."}
+                }
+            }
+        },
+
+        "high":{
+            "enters":{
+                "size" : "1",
+                "lines":{
+                    "line1":{"text" : "Hello There."}
+                }
+            },
+            
+            "PlayerDefeat":{
+                "size": "1",
+                "lines":{
+                    "line1":{"text" : "As it turns out you are not the chosen one. Maybe next time."}
+                }
+            },
+
+            "PlayerVictory":{
+                "size" : "1",
+                "lines":{
+                    "line1":{"text" : "I have been defeated great job."}
+                }
+            }
+        },
+
+        "boss":{
+            "enters":{
+                "size" : "1",
+                "lines":{
+                    "line1":{"text" : "Hello There."}
+                }
+            },
+            
+            "PlayerDefeat":{
+                "size": "1",
+                "lines":{
+                    "line1":{"text" : "As it turns out you are not the chosen one. Maybe next time."}
+                }
+            },
+
+            "PlayerVictory":{
+                "size" : "1",
+                "lines":{
+                    "line1":{"text" : "I have been defeated great job."}
+                }
+            }
         }
+    },
+
+    "ShopKeep":{
+        "enters":{
+            "favors":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "likes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "neutral":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "dislikes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "hates":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            }
+        },
+
+        "leaves":{
+            "favors":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "likes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "neutral":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "dislikes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "hates":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            }
+        },
+
+        "purchase":{
+            "favors":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "likes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "neutral":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "dislikes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "hates":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            }
+        },
+
+        "backout":{
+            "favors":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "likes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "neutral":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "dislikes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "hates":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            }
+        }
+    },
+
+    "Smithy":{
+        "enters":{
+            "favors":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "likes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "neutral":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "dislikes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "hates":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            }
+        },
+
+        "leaves":{
+            "favors":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "likes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "neutral":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "dislikes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "hates":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            }
+        },
+
+        "purchase":{
+            "favors":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "likes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "neutral":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "dislikes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "hates":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            }
+        },
+
+        "backout":{
+            "favors":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "likes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "neutral":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "dislikes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "hates":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            }
+        }
+    },
+
+    "Narrator":{
+
     }
 }
