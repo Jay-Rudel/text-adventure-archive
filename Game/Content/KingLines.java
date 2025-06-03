@@ -11,9 +11,8 @@ public class KingLines {
      * What the king will say when it enters the castle
      */
     public void KingLines_Greating(PlayerCMDS player) {
-        // Total number of options within each section: 6 rand() % 6 will make a 0-5;
+        DialogManager dm; // Random lines are gotten from this
 
-        DialogManager dm;
         if (player.friendly.getLikableKingScore() > 100) { // King likes you! good job!
             try{
                 dm = new DialogManager("KingLines.greeting.favors");
@@ -23,37 +22,45 @@ public class KingLines {
                 System.out.println("Error Grabbing a random line. Category: KingLines.greeting.favors");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() > 50) { // King doesnt hate you but doesnt fully like you either
-            System.out.println("The line you walk is thin, yet you have kept your balance. Good work.\n");
-            System.out.println("You have proven worthy. Let us see if you keep doing so.\n");
-            System.out.println("");
-            System.out.println("");
-            System.out.println("");
-            System.out.println("");
+            try{
+                dm = new DialogManager("KingLines.greeting.likes");
+                System.out.println(dm.getRandomLine());
+            }
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.greeting.likes");
+            }
         }
+
         else if (player.friendly.getLikableKingScore() > -50 && player.friendly.getLikableKingScore() < 50) { // Completely Neutral
-            System.out.println("I see you. Speak or begone.\n");
-            System.out.println("Don't waste my time, I am very busy.\n");
-            System.out.println("State your business. I have things to attend to.\n");
-            System.out.println("You have an audience, say what you need to say, I am listening.\n");
-            System.out.println("You have been granted minutes, not my favor. Say what you need to and be gone. I have things to do.\n");
-            System.out.println("We are not ally nor foe—though your next words may change that.\n");
-        } 
+            try{
+                dm = new DialogManager("KingLines.greeting.neutral");
+                System.out.println(dm.getRandomLine());
+            }
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.greeting.neutral");
+            }
+        }
+
         else if (player.friendly.getLikableKingScore() < -50) { // upset at the player but doesnt neccessarly want you to die
-            System.out.println("");
-            System.out.println("");
-            System.out.println("");
-            System.out.println("");
-            System.out.println("");
-            System.out.println("");
+            try{
+                dm = new DialogManager("KingLines.greeting.dislikes");
+                System.out.println(dm.getRandomLine());
+            }
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.greeting.dislikes");
+            }
         } 
+
         else if (player.friendly.getLikableKingScore() < -100) { // King is pissed off with you
-            System.out.println("Even silence would be better company. \n");
-            System.out.println("OH? Have you come back to face your exucution? \n");
-            System.out.println("Ah the gods have seem to forsaken me, because you still live.\n");
-            System.out.println("You dare darken my delightful day once again?\n");
-            System.out.println("The jester returns at last. and yet no one is laughing.\n");
-            System.out.println("You seem to be very brave, or very foolish to show your face so soon.\n");
+            try{
+                dm = new DialogManager("KingLines.greeting.hates");
+                System.out.println(dm.getRandomLine());
+            }
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.greeting.hates");
+            }
         }
     }
 
@@ -127,62 +134,55 @@ public class KingLines {
      * What the king will say when the player starts a brand new quest
      */
     public void KingLines_StartingQuest(PlayerCMDS player) {
-        Random rand = new Random();
-        int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+
+        DialogManager dm;
 
         if (player.friendly.getLikableKingScore() > 100) { // King likes you! good job!
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.startquest.favors");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.startquest.favors");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() > 50) { // King doesnt hate you but doesnt fully like you either
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.startquest.likes");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.startquest.likes");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() > -50 && player.friendly.getLikableKingScore() < 50) { // Completely Neutral
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.startquest.neutral");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.startquest.neutral");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() < -50) { // upset at the player but doesnt neccessarly want to kill you
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.startquest.dislikes");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.startquest.dislikes");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() < -100) { // King is pissed off with you
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.startquest.hates");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.startquest.hates");
             }
         }
     }
@@ -192,123 +192,112 @@ public class KingLines {
      * still going
      */
     public void KingLines_ReturnsWhileOnQuest(PlayerCMDS player) {
-        Random rand = new Random();
-        int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+
+        DialogManager dm;
 
         if (player.friendly.getLikableKingScore() > 100) { // King likes you! good job!
-            if(randomChoice == 0){
-                System.out.println("");    
+           try{
+                dm = new DialogManager("KingLines.returnonquest.favors");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.returnonquest.favors");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() > 50) { // King doesnt hate you but doesnt fully like you either
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.returnonquest.likes");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.returnonquest.likes");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() > -50 && player.friendly.getLikableKingScore() < 50) { // Completely Neutral
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.returnonquest.neutral");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.returnonquest.neutral");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() < -50) { // upset at the player but doesnt neccessarly want to kill you
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.returnonquest.dislikes");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.returnonquest.dislikes");
             }
-            else if(randomChoice == 2){
-                System.out.println("");
-            }
-        } 
+        }
+
         else if (player.friendly.getLikableKingScore() < -100) { // King is pissed off with you
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.returnonquest.hates");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.returnonquest.hates");
             }
         }
     }
 
+    /**
+     * What the king will say when a player completes a quest
+     */
     public void KingLines_LeavingWhileOnQuest(PlayerCMDS player) {
-        Random rand = new Random();
-        int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+
+        DialogManager dm;
 
         if (player.friendly.getLikableKingScore() > 100) { // King likes you! good job!
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.leaveonquest.favors");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.leaveonquest.favors");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() > 50) { // King doesnt hate you but doesnt fully like you either
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.leaveonquest.likes");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.leaveonquest.likes");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() > -50 && player.friendly.getLikableKingScore() < 50) { // Completely Neutral
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.leaveonquest.neutral");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.leaveonquest.neutral");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() < -50) { // upset at the player but doesnt neccessarly want to kill you
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.leaveonquest.dislikes");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.leaveonquest.dislikes");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() < -100) { // King is pissed off with you
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.leaveonquest.hates");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.leaveonquest.hates");
             }
         }
     }
@@ -317,62 +306,55 @@ public class KingLines {
      * What the king will randomly say when a player completes a quest
      */
     public void KingLines_ReturnsAtEndOfQuest(PlayerCMDS player) {
-        Random rand = new Random();
-        int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+
+        DialogManager dm;
 
         if (player.friendly.getLikableKingScore() > 100) { // King likes you! good job!
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.finishquest.favors");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.finishquest.favors");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() > 50) { // King doesnt hate you but doesnt fully like you either
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.finishquest.likes");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.finishquest.likes");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() > -50 && player.friendly.getLikableKingScore() < 50) { // Completely Neutral
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.finishquest.neutral");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.finishquest.neutral");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() < -50) { // upset at the player but doesnt neccessarly want to kill you
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.startquest.dislikes");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.finishquest.dislikes");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() < -100) { // King is pissed off with you
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.finishquest.hates");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.finishquest.hates");
             }
         }
     }
@@ -386,63 +368,55 @@ public class KingLines {
      */
     @SuppressWarnings("unused")
     private void KingLines_Template(PlayerCMDS player) {
-        Random rand = new Random();
-        int randomChoice = rand.nextInt(3); // Total number of options within each section: 3+
-        // This template has an example of at least 3 options
+        DialogManager dm;
 
         if (player.friendly.getLikableKingScore() > 100) { // King likes you! good job!
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.template.favors");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.template.favors");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() > 50) { // King doesnt hate you but doesnt fully like you either
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.template.likes");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.template.likes");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() > -50 && player.friendly.getLikableKingScore() < 50) { // Completely Neutral
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.template.neutral");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.template.neutral");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() < -50) { // upset at the player but doesnt neccessarly want to kill you
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.template.dislikes");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.template.dislikes");
             }
         } 
+
         else if (player.friendly.getLikableKingScore() < -100) { // King is pissed off with you
-            if(randomChoice == 0){
-                System.out.println("");    
+            try{
+                dm = new DialogManager("KingLines.template.hates");
+                System.out.println(dm.getRandomLine());
             }
-            else if(randomChoice == 1){
-                System.out.println("");
-            }
-            else if(randomChoice == 2){
-                System.out.println("");
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.template.hates");
             }
         }
     }
