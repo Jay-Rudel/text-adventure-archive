@@ -35,7 +35,7 @@
                 }
             },
 
-             "hates":{
+            "hates":{
                 "size" : "6",
                 "lines":{
                     "line1":{"text" : "Even silence would be better company."},
@@ -46,12 +46,92 @@
                     "line6":{"text" : "You seem to be very brave, or very foolish to show your face so soon."}
                 }
             }
+        },
+
+        "leaving":{
+            "favors":{
+
+            },
+
+            "likes":{
+
+            },
+
+            "neutral":{
+
+            },
+
+            "dislikes":{
+
+            },
+
+            "hates":{
+                
+            }
         }
+
     },
 
     "EnemyLines":{
         "enters":{
-            "text": "hello There."
+            "size" : "1",
+            "lines":{
+                "line1":{"text" : "Hello There."}
+            }
+        },
+        
+        "PlayerDefeat":{
+            "size": "1",
+            "lines":{
+                "line1":{"text" : "As it turns out you are not the chosen one. Maybe next time."}
+            }
+        },
+
+        "PlayerVictory":{
+            "size" : "1",
+            "lines":{
+                "line1":{"text" : "I have been defeated great job."}
+            }
         }
+    },
+
+    "ShopKeep":{
+        "enters":{
+
+        },
+
+        "leaves":{
+
+        },
+
+        "purchase":{
+
+        },
+
+        "backout":{
+
+        }
+    },
+
+    "Smithy":{
+        "enters":{
+
+        },
+
+        "leaves":{
+
+        },
+
+        "purchase":{
+
+        },
+
+        "backout":{
+        
+        }
+    },
+
+    "Narrator":{
+
     }
 }
