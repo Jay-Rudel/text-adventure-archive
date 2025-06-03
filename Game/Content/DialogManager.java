@@ -1,3 +1,5 @@
+package Game.Content;
+
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Paths;
@@ -5,22 +7,20 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
-
 /**
  * @author Texas 
  */
-public class JsonParser{
+public class DialogManager{
     private final String FILE_PATH = "Lines.json";
     private String categoryPath; // This will be in something like KingLines.Greetings.Favors
     private List<String> totalLines;
     
 
-    public JsonParser(String Category) throws IOException{
+    public DialogManager(String Category) throws IOException{
         categoryPath = Category;
         String json = new String(Files.readAllBytes(Paths.get(FILE_PATH)));
         totalLines = extractAllLines(json, categoryPath);
     }
-
 
     private List<String> extractAllLines(String file, String location){
         List<String> results = new ArrayList<>();
@@ -66,7 +66,6 @@ public class JsonParser{
 
         return results;
     }
-
 
     public String getRandomLine(){
         if(totalLines == null || totalLines.isEmpty()){
