@@ -1,37 +1,10 @@
-package Game;
+package Game.Player;
 
-public class Types {
-    public static class Weapon{
-        private String name;
-        private int damage;
-        private double bonusDamage;
-
-        public void Weapon_setName(String name){
-            this.name = name;
-        }
-
-        public void Weapon_setDamage(int damage){
-            this.damage = damage;
-        }
-
-        public void Weapon_setBonusDamage(double amount){
-            bonusDamage = amount;
-        }
-
-// =====================================================
-
-        public String Weapon_getName(){
-            return name;
-        }
-
-        public int Weapon_getDamage(){
-            return damage;
-        }
-
-        public double Weapon_getBonusDamage(){
-            return bonusDamage;
-        }
-    }
+public class Armor {
+    public Helmet helm;
+    public Chest chest;
+    public Legging legs;
+    public Boots boots;
 
     public static class Helmet{
         private String name;
@@ -132,7 +105,7 @@ public class Types {
             return damageResistPercentage;
         }
     }
-    
+
     public static class Legging{
         private String name;
         private int increaseHealth;
@@ -230,93 +203,6 @@ public class Types {
 
         public double Boots_getDamageResistPercent(){
             return damageResistPercentage;
-        }
-    }
-
-    public static class Armor{
-        public Helmet helm;
-        public Chest chest;
-        public Legging legs;
-        public Boots boots;
-    }
-
-    public static class Likable{
-        private int king;
-        private int goodsMerchants;
-        private int smithy;
-
-        private int narrator;
-
-        private double chanceOfPosSpread;
-        private double chanceOfNegSpread;
-
-
-        // Actual functions
-        public void changeOfLikenessKing(int change){
-            king += change;
-        }
-
-        public void changeOfLikenessGoodsMercs(int change){
-            goodsMerchants += change;
-        }
-
-        public void changeOfLikenessSmithy(int change){
-            smithy += change;
-        }
-
-        public void changeOfLikenessNarrator(int change){
-            narrator += change;
-        }
-
-        // Setters
-
-        public void setLikableKingScore(int score){
-            king = score;
-        }
-
-        public void setLikableGoodsMercScore(int score){
-            goodsMerchants = score;
-        }
-
-        public void setLikableSmithyScore(int score){
-            smithy = score;
-        }
-
-        public void setLikableNarratorScore(int score){
-            narrator = score;
-        }
-
-        public void setLikablePosSpreadChance(double chance){
-            chanceOfPosSpread = chance;
-        }
-
-        public void setLikableNegSpreadChance(double chance){
-            chanceOfNegSpread = chance;
-        }
-
-        // Getters
-        public int getLikableKingScore(){
-            return king;
-        }
-
-        public int getLikableGoodsMercScore(){
-            return goodsMerchants;
-        }
-
-        public int getLikableSmithyScore(){
-            return smithy;
-        }
-
-        public int getLikableNarratorScore(){
-            return narrator;
-        }
-
-        public double getLikablePosSpreadChance(){
-            return chanceOfPosSpread;
-        }
-
-        public double getLikableNegSpreadChance(){
-            return chanceOfNegSpread;
         }
     }
 }

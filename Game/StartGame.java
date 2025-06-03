@@ -110,7 +110,7 @@ public class StartGame {
     }
 
     private void goNorth(){ // Up by one
-
+        
     }
 
     private void goSouth(){ // Down by one
