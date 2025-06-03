@@ -11,16 +11,17 @@ public class KingLines {
      * What the king will say when it enters the castle
      */
     public void KingLines_Greating(PlayerCMDS player) {
-        Random rand = new Random();
-        int randomGreeting = rand.nextInt(6); // Total number of options within each section: 6 rand() % 6 will make a 0-5;
+        // Total number of options within each section: 6 rand() % 6 will make a 0-5;
 
+        DialogManager dm;
         if (player.friendly.getLikableKingScore() > 100) { // King likes you! good job!
-            System.out.println("Ahh there you are! My day just keeps getting brighter!");
-            System.out.println("");
-            System.out.println("");
-            System.out.println("");
-            System.out.println("");
-            System.out.println("");
+            try{
+                dm = new DialogManager("KingLines.greeting.favors");
+                System.out.println(dm.getRandomLine());
+            }
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: KingLines.greeting.favors");
+            }
         } 
         else if (player.friendly.getLikableKingScore() > 50) { // King doesnt hate you but doesnt fully like you either
             System.out.println("The line you walk is thin, yet you have kept your balance. Good work.\n");
