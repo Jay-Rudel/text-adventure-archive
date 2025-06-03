@@ -139,7 +139,7 @@ public class EnemyLines {
         }
         catch(Exception e){
             System.out.println("Error Grabbing a random line. Category: EnemyLines.boss.PlayerVictory");
-        
+        }
     }
     
     // =============================================================================== //
@@ -153,18 +153,13 @@ public class EnemyLines {
      */
     @SuppressWarnings("unused")
     private void EnemyLines_Type_Template(Enemy enemy){
-        //This template has an example of at least 3 options
-        Random rand = new Random();
-        int randomChoice = rand.nextInt(3);// Total number of options within each section: 3+ 
-
-        if(randomChoice == 0){
-            System.out.println("");    
+        DialogManager dm;
+        try{
+            dm = new DialogManager("EnemyLines.template");
+            System.out.println(dm.getRandomLine());
         }
-        else if(randomChoice == 1){
-            System.out.println("");
-        }
-        else if(randomChoice == 2){
-            System.out.println("");
+        catch(Exception e){
+            System.out.println("Error Grabbing a random line. Category: EnemyLines.template");
         }
     }
 }
