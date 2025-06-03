@@ -3,7 +3,7 @@ package Game.Content;
 import Game.Player.PlayerCMDS;
 
 public class ShopKeepLines {
-    public void ShopKeepersGreating(PlayerCMDS player){
+    public void ShopKeeperLines_Greating(PlayerCMDS player){
         DialogManager dm;
     
         if(player.friendly.getLikableGoodsMercScore() > 100){ // Shope Keepers likes you! good job!
@@ -57,7 +57,7 @@ public class ShopKeepLines {
         }
     }
     
-    public void ShopKeepersLeaving(PlayerCMDS player){
+    public void ShopKeeperLines_Leaving(PlayerCMDS player){
         DialogManager dm;
     
         if(player.friendly.getLikableGoodsMercScore() > 100){ // Shope Keepers likes you! good job!
@@ -107,6 +107,114 @@ public class ShopKeepLines {
             }
             catch(Exception e){
                 System.out.println("Error Grabbing a random line. Category: ShopKeep.leaves.hates");
+            }
+        }
+    }
+
+    public void ShopKeeperLines_Purchase(PlayerCMDS player){
+        DialogManager dm;
+    
+        if(player.friendly.getLikableGoodsMercScore() > 100){ // Shope Keepers likes you! good job!
+            try{
+                dm = new DialogManager("ShopKeep.purchase.favors");
+                System.out.println(dm.getRandomLine());
+            }
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: ShopKeep.purchase.favors");
+            }
+        }
+
+        else if(player.friendly.getLikableGoodsMercScore() >50){ // Shop Keepers dont hate you but dont fully like you either
+            try{
+                dm = new DialogManager("ShopKeep.purchase.likes");
+                System.out.println(dm.getRandomLine());
+            }
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: ShopKeep.purchase.likes");
+            }
+        }
+
+        else if(player.friendly.getLikableGoodsMercScore() > -50 && player.friendly.getLikableGoodsMercScore() < 50){ // Completely Neutral
+            try{
+                dm = new DialogManager("ShopKeep.purchase.neutral");
+                System.out.println(dm.getRandomLine());
+            }
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: ShopKeep.purchase.neutral");
+            }
+        }
+
+        else if(player.friendly.getLikableGoodsMercScore() < -50){ // upset at the player but doesnt neccessarly want to kill you
+            try{
+                dm = new DialogManager("ShopKeep.purchase.dislikes");
+                System.out.println(dm.getRandomLine());
+            }
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: ShopKeep.purchase.dislikes");
+            }
+        }
+
+        else if(player.friendly.getLikableGoodsMercScore() < -100){ // Shop Keeers are pissed off with you
+            try{
+                dm = new DialogManager("ShopKeep.purchase.hates");
+                System.out.println(dm.getRandomLine());
+            }
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: ShopKeep.purchase.hates");
+            }
+        }
+    }
+
+    public void ShopKeeperLines_Backout(PlayerCMDS player){
+        DialogManager dm;
+    
+        if(player.friendly.getLikableGoodsMercScore() > 100){ // Shope Keepers likes you! good job!
+            try{
+                dm = new DialogManager("ShopKeep.backout.favors");
+                System.out.println(dm.getRandomLine());
+            }
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: ShopKeep.backout.favors");
+            }
+        }
+
+        else if(player.friendly.getLikableGoodsMercScore() >50){ // Shop Keepers dont hate you but dont fully like you either
+            try{
+                dm = new DialogManager("ShopKeep.backout.likes");
+                System.out.println(dm.getRandomLine());
+            }
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: ShopKeep.backout.likes");
+            }
+        }
+
+        else if(player.friendly.getLikableGoodsMercScore() > -50 && player.friendly.getLikableGoodsMercScore() < 50){ // Completely Neutral
+            try{
+                dm = new DialogManager("ShopKeep.backout.neutral");
+                System.out.println(dm.getRandomLine());
+            }
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: ShopKeep.backout.neutral");
+            }
+        }
+
+        else if(player.friendly.getLikableGoodsMercScore() < -50){ // upset at the player but doesnt neccessarly want to kill you
+            try{
+                dm = new DialogManager("ShopKeep.backout.dislikes");
+                System.out.println(dm.getRandomLine());
+            }
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: ShopKeep.backout.dislikes");
+            }
+        }
+
+        else if(player.friendly.getLikableGoodsMercScore() < -100){ // Shop Keeers are pissed off with you
+            try{
+                dm = new DialogManager("ShopKeep.backout.hates");
+                System.out.println(dm.getRandomLine());
+            }
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: ShopKeep.backout.hates");
             }
         }
     }
