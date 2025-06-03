@@ -169,5 +169,6 @@ public class ShopKeepLines {
             catch(Exception e){
                 System.out.println("Error Grabbing a random line. Category: ShopKeep.template.hates");
             }
+        }
     }
 }
