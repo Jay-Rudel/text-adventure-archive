@@ -235,24 +235,95 @@
     },
 
     "EnemyLines":{
-        "enters":{
-            "size" : "1",
-            "lines":{
-                "line1":{"text" : "Hello There."}
-            }
-        },
-        
-        "PlayerDefeat":{
-            "size": "1",
-            "lines":{
-                "line1":{"text" : "As it turns out you are not the chosen one. Maybe next time."}
+        "low":{
+            "enters":{
+                "size" : "1",
+                "lines":{
+                    "line1":{"text" : "Hello There."}
+                }
+            },
+            
+            "PlayerDefeat":{
+                "size": "1",
+                "lines":{
+                    "line1":{"text" : "As it turns out you are not the chosen one. Maybe next time."}
+                }
+            },
+
+            "PlayerVictory":{
+                "size" : "1",
+                "lines":{
+                    "line1":{"text" : "I have been defeated great job."}
+                }
             }
         },
 
-        "PlayerVictory":{
-            "size" : "1",
-            "lines":{
-                "line1":{"text" : "I have been defeated great job."}
+        "mid":{
+            "enters":{
+                "size" : "1",
+                "lines":{
+                    "line1":{"text" : "Hello There."}
+                }
+            },
+            
+            "PlayerDefeat":{
+                "size": "1",
+                "lines":{
+                    "line1":{"text" : "As it turns out you are not the chosen one. Maybe next time."}
+                }
+            },
+
+            "PlayerVictory":{
+                "size" : "1",
+                "lines":{
+                    "line1":{"text" : "I have been defeated great job."}
+                }
+            }
+        },
+
+        "high":{
+            "enters":{
+                "size" : "1",
+                "lines":{
+                    "line1":{"text" : "Hello There."}
+                }
+            },
+            
+            "PlayerDefeat":{
+                "size": "1",
+                "lines":{
+                    "line1":{"text" : "As it turns out you are not the chosen one. Maybe next time."}
+                }
+            },
+
+            "PlayerVictory":{
+                "size" : "1",
+                "lines":{
+                    "line1":{"text" : "I have been defeated great job."}
+                }
+            }
+        },
+
+        "boss":{
+            "enters":{
+                "size" : "1",
+                "lines":{
+                    "line1":{"text" : "Hello There."}
+                }
+            },
+            
+            "PlayerDefeat":{
+                "size": "1",
+                "lines":{
+                    "line1":{"text" : "As it turns out you are not the chosen one. Maybe next time."}
+                }
+            },
+
+            "PlayerVictory":{
+                "size" : "1",
+                "lines":{
+                    "line1":{"text" : "I have been defeated great job."}
+                }
             }
         }
     },
