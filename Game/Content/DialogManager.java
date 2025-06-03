@@ -11,7 +11,7 @@ import java.util.Random;
  * @author Texas 
  */
 public class DialogManager{
-    private final String FILE_PATH = "Lines.json";
+    private final String FILE_PATH = "Game/Content/Lines.json";
     private String categoryPath; // This will be in something like KingLines.Greetings.Favors
     private List<String> totalLines;
     
