@@ -1,5 +1,4 @@
 package Game;
-import Game.Types.*;
 
 import Game.GameGrid.*;
 

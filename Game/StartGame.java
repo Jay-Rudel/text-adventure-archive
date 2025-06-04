@@ -23,18 +23,16 @@ import java.util.Scanner;
 public class StartGame {
     private static boolean useGUI = false;
     private String rights = "none"; // Unused unless in dev branch.
+    private static Scanner inputScanner;
 
     public static void main(String[] args) { //TODO: functionality to add GUI
-
-        Scanner inputScanner = new Scanner(System.in);
+        inputScanner = new Scanner(System.in);
 
         System.out.print("Please enter a username: ");
         String playerName = inputScanner.nextLine();
 
         System.out.print("Please enter the game size: ");
         int gameSize = inputScanner.nextInt();
-
-        inputScanner.close();
 
         // Time to set up the player grid
         PlayGrid[][] playArea = new PlayGrid[gameSize][gameSize];
@@ -55,7 +53,7 @@ public class StartGame {
 
             userInput = ConsoleReading();
             
-            if(userInput == "n" || userInput == "north"){
+            if(userInput == "n" || userInput == "north\n"){
                 GameGridCommands.GameGridCommands_GoNorth(playArea);
             }
 
@@ -70,9 +68,13 @@ public class StartGame {
             if(userInput == "w" || userInput == "west"){
                 GameGridCommands.GameGridCommands_GoWest(playArea);
             }
-
-
-            InformationPrints.InformationPrints_PrintGameField(playArea, gameSize);
+            
+            if(userInput == "quit"){
+                toQuit = true;
+            }
+            else{
+                InformationPrints.InformationPrints_PrintGameField(playArea, gameSize);
+            }
         }
 
         if(!useGUI){
@@ -81,6 +83,8 @@ public class StartGame {
         else{
             UpdateGUI();
         }
+
+        inputScanner.close();
     }
 
     /**
@@ -89,13 +93,12 @@ public class StartGame {
      */
     private static String ConsoleReading(){
         String returnString = "";
-        Scanner inputScanner = new Scanner(System.in);
+
+        System.out.println("Error testing");
+        returnString = inputScanner.nextLine();
 
 
 
-
-
-        inputScanner.close();
         return returnString;
     }
 

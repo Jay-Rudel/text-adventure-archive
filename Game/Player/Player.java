@@ -1,9 +1,7 @@
 package Game.Player;
 
-import Game.Types;
-import Game.Types.Armor;
-import Game.Types.Likable;
-import Game.Types.Weapon;
+import Game.Player.Armor;
+import Game.Player.Likeable;
 
 public class Player {
         private String playerName;
@@ -23,7 +21,7 @@ public class Player {
         private double OverallDamageResistance; //Total Damage Resistance of all armor
         Weapon usingWeapon;
 
-        public Likable friendly;
+        public Likeable friendly;
 
         private int lvl;
         private int xpNeeded;
