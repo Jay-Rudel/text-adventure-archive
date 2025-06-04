@@ -16,17 +16,20 @@ public class GameGridCommands extends PlayGrid{
             int spot = rand.nextInt(2);
             int spot2 = rand.nextInt(2);
             homeGrid[spot][spot2].setIsCurrentLocation(true);
+            homeGrid[spot][spot2].setHasVisited(true);
         }
         // odd number
         else if(gameSize % 2 == 1){
             //Find the center 
             int center = (gameSize - 1) / 2 + 1; // 5 - 1 = 4 / 2 = 2 + 1 = 3
             homeGrid[center-1][center-1].setIsCurrentLocation(true);
+            homeGrid[center-1][center-1].setHasVisited(true);
         }
         else{ // even number spawns you randomly
             int rand1 = rand.nextInt(gameSize);
             int rand2 = rand.nextInt(gameSize);
             homeGrid[rand1][rand2].setIsCurrentLocation(true);
+            homeGrid[rand1][rand2].setHasVisited(true);
         }  
     }
 
@@ -233,7 +236,7 @@ public class GameGridCommands extends PlayGrid{
     public static boolean GameGridCommands_CanEnter(PlayGrid[][] homeGrid){
         boolean results = false;
 
-        
+
 
         return results;
     }
