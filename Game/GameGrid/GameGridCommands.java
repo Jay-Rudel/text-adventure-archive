@@ -5,9 +5,10 @@ import java.awt.Point;
 
 public class GameGridCommands extends PlayGrid{
 
-    private static void GameGridCommands_setHomeLocation(PlayGrid[][] homeGrid, int gameSize){
+    private static void GameGridCommands_setHomeLocation(PlayGrid[][] homeGrid){
         // Want to set up the Starting location at the dead center of the board. with a few execeptions
         Random rand = new Random();
+        int gameSize = homeGrid.length;
         if(gameSize == 1){ // 1 by 1 grid
             homeGrid[0][0].setIsCurrentLocation(true);
         }
@@ -29,7 +30,8 @@ public class GameGridCommands extends PlayGrid{
         }  
     }
 
-    private static void GameGridCommands_setRandomCastles(PlayGrid[][] homeGrid, int gameSize){
+    private static void GameGridCommands_setRandomCastles(PlayGrid[][] homeGrid){
+        int gameSize = homeGrid.length;
         Random rand = new Random();
         if(gameSize == 1){ // 1 by 1 grid
             System.out.println("PlayGrid is too small to be able to add more items. No more space for a Castle.\n");
@@ -61,7 +63,8 @@ public class GameGridCommands extends PlayGrid{
      * Grid 3x3 = 1
      * Grid 5x5 = 2.77 rounded down so 2
      */
-    private static void GameGridCommands_setRandomTowns(PlayGrid[][] homeGrid, int gameSize){
+    private static void GameGridCommands_setRandomTowns(PlayGrid[][] homeGrid){
+        int gameSize = homeGrid.length;
         Random rand = new Random();
         
         if(gameSize == 1){ // 1 by 1 grid
@@ -83,7 +86,8 @@ public class GameGridCommands extends PlayGrid{
         }
     }
 
-    private static void GameGridCommands_setBossMonster(PlayGrid[][] homeGrid, int gameSize){
+    private static void GameGridCommands_setBossMonster(PlayGrid[][] homeGrid){
+        int gameSize = homeGrid.length;
         Random rand = new Random();
         
         if(gameSize == 1){ // 1 by 1 grid
@@ -98,7 +102,8 @@ public class GameGridCommands extends PlayGrid{
         }
     }
 
-    private static void GameGridCommands_setConditionals(PlayGrid[][] homeGrid, int gameSize){
+    private static void GameGridCommands_setConditionals(PlayGrid[][] homeGrid){
+        int gameSize = homeGrid.length
         for(int i = 0; i < gameSize; i++){
             for(int j = 0; j < gameSize; j++){
     
@@ -123,7 +128,8 @@ public class GameGridCommands extends PlayGrid{
      * @param homeGrid the main grid :) 
      * @param gameSize size of the grid
      */
-    public static void GameGridCommands_SetPlayGridToReady(PlayGrid[][] homeGrid, int gameSize){
+    public static void GameGridCommands_SetPlayGridToReady(PlayGrid[][] homeGrid){
+        int gameSize = homeGrid.length;
 
         // Setting the game up
         for (int i = 0; i < gameSize; i++) {
@@ -132,11 +138,11 @@ public class GameGridCommands extends PlayGrid{
             }
         }
 
-        GameGridCommands_setConditionals(homeGrid, gameSize); // Sets all tiles to empty and what not :)
-        GameGridCommands_setHomeLocation(homeGrid, gameSize);
-        GameGridCommands_setRandomCastles(homeGrid, gameSize);
-        GameGridCommands_setBossMonster(homeGrid, gameSize);
-        GameGridCommands_setRandomTowns(homeGrid, gameSize);
+        GameGridCommands_setConditionals(homeGrid); // Sets all tiles to empty and what not :)
+        GameGridCommands_setHomeLocation(homeGrid);
+        GameGridCommands_setRandomCastles(homeGrid);
+        GameGridCommands_setBossMonster(homeGrid);
+        GameGridCommands_setRandomTowns(homeGrid);
     }
 
     public static void GameGridCommands_GoNorth(PlayGrid[][] homeGrid){

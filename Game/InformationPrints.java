@@ -3,9 +3,9 @@ package Game;
 import Game.GameGrid.*;
 
 public class InformationPrints {
-    public static void InformationPrints_PrintGameField(PlayGrid homeGrid[][], int gameSize){
-        for(int i = 0; i < gameSize; i++){
-            for(int j = 0; j < gameSize; j++){
+    public static void InformationPrints_PrintGameField(PlayGrid homeGrid[][]){
+        for(int i = 0; i < homeGrid.length; i++){
+            for(int j = 0; j < homeGrid.length; j++){
                 if(homeGrid[i][j].getIsCurrentLocation()){
                     System.out.print("[x] ");
                 }

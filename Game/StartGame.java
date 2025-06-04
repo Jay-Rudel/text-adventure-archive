@@ -36,7 +36,7 @@ public class StartGame {
 
         // Time to set up the player grid
         PlayGrid[][] playArea = new PlayGrid[gameSize][gameSize];
-        GameGridCommands.GameGridCommands_SetPlayGridToReady(playArea, gameSize);
+        GameGridCommands.GameGridCommands_SetPlayGridToReady(playArea);
         
         if(useGUI){
             // TODO: Launch the GUI
@@ -74,12 +74,12 @@ public class StartGame {
             }
             
             if(userInput.equals("print") && !useGUI){
-                InformationPrints.InformationPrints_PrintGameField(playArea, gameSize);
+                InformationPrints.InformationPrints_PrintGameField(playArea);
             }
         }
 
         if(!useGUI){
-            InformationPrints.InformationPrints_PrintGameField(playArea, gameSize);
+            InformationPrints.InformationPrints_PrintGameField(playArea);
         }
         else{
             UpdateGUI();
