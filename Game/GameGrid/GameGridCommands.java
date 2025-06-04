@@ -144,8 +144,8 @@ public class GameGridCommands extends PlayGrid{
         int x = (int)holderPoint.getX();
         int y = (int)holderPoint.getY();
 
-        if(homeGrid[x][y].getCanMoveSouth()){
-            homeGrid[x][y-1].setIsCurrentLocation(true);
+        if(homeGrid[x][y].getCanMoveNorth()){
+            homeGrid[x-1][y].setIsCurrentLocation(true);
             homeGrid[x][y].setIsCurrentLocation(false);
         }
         else{
@@ -159,7 +159,7 @@ public class GameGridCommands extends PlayGrid{
         int y = (int)holderPoint.getY();
 
         if(homeGrid[x][y].getCanMoveEast()){
-            homeGrid[x+1][y].setIsCurrentLocation(true);
+            homeGrid[x][y+1].setIsCurrentLocation(true);
             homeGrid[x][y].setIsCurrentLocation(false);
         }
         else{
@@ -173,7 +173,7 @@ public class GameGridCommands extends PlayGrid{
         int y = (int)holderPoint.getY();
 
         if(homeGrid[x][y].getCanMoveSouth()){
-            homeGrid[x][y+1].setIsCurrentLocation(true);
+            homeGrid[x+1][y].setIsCurrentLocation(true);
             homeGrid[x][y].setIsCurrentLocation(false);
         }
         else{
@@ -187,7 +187,7 @@ public class GameGridCommands extends PlayGrid{
         int y = (int)holderPoint.getY();
 
         if(homeGrid[x][y].getCanMoveWest()){
-            homeGrid[x-1][y].setIsCurrentLocation(true);
+            homeGrid[x][y-1].setIsCurrentLocation(true);
             homeGrid[x][y].setIsCurrentLocation(false);
         }
         else{
