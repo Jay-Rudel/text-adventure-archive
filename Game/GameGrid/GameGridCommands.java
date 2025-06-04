@@ -139,7 +139,7 @@ public class GameGridCommands extends PlayGrid{
         GameGridCommands_setRandomTowns(homeGrid, gameSize);
     }
 
-    public void GameGridCommands_GoNorth(PlayGrid[][] homeGrid){
+    public static void GameGridCommands_GoNorth(PlayGrid[][] homeGrid){
         Point holderPoint = GameGridCommands_FindLocation(homeGrid);
         int x = (int)holderPoint.getX();
         int y = (int)holderPoint.getY();
@@ -153,7 +153,7 @@ public class GameGridCommands extends PlayGrid{
         }
     }
 
-    public void GameGridCommands_GoEast(PlayGrid[][] homeGrid){
+    public static void GameGridCommands_GoEast(PlayGrid[][] homeGrid){
         Point holderPoint = GameGridCommands_FindLocation(homeGrid);
         int x = (int)holderPoint.getX();
         int y = (int)holderPoint.getY();
@@ -167,7 +167,7 @@ public class GameGridCommands extends PlayGrid{
         }
     }
 
-    public void GameGridCommands_GoSouth(PlayGrid[][] homeGrid){
+    public static void GameGridCommands_GoSouth(PlayGrid[][] homeGrid){
         Point holderPoint = GameGridCommands_FindLocation(homeGrid);
         int x = (int)holderPoint.getX();
         int y = (int)holderPoint.getY();
@@ -181,7 +181,7 @@ public class GameGridCommands extends PlayGrid{
         }
     }
 
-    public void GameGridCommands_GoWest(PlayGrid[][] homeGrid){
+    public static void GameGridCommands_GoWest(PlayGrid[][] homeGrid){
         Point holderPoint = GameGridCommands_FindLocation(homeGrid);
         int x = (int)holderPoint.getX();
         int y = (int)holderPoint.getY();
@@ -195,7 +195,7 @@ public class GameGridCommands extends PlayGrid{
         }
     }
 
-    private Point GameGridCommands_FindLocation(PlayGrid[][] homeGrid){
+    private static Point GameGridCommands_FindLocation(PlayGrid[][] homeGrid){
         Point temp = new Point();
 
         for(int i = 0; i < homeGrid.length; i++){
