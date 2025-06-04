@@ -108,20 +108,4 @@ public class StartGame {
             return;
         }
     }
-
-    private void goNorth(){ // Up by one
-        
-    }
-
-    private void goSouth(){ // Down by one
-
-    }
-
-    private void goEast(){ // Right by one
-
-    }
-
-    private void goWest(){ // Left by one
-
-    }
 }

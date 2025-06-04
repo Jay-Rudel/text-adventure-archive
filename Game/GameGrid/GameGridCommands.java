@@ -1,10 +1,11 @@
 package Game.GameGrid;
 
 import java.util.Random;
+import java.awt.Point;
 
-public class GameSetUp extends PlayGrid{
+public class GameGridCommands extends PlayGrid{
 
-    private static void GameSetUp_setHomeLocation(PlayGrid[][] homeGrid, int gameSize){
+    private static void GameGridCommands_setHomeLocation(PlayGrid[][] homeGrid, int gameSize){
         // Want to set up the Starting location at the dead center of the board. with a few execeptions
         Random rand = new Random();
         if(gameSize == 1){ // 1 by 1 grid
@@ -28,7 +29,7 @@ public class GameSetUp extends PlayGrid{
         }  
     }
 
-    private static void GameSetUp_setRandomCastles(PlayGrid[][] homeGrid, int gameSize){
+    private static void GameGridCommands_setRandomCastles(PlayGrid[][] homeGrid, int gameSize){
         Random rand = new Random();
         if(gameSize == 1){ // 1 by 1 grid
             System.out.println("PlayGrid is too small to be able to add more items. No more space for a Castle.\n");
@@ -60,7 +61,7 @@ public class GameSetUp extends PlayGrid{
      * Grid 3x3 = 1
      * Grid 5x5 = 2.77 rounded down so 2
      */
-    private static void GameSetUp_setRandomTowns(PlayGrid[][] homeGrid, int gameSize){
+    private static void GameGridCommands_setRandomTowns(PlayGrid[][] homeGrid, int gameSize){
         Random rand = new Random();
         
         if(gameSize == 1){ // 1 by 1 grid
@@ -82,7 +83,7 @@ public class GameSetUp extends PlayGrid{
         }
     }
 
-    private static void GameSetUp_setBossMonster(PlayGrid[][] homeGrid, int gameSize){
+    private static void GameGridCommands_setBossMonster(PlayGrid[][] homeGrid, int gameSize){
         Random rand = new Random();
         
         if(gameSize == 1){ // 1 by 1 grid
@@ -97,7 +98,7 @@ public class GameSetUp extends PlayGrid{
         }
     }
 
-    private static void GameSetUp_setConditionals(PlayGrid[][] homeGrid, int gameSize){
+    private static void GameGridCommands_setConditionals(PlayGrid[][] homeGrid, int gameSize){
         for(int i = 0; i < gameSize; i++){
             for(int j = 0; j < gameSize; j++){
     
@@ -122,7 +123,7 @@ public class GameSetUp extends PlayGrid{
      * @param homeGrid the main grid :) 
      * @param gameSize size of the grid
      */
-    public static void GameSetUp_SetPlayGridToReady(PlayGrid[][] homeGrid, int gameSize){
+    public static void GameGridCommands_SetPlayGridToReady(PlayGrid[][] homeGrid, int gameSize){
 
         // Setting the game up
         for (int i = 0; i < gameSize; i++) {
@@ -131,10 +132,81 @@ public class GameSetUp extends PlayGrid{
             }
         }
 
-        GameSetUp_setConditionals(homeGrid, gameSize); // Sets all tiles to empty and what not :)
-        GameSetUp_setHomeLocation(homeGrid, gameSize);
-        GameSetUp_setRandomCastles(homeGrid, gameSize);
-        GameSetUp_setBossMonster(homeGrid, gameSize);
-        GameSetUp_setRandomTowns(homeGrid, gameSize);
+        GameGridCommands_setConditionals(homeGrid, gameSize); // Sets all tiles to empty and what not :)
+        GameGridCommands_setHomeLocation(homeGrid, gameSize);
+        GameGridCommands_setRandomCastles(homeGrid, gameSize);
+        GameGridCommands_setBossMonster(homeGrid, gameSize);
+        GameGridCommands_setRandomTowns(homeGrid, gameSize);
+    }
+
+    public void GameGridCommands_GoNorth(PlayGrid[][] homeGrid){
+        Point holderPoint = GameGridCommands_FindLocation(homeGrid);
+        int x = (int)holderPoint.getX();
+        int y = (int)holderPoint.getY();
+
+        if(homeGrid[x][y].getCanMoveSouth()){
+            homeGrid[x][y-1].setIsCurrentLocation(true);
+            homeGrid[x][y].setIsCurrentLocation(false);
+        }
+        else{
+            System.out.println("You are unable to move South.");
+        }
+    }
+
+    public void GameGridCommands_GoEast(PlayGrid[][] homeGrid){
+        Point holderPoint = GameGridCommands_FindLocation(homeGrid);
+        int x = (int)holderPoint.getX();
+        int y = (int)holderPoint.getY();
+
+        if(homeGrid[x][y].getCanMoveEast()){
+            homeGrid[x+1][y].setIsCurrentLocation(true);
+            homeGrid[x][y].setIsCurrentLocation(false);
+        }
+        else{
+            System.out.println("You are unable to move East.");
+        }
+    }
+
+    public void GameGridCommands_GoSouth(PlayGrid[][] homeGrid){
+        Point holderPoint = GameGridCommands_FindLocation(homeGrid);
+        int x = (int)holderPoint.getX();
+        int y = (int)holderPoint.getY();
+
+        if(homeGrid[x][y].getCanMoveSouth()){
+            homeGrid[x][y+1].setIsCurrentLocation(true);
+            homeGrid[x][y].setIsCurrentLocation(false);
+        }
+        else{
+            System.out.println("You are unable to move South.");
+        }
+    }
+
+    public void GameGridCommands_GoWest(PlayGrid[][] homeGrid){
+        Point holderPoint = GameGridCommands_FindLocation(homeGrid);
+        int x = (int)holderPoint.getX();
+        int y = (int)holderPoint.getY();
+
+        if(homeGrid[x][y].getCanMoveWest()){
+            homeGrid[x-1][y].setIsCurrentLocation(true);
+            homeGrid[x][y].setIsCurrentLocation(false);
+        }
+        else{
+            System.out.println("You are unable to move West.");
+        }
+    }
+
+    private Point GameGridCommands_FindLocation(PlayGrid[][] homeGrid){
+        Point temp = new Point();
+
+        for(int i = 0; i < homeGrid.length; i++){
+            for(int j = 0; i < homeGrid[i].length; j++){
+                if(homeGrid[i][j].getIsCurrentLocation()){
+                    temp.x = i;
+                    temp.y = j;
+                }
+            }
+        }
+
+        return temp;
     }
 }
