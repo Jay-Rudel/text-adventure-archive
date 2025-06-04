@@ -200,6 +200,7 @@ public class GameGridCommands extends PlayGrid{
 
         for(int i = 0; i < homeGrid.length; i++){
             for(int j = 0; j < homeGrid[i].length; j++){
+
                 if(homeGrid[i][j].getIsCurrentLocation()){
                     temp.x = i;
                     temp.y = j;
