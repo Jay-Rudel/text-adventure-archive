@@ -149,7 +149,7 @@ public class GameGridCommands extends PlayGrid{
             homeGrid[x][y].setIsCurrentLocation(false);
         }
         else{
-            System.out.println("You are unable to move South.");
+            System.out.println("You are unable to move North.");
         }
     }
 
@@ -198,15 +198,16 @@ public class GameGridCommands extends PlayGrid{
     private static Point GameGridCommands_FindLocation(PlayGrid[][] homeGrid){
         Point temp = new Point();
 
-        for(int i = 0; i < homeGrid.length; i++){
-            for(int j = 0; i < homeGrid[i].length; j++){
+        for(int i = 0; i < homeGrid.length - 1; i++){
+            for(int j = 0; j < homeGrid[i].length - 1; j++){
                 if(homeGrid[i][j].getIsCurrentLocation()){
                     temp.x = i;
                     temp.y = j;
+                    return temp;
                 }
             }
         }
 
-        return temp;
+        return null;
     }
 }
