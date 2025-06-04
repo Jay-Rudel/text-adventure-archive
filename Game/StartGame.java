@@ -1,10 +1,9 @@
 package Game;
 
-import Game.Types.*;
 import Game.InformationPrints.*;
 
 // The GameGrid Items
-import Game.GameGrid.GameSetUp;
+import Game.GameGrid.GameGridCommands;
 import Game.GameGrid.PlayGrid;
 
 // Player Items
@@ -39,7 +38,7 @@ public class StartGame {
 
         // Time to set up the player grid
         PlayGrid[][] playArea = new PlayGrid[gameSize][gameSize];
-        GameSetUp.GameSetUp_SetPlayGridToReady(playArea, gameSize);
+        GameGridCommands.GameGridCommands_SetPlayGridToReady(playArea, gameSize);
         
         if(useGUI){
             // TODO: Launch the GUI
@@ -57,19 +56,19 @@ public class StartGame {
             userInput = ConsoleReading();
             
             if(userInput == "n" || userInput == "north"){
-
+                GameGridCommands.GameGridCommands_GoNorth(playArea);
             }
 
             if(userInput == "e" || userInput == "east"){
-
+                GameGridCommands.GameGridCommands_GoEast(playArea);
             }
 
             if(userInput == "s" || userInput == "south"){
-
+                GameGridCommands.GameGridCommands_GoSouth(playArea);
             }
 
             if(userInput == "w" || userInput == "west"){
-
+                GameGridCommands.GameGridCommands_GoWest(playArea);
             }
 
 
@@ -107,21 +106,5 @@ public class StartGame {
         else{
             return;
         }
-    }
-
-    private void goNorth(){ // Up by one
-
-    }
-
-    private void goSouth(){ // Down by one
-
-    }
-
-    private void goEast(){ // Right by one
-
-    }
-
-    private void goWest(){ // Left by one
-
     }
 }
