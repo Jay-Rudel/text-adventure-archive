@@ -103,13 +103,13 @@ public class GameGridCommands extends PlayGrid{
             for(int j = 0; j < gameSize; j++){
     
                 if(i == 0){
-                    homeGrid[0][j].setCanMoveNorth(true);
+                    homeGrid[0][j].setCanMoveNorth(false);
                 }
                 if(i == gameSize - 1){
-                    homeGrid[i][j].setCanMoveSouth(true);;
+                    homeGrid[i][j].setCanMoveSouth(false);;
                 }
                 if(j == 0){
-                    homeGrid[i][0].setCanMoveWest(true);
+                    homeGrid[i][0].setCanMoveWest(false);
                 }
                 if(j == gameSize - 1){
                     homeGrid[i][j].setCanMoveEast(false);
@@ -144,8 +144,8 @@ public class GameGridCommands extends PlayGrid{
         int x = (int)holderPoint.getX();
         int y = (int)holderPoint.getY();
 
-        if(homeGrid[x][y].getCanMoveSouth()){
-            homeGrid[x][y-1].setIsCurrentLocation(true);
+        if(homeGrid[x][y].getCanMoveNorth()){
+            homeGrid[x-1][y].setIsCurrentLocation(true);
             homeGrid[x][y].setIsCurrentLocation(false);
         }
         else{
@@ -159,7 +159,7 @@ public class GameGridCommands extends PlayGrid{
         int y = (int)holderPoint.getY();
 
         if(homeGrid[x][y].getCanMoveEast()){
-            homeGrid[x+1][y].setIsCurrentLocation(true);
+            homeGrid[x][y+1].setIsCurrentLocation(true);
             homeGrid[x][y].setIsCurrentLocation(false);
         }
         else{
@@ -173,7 +173,7 @@ public class GameGridCommands extends PlayGrid{
         int y = (int)holderPoint.getY();
 
         if(homeGrid[x][y].getCanMoveSouth()){
-            homeGrid[x][y+1].setIsCurrentLocation(true);
+            homeGrid[x+1][y].setIsCurrentLocation(true);
             homeGrid[x][y].setIsCurrentLocation(false);
         }
         else{
@@ -187,7 +187,7 @@ public class GameGridCommands extends PlayGrid{
         int y = (int)holderPoint.getY();
 
         if(homeGrid[x][y].getCanMoveWest()){
-            homeGrid[x-1][y].setIsCurrentLocation(true);
+            homeGrid[x][y-1].setIsCurrentLocation(true);
             homeGrid[x][y].setIsCurrentLocation(false);
         }
         else{
@@ -198,8 +198,9 @@ public class GameGridCommands extends PlayGrid{
     private static Point GameGridCommands_FindLocation(PlayGrid[][] homeGrid){
         Point temp = new Point();
 
-        for(int i = 0; i < homeGrid.length - 1; i++){
-            for(int j = 0; j < homeGrid[i].length - 1; j++){
+        for(int i = 0; i < homeGrid.length; i++){
+            for(int j = 0; j < homeGrid[i].length; j++){
+
                 if(homeGrid[i][j].getIsCurrentLocation()){
                     temp.x = i;
                     temp.y = j;
