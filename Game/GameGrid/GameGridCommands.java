@@ -152,6 +152,9 @@ public class GameGridCommands extends PlayGrid{
 
         if(homeGrid[x][y].getCanMoveNorth()){
             homeGrid[x-1][y].setIsCurrentLocation(true);
+            homeGrid[x-1][y].setHasVisited(true);
+
+            // Removing old current location
             homeGrid[x][y].setIsCurrentLocation(false);
         }
         else{
@@ -166,6 +169,9 @@ public class GameGridCommands extends PlayGrid{
 
         if(homeGrid[x][y].getCanMoveEast()){
             homeGrid[x][y+1].setIsCurrentLocation(true);
+            homeGrid[x][y+1].setHasVisited(true);
+
+            // Removing old current location
             homeGrid[x][y].setIsCurrentLocation(false);
         }
         else{
@@ -180,6 +186,9 @@ public class GameGridCommands extends PlayGrid{
 
         if(homeGrid[x][y].getCanMoveSouth()){
             homeGrid[x+1][y].setIsCurrentLocation(true);
+            homeGrid[x+1][y].setHasVisited(true);
+
+            // Removing old current location
             homeGrid[x][y].setIsCurrentLocation(false);
         }
         else{
@@ -194,6 +203,9 @@ public class GameGridCommands extends PlayGrid{
 
         if(homeGrid[x][y].getCanMoveWest()){
             homeGrid[x][y-1].setIsCurrentLocation(true);
+            homeGrid[x][y-1].setHasVisited(true);
+
+            // Removing old current location
             homeGrid[x][y].setIsCurrentLocation(false);
         }
         else{
@@ -216,5 +228,13 @@ public class GameGridCommands extends PlayGrid{
         }
 
         return null;
+    }
+    
+    public static boolean GameGridCommands_CanEnter(PlayGrid[][] homeGrid){
+        boolean results = false;
+
+        
+
+        return results;
     }
 }

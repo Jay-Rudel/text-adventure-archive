@@ -50,7 +50,7 @@ public class StartGame {
         player.setPlayerName(playerName);
 
         while(!toQuit && player.getIsAlive() != false){
-
+            System.out.println("What would you like to do?");
             userInput = ConsoleReading();
             
             if(userInput.equals("n") || userInput.equals("north")){
@@ -75,6 +75,10 @@ public class StartGame {
             
             if(userInput.equals("print") && !useGUI){
                 InformationPrints.InformationPrints_PrintGameField(playArea);
+            }
+
+            if(userInput.equals("enter") && GameGridCommands_CanEnter(playArea)){
+                
             }
         }
 
