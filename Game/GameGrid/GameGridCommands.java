@@ -235,8 +235,19 @@ public class GameGridCommands extends PlayGrid{
     
     public static boolean GameGridCommands_CanEnter(PlayGrid[][] homeGrid){
         boolean results = false;
+        Point cords = GameGridCommands_FindLocation(homeGrid);
+        int x = (int)cords.getX();
+        int y = (int)cords.getY();
 
-
+        if(homeGrid[x][y].getIsBossTile()){
+            results = true;
+        }
+        else if(homeGrid[x][y].getIsCastleTile()){
+            results = true;
+        }
+        else if(homeGrid[x][y].getIsTownTile()){
+            results = true;
+        }
 
         return results;
     }

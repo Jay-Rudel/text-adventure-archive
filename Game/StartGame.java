@@ -77,8 +77,8 @@ public class StartGame {
                 InformationPrints.InformationPrints_PrintGameField(playArea);
             }
 
-            if(userInput.equals("enter") && GameGridCommands_CanEnter(playArea)){
-                
+            if(userInput.equals("enter") && GameGridCommands.GameGridCommands_CanEnter(playArea)){
+
             }
         }
 
