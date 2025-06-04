@@ -103,7 +103,7 @@ public class GameGridCommands extends PlayGrid{
     }
 
     private static void GameGridCommands_setConditionals(PlayGrid[][] homeGrid){
-        int gameSize = homeGrid.length
+        int gameSize = homeGrid.length;
         for(int i = 0; i < gameSize; i++){
             for(int j = 0; j < gameSize; j++){
     

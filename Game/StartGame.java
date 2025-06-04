@@ -94,8 +94,6 @@ public class StartGame {
      */
     private static String ConsoleReading(){
         String returnString = "";
-
-        System.out.println("Error testing");
         returnString = inputScanner.nextLine();
 
 
