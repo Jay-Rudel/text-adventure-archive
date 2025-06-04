@@ -103,13 +103,13 @@ public class GameGridCommands extends PlayGrid{
             for(int j = 0; j < gameSize; j++){
     
                 if(i == 0){
-                    homeGrid[0][j].setCanMoveNorth(true);
+                    homeGrid[0][j].setCanMoveNorth(false);
                 }
                 if(i == gameSize - 1){
-                    homeGrid[i][j].setCanMoveSouth(true);;
+                    homeGrid[i][j].setCanMoveSouth(false);;
                 }
                 if(j == 0){
-                    homeGrid[i][0].setCanMoveWest(true);
+                    homeGrid[i][0].setCanMoveWest(false);
                 }
                 if(j == gameSize - 1){
                     homeGrid[i][j].setCanMoveEast(false);
