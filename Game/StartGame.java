@@ -53,26 +53,27 @@ public class StartGame {
 
             userInput = ConsoleReading();
             
-            if(userInput == "n" || userInput == "north\n"){
+            if(userInput.equals("n") || userInput.equals("north")){
                 GameGridCommands.GameGridCommands_GoNorth(playArea);
             }
 
-            if(userInput == "e" || userInput == "east"){
+            if(userInput.equals("e") || userInput.equals("east")){
                 GameGridCommands.GameGridCommands_GoEast(playArea);
             }
 
-            if(userInput == "s" || userInput == "south"){
+            if(userInput.equals("s") || userInput.equals("south")){
                 GameGridCommands.GameGridCommands_GoSouth(playArea);
             }
 
-            if(userInput == "w" || userInput == "west"){
+            if(userInput.equals("w") || userInput.equals("west")){
                 GameGridCommands.GameGridCommands_GoWest(playArea);
             }
             
-            if(userInput == "quit"){
+            if(userInput.equals("quit")){
                 toQuit = true;
             }
-            else{
+            
+            if(userInput.equals("print") && !useGUI){
                 InformationPrints.InformationPrints_PrintGameField(playArea, gameSize);
             }
         }
