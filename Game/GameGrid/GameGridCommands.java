@@ -224,7 +224,7 @@ public class GameGridCommands extends PlayGrid{
         }
     }
 
-    private static Point GameGridCommands_FindLocation(PlayGrid[][] homeGrid){
+    public static Point GameGridCommands_FindLocation(PlayGrid[][] homeGrid){
         Point temp = new Point();
 
         for(int i = 0; i < homeGrid.length; i++){

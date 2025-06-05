@@ -10,6 +10,7 @@ import Game.GameGrid.PlayGrid;
 import Game.Player.Player;
 import Game.Player.PlayerCMDS;
 
+import java.awt.Point;
 // Default built in imports used
 import java.util.Scanner;
 
@@ -33,6 +34,7 @@ public class StartGame {
 
         System.out.print("Please enter the game size: ");
         int gameSize = inputScanner.nextInt();
+        String userInput = inputScanner.nextLine();
 
         // Time to set up the player grid
         PlayGrid[][] playArea = new PlayGrid[gameSize][gameSize];
@@ -43,7 +45,7 @@ public class StartGame {
         }
 
         boolean toQuit = false;
-        String userInput = "";
+        userInput = "";
 
         PlayerCMDS player = new PlayerCMDS(new Player());
 
@@ -78,7 +80,18 @@ public class StartGame {
             }
 
             if(userInput.equals("enter") && GameGridCommands.GameGridCommands_CanEnter(playArea)){
+                Point temp = GameGridCommands.GameGridCommands_FindLocation(playArea);
+                int x = (int)temp.getX();
+                int y = (int)temp.getY();
+                if(playArea[x][y].getIsTownTile()){
 
+                }
+                else if(playArea[x][y].getIsCastleTile()){
+
+                }
+                else if(playArea[x][y].getIsBossTile()){
+
+                }
             }
         }
 
