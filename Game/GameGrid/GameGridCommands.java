@@ -155,10 +155,12 @@ public class GameGridCommands extends PlayGrid{
 
         if(homeGrid[x][y].getCanMoveNorth()){
             homeGrid[x-1][y].setIsCurrentLocation(true);
-            homeGrid[x-1][y].setHasVisited(true);
 
             // Removing old current location
             homeGrid[x][y].setIsCurrentLocation(false);
+            GameGridCommands_FoundEnterableLocation(homeGrid);
+
+            homeGrid[x-1][y].setHasVisited(true);
         }
         else{
             System.out.println("You are unable to move North.");
@@ -172,10 +174,12 @@ public class GameGridCommands extends PlayGrid{
 
         if(homeGrid[x][y].getCanMoveEast()){
             homeGrid[x][y+1].setIsCurrentLocation(true);
-            homeGrid[x][y+1].setHasVisited(true);
 
             // Removing old current location
             homeGrid[x][y].setIsCurrentLocation(false);
+            GameGridCommands_FoundEnterableLocation(homeGrid);
+
+            homeGrid[x][y+1].setHasVisited(true);
         }
         else{
             System.out.println("You are unable to move East.");
@@ -189,10 +193,12 @@ public class GameGridCommands extends PlayGrid{
 
         if(homeGrid[x][y].getCanMoveSouth()){
             homeGrid[x+1][y].setIsCurrentLocation(true);
-            homeGrid[x+1][y].setHasVisited(true);
 
             // Removing old current location
             homeGrid[x][y].setIsCurrentLocation(false);
+            GameGridCommands_FoundEnterableLocation(homeGrid);
+
+            homeGrid[x+1][y].setHasVisited(true);
         }
         else{
             System.out.println("You are unable to move South.");
@@ -206,10 +212,12 @@ public class GameGridCommands extends PlayGrid{
 
         if(homeGrid[x][y].getCanMoveWest()){
             homeGrid[x][y-1].setIsCurrentLocation(true);
-            homeGrid[x][y-1].setHasVisited(true);
 
             // Removing old current location
             homeGrid[x][y].setIsCurrentLocation(false);
+            GameGridCommands_FoundEnterableLocation(homeGrid);
+
+            homeGrid[x][y-1].setHasVisited(true);
         }
         else{
             System.out.println("You are unable to move West.");
@@ -250,5 +258,23 @@ public class GameGridCommands extends PlayGrid{
         }
 
         return results;
+    }
+
+    private static void GameGridCommands_FoundEnterableLocation(PlayGrid[][] homeGrid){
+        Point cords = GameGridCommands_FindLocation(homeGrid);
+        int x = (int)cords.getX();
+        int y = (int)cords.getY();
+
+        if(homeGrid[x][y].getIsCurrentLocation() && !homeGrid[x][y].getHasVisited()){
+            if(homeGrid[x][y].getIsBossTile()){
+                System.out.println("You have found an enemy lair.");
+            }
+            else if(homeGrid[x][y].getIsTownTile()){
+                System.out.println("You have found a new town. Congrats.");
+            }
+            else if(homeGrid[x][y].getIsCastleTile()){
+                System.out.println("You have found a majestic castle. Wonder what secrets it holds?");
+            }
+        }
     }
 }
