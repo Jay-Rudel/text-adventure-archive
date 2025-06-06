@@ -7,8 +7,9 @@ public class SmithyLines {
     private static String dialogLeaves = "Smithy.leaves.";
     private static String dialogPur = "Smithy.purchase.";
     private static String dialogOut = "Smithy.backout.";
+    private static String dialogTemplate = "Smithy.template.";
 
-    public void SmithyLines_Greating(PlayerCMDS player){
+    public static void SmithyLines_Greating(PlayerCMDS player){
         DialogManager dm;
         SmithyRepLevel(player);
 
@@ -21,165 +22,42 @@ public class SmithyLines {
         }
     }
     
-    public void SmithyLines_Leaving(PlayerCMDS player){
+    public static void SmithyLines_Leaving(PlayerCMDS player){
         DialogManager dm;
-    
-        if(player.friendly.getLikableSmithyScore() > 100){ // Smithy likes you! good job!
-            try{
-                dm = new DialogManager("Smithy.leaves.favors");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.leaves.favors");
-            }
-        }
+        SmithyRepLevel(player);
 
-        else if(player.friendly.getLikableSmithyScore() >50){ // Smithy doesnt hate you but doesnt fully like you either
-            try{
-                dm = new DialogManager("Smithy.leaves.likes");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.leaves.likes");
-            }
+        try{
+            dm = new DialogManager(dialogLeaves);
+            System.out.println(dm.getRandomLine());
         }
-
-        else if(player.friendly.getLikableSmithyScore() > -50 && player.friendly.getLikableSmithyScore() < 50){ // Completely Neutral
-            try{
-                dm = new DialogManager("Smithy.leaves.neutral");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.leaves.neutral");
-            }
-        }
-
-        else if(player.friendly.getLikableSmithyScore() < -50){ // upset at the player but doesnt neccessarly want to kill you
-            try{
-                dm = new DialogManager("Smithy.leaves.dislikes");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.leaves.dislikes");
-            }
-        }
-
-        else if(player.friendly.getLikableSmithyScore() < -100){ // Smithy is pissed off with you
-            try{
-                dm = new DialogManager("Smithy.leaves.hates");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.leaves.hates");
-            }
+        catch(Exception e){
+            System.out.println("Error in : " + dialogLeaves);
         }
     }
     
-    public void SmithyLines_Purchase(PlayerCMDS player){
+    public static void SmithyLines_Purchase(PlayerCMDS player){
         DialogManager dm;
+        SmithyRepLevel(player);
 
-        if(player.friendly.getLikableSmithyScore() > 100){ // Smithy likes you! good job!
-            try{
-                dm = new DialogManager("Smithy.purchase.favors");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.purchase.favors");
-            }
+        try{
+            dm = new DialogManager(dialogPur);
+            System.out.println(dm.getRandomLine());
         }
-
-        else if(player.friendly.getLikableSmithyScore() >50){ // Smithy doesnt hate you but doesnt fully like you either
-            try{
-                dm = new DialogManager("Smithy.purchase.likes");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.purchase.likes");
-            }
-        }
-
-        else if(player.friendly.getLikableSmithyScore() > -50 && player.friendly.getLikableSmithyScore() < 50){ // Completely Neutral
-            try{
-                dm = new DialogManager("Smithy.purchase.neutral");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.purchase.neutral");
-            }
-        }
-        
-        else if(player.friendly.getLikableSmithyScore() < -50){ // upset at the player but doesnt neccessarly want to kill you
-            try{
-                dm = new DialogManager("Smithy.purchase.dislikes");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.purchase.dislikes");
-            }
-        }
-
-        else if(player.friendly.getLikableSmithyScore() < -100){ // Smithy is pissed off with you
-            try{
-                dm = new DialogManager("Smithy.purchase.hates");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.purchase.hates");
-            }
+        catch(Exception e){
+            System.out.println("Error in : " + dialogPur);
         }
     }
 
-    public void SmithyLines_Backout(PlayerCMDS player){
+    public static void SmithyLines_Backout(PlayerCMDS player){
         DialogManager dm;
+        SmithyRepLevel(player);
 
-        if(player.friendly.getLikableSmithyScore() > 100){ // Smithy likes you! good job!
-            try{
-                dm = new DialogManager("Smithy.backout.favors");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.backout.favors");
-            }
+        try{
+            dm = new DialogManager(dialogOut);
+            System.out.println(dm.getRandomLine());
         }
-
-        else if(player.friendly.getLikableSmithyScore() >50){ // Smithy doesnt hate you but doesnt fully like you either
-            try{
-                dm = new DialogManager("Smithy.backout.likes");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.backout.likes");
-            }
-        }
-
-        else if(player.friendly.getLikableSmithyScore() > -50 && player.friendly.getLikableSmithyScore() < 50){ // Completely Neutral
-            try{
-                dm = new DialogManager("Smithy.backout.neutral");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.backout.neutral");
-            }
-        }
-        
-        else if(player.friendly.getLikableSmithyScore() < -50){ // upset at the player but doesnt neccessarly want to kill you
-            try{
-                dm = new DialogManager("Smithy.backout.dislikes");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.backout.dislikes");
-            }
-        }
-
-        else if(player.friendly.getLikableSmithyScore() < -100){ // Smithy is pissed off with you
-            try{
-                dm = new DialogManager("Smithy.backout.hates");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.backout.hates");
-            }
+        catch(Exception e){
+            System.out.println("Error in : " + dialogOut);
         }
     }
 
@@ -187,19 +65,19 @@ public class SmithyLines {
         int annoyLevel = player.friendly.getLikableSmithyScore();
         String leftOvers = "";
 
-        if (annoyLevel > 100){
+        if (annoyLevel >= 100){
             leftOvers = "favors";
         }
-        else if(annoyLevel > 50){
+        else if(annoyLevel >= 50){
             leftOvers = "likes";
         }
         else if(annoyLevel > -50 && annoyLevel < 50){
             leftOvers = "neutral";
         }
-        else if(annoyLevel < -50){
+        else if(annoyLevel <= -50){
             leftOvers = "dislikes";
         }
-        else if(annoyLevel < -100){
+        else if(annoyLevel <= -100){
             leftOvers = "hates";
         }
         else{
@@ -210,7 +88,10 @@ public class SmithyLines {
         dialogLeaves += leftOvers;
         dialogOut += leftOvers;
         dialogPur += leftOvers;
+
+        dialogTemplate += leftOvers;
     }
+
     // =============================================================================== //
     
     /**
@@ -220,55 +101,14 @@ public class SmithyLines {
     @SuppressWarnings("unused")
     private void SmithyLines_Template(PlayerCMDS player){
         DialogManager dm;
+        SmithyRepLevel(player);
 
-        if(player.friendly.getLikableSmithyScore() > 100){ // Smithy likes you! good job!
-            try{
-                dm = new DialogManager("Smithy.template.favors");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.template.favors");
-            }
+        try{
+            dm = new DialogManager(dialogTemplate);
+            System.out.println(dm.getRandomLine());
         }
-
-        else if(player.friendly.getLikableSmithyScore() >50){ // Smithy doesnt hate you but doesnt fully like you either
-            try{
-                dm = new DialogManager("Smithy.template.likes");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.template.likes");
-            }
-        }
-
-        else if(player.friendly.getLikableSmithyScore() > -50 && player.friendly.getLikableSmithyScore() < 50){ // Completely Neutral
-            try{
-                dm = new DialogManager("Smithy.template.neutral");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.template.neutral");
-            }
-        }
-
-        else if(player.friendly.getLikableSmithyScore() < -50){ // upset at the player but doesnt neccessarly want to kill you
-            try{
-                dm = new DialogManager("Smithy.template.dislikes");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.template.dislikes");
-            }
-        }
-
-        else if(player.friendly.getLikableSmithyScore() < -100){ // Smithy is pissed off with you
-            try{
-                dm = new DialogManager("Smithy.template.hates");
-                System.out.println(dm.getRandomLine());
-            }
-            catch(Exception e){
-                System.out.println("Error Grabbing a random line. Category: Smithy.template.hates");
-            }
+        catch(Exception e){
+            System.out.println("Error in : " + dialogTemplate);
         }
     }
 }
