@@ -1,9 +1,10 @@
-package Game.Enemy;
+package Game.WorldInteractions;
 
 import Game.Types;
+import Game.Enemy.Enemy;
 import Game.Types.*;
 
-public class EnemyFight {
+public class EnemyContent {
     public void BossFight(Enemy boss){
 
     }

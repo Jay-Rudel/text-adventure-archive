@@ -87,7 +87,7 @@ public class StartGame {
 
                 }
                 else if(playArea[x][y].getIsCastleTile()){
-
+                    CastleContent.CastleLoop(player, inputScanner);
                 }
                 else if(playArea[x][y].getIsBossTile()){
 

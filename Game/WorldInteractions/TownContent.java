@@ -1,10 +1,10 @@
-package Game;
+package Game.WorldInteractions;
 import Game.Types.*;
 import Game.Content.ShopKeepLines;
 import Game.Content.SmithyLines;
 import Game.Player.Player;
 
-public class Shopping {
+public class TownContent {
     public void Shopping_buyGoodsMerchant(Player player){
         int annoyLevel = player.friendly.getLikableGoodsMercScore();
         String choice = "";

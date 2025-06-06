@@ -33,7 +33,7 @@ public class InformationPrints {
         System.out.println("\tHow many custom lines:");
         System.out.println("\tTotal lines of code: ");
         System.out.println("\tTotal number of commits: ");
-        System.out.println("\tTotal Number of MD files outside the readme: 2");
+        System.out.println("\tTotal Number of MD files outside the readme: 3");
         System.out.println("\t\tThese files are what has been worked on and what been completed as well as what could be added");
     }
 
