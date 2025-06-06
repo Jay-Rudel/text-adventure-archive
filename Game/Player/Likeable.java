@@ -10,6 +10,17 @@ public class Likeable {
     private double chanceOfPosSpread;
     private double chanceOfNegSpread;
 
+    public Likeable(){
+        this.king = 0;
+        this.goodsMerchants = 0;
+        this.smithy = 0;
+
+        this.narrator = 0;
+
+        this.chanceOfPosSpread = 0.3;
+        this.chanceOfNegSpread = 0.3;
+    }
+
 
     // Actual functions
     public void changeOfLikenessKing(int change){
