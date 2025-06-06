@@ -4,10 +4,10 @@
 
 ## Package Content
     -> DialogManager.java -> 6/2/2025
-    -> EnemyLines.java -> 6/3/2025
-    -> KingLines.java -> 6/3/2025
-    -> ShopKeepLines.java -> 6/3/2025
-    -> SmithyLines.java -> 6/3/2025
+    -> EnemyLines.java -> 6/3/2025 -> Updated 6/6/2025
+    -> KingLines.java -> 6/3/2025 -> Updated 6/6/2025
+    -> ShopKeepLines.java -> 6/3/2025 -> Updated 6/6/2025
+    -> SmithyLines.java -> 6/3/2025 -> Updated 6/6/2025
 
 ## Package Enemy
 ## Package GameGrid
