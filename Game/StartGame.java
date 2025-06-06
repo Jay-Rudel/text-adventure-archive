@@ -10,6 +10,7 @@ import Game.GameGrid.PlayGrid;
 import Game.Player.Player;
 import Game.Player.PlayerCMDS;
 
+import java.awt.Point;
 // Default built in imports used
 import java.util.Scanner;
 
@@ -33,24 +34,25 @@ public class StartGame {
 
         System.out.print("Please enter the game size: ");
         int gameSize = inputScanner.nextInt();
+        String userInput = inputScanner.nextLine();
 
         // Time to set up the player grid
         PlayGrid[][] playArea = new PlayGrid[gameSize][gameSize];
-        GameGridCommands.GameGridCommands_SetPlayGridToReady(playArea, gameSize);
+        GameGridCommands.GameGridCommands_SetPlayGridToReady(playArea);
         
         if(useGUI){
             // TODO: Launch the GUI
         }
 
         boolean toQuit = false;
-        String userInput = "";
+        userInput = "";
 
         PlayerCMDS player = new PlayerCMDS(new Player());
 
         player.setPlayerName(playerName);
 
         while(!toQuit && player.getIsAlive() != false){
-
+            System.out.println("What would you like to do?");
             userInput = ConsoleReading();
             
             if(userInput.equals("n") || userInput.equals("north")){
@@ -74,12 +76,27 @@ public class StartGame {
             }
             
             if(userInput.equals("print") && !useGUI){
-                InformationPrints.InformationPrints_PrintGameField(playArea, gameSize);
+                InformationPrints.InformationPrints_PrintGameField(playArea);
+            }
+
+            if(userInput.equals("enter") && GameGridCommands.GameGridCommands_CanEnter(playArea)){
+                Point temp = GameGridCommands.GameGridCommands_FindLocation(playArea);
+                int x = (int)temp.getX();
+                int y = (int)temp.getY();
+                if(playArea[x][y].getIsTownTile()){
+
+                }
+                else if(playArea[x][y].getIsCastleTile()){
+                    CastleContent.CastleLoop(player, inputScanner);
+                }
+                else if(playArea[x][y].getIsBossTile()){
+
+                }
             }
         }
 
         if(!useGUI){
-            InformationPrints.InformationPrints_PrintGameField(playArea, gameSize);
+            InformationPrints.InformationPrints_PrintGameField(playArea);
         }
         else{
             UpdateGUI();
@@ -94,8 +111,6 @@ public class StartGame {
      */
     private static String ConsoleReading(){
         String returnString = "";
-
-        System.out.println("Error testing");
         returnString = inputScanner.nextLine();
 
 

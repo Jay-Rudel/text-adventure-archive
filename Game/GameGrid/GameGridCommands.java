@@ -5,9 +5,10 @@ import java.awt.Point;
 
 public class GameGridCommands extends PlayGrid{
 
-    private static void GameGridCommands_setHomeLocation(PlayGrid[][] homeGrid, int gameSize){
+    private static void GameGridCommands_setHomeLocation(PlayGrid[][] homeGrid){
         // Want to set up the Starting location at the dead center of the board. with a few execeptions
         Random rand = new Random();
+        int gameSize = homeGrid.length;
         if(gameSize == 1){ // 1 by 1 grid
             homeGrid[0][0].setIsCurrentLocation(true);
         }
@@ -15,21 +16,25 @@ public class GameGridCommands extends PlayGrid{
             int spot = rand.nextInt(2);
             int spot2 = rand.nextInt(2);
             homeGrid[spot][spot2].setIsCurrentLocation(true);
+            homeGrid[spot][spot2].setHasVisited(true);
         }
         // odd number
         else if(gameSize % 2 == 1){
             //Find the center 
             int center = (gameSize - 1) / 2 + 1; // 5 - 1 = 4 / 2 = 2 + 1 = 3
             homeGrid[center-1][center-1].setIsCurrentLocation(true);
+            homeGrid[center-1][center-1].setHasVisited(true);
         }
         else{ // even number spawns you randomly
             int rand1 = rand.nextInt(gameSize);
             int rand2 = rand.nextInt(gameSize);
             homeGrid[rand1][rand2].setIsCurrentLocation(true);
+            homeGrid[rand1][rand2].setHasVisited(true);
         }  
     }
 
-    private static void GameGridCommands_setRandomCastles(PlayGrid[][] homeGrid, int gameSize){
+    private static void GameGridCommands_setRandomCastles(PlayGrid[][] homeGrid){
+        int gameSize = homeGrid.length;
         Random rand = new Random();
         if(gameSize == 1){ // 1 by 1 grid
             System.out.println("PlayGrid is too small to be able to add more items. No more space for a Castle.\n");
@@ -61,7 +66,8 @@ public class GameGridCommands extends PlayGrid{
      * Grid 3x3 = 1
      * Grid 5x5 = 2.77 rounded down so 2
      */
-    private static void GameGridCommands_setRandomTowns(PlayGrid[][] homeGrid, int gameSize){
+    private static void GameGridCommands_setRandomTowns(PlayGrid[][] homeGrid){
+        int gameSize = homeGrid.length;
         Random rand = new Random();
         
         if(gameSize == 1){ // 1 by 1 grid
@@ -83,7 +89,8 @@ public class GameGridCommands extends PlayGrid{
         }
     }
 
-    private static void GameGridCommands_setBossMonster(PlayGrid[][] homeGrid, int gameSize){
+    private static void GameGridCommands_setBossMonster(PlayGrid[][] homeGrid){
+        int gameSize = homeGrid.length;
         Random rand = new Random();
         
         if(gameSize == 1){ // 1 by 1 grid
@@ -98,7 +105,8 @@ public class GameGridCommands extends PlayGrid{
         }
     }
 
-    private static void GameGridCommands_setConditionals(PlayGrid[][] homeGrid, int gameSize){
+    private static void GameGridCommands_setConditionals(PlayGrid[][] homeGrid){
+        int gameSize = homeGrid.length;
         for(int i = 0; i < gameSize; i++){
             for(int j = 0; j < gameSize; j++){
     
@@ -123,7 +131,8 @@ public class GameGridCommands extends PlayGrid{
      * @param homeGrid the main grid :) 
      * @param gameSize size of the grid
      */
-    public static void GameGridCommands_SetPlayGridToReady(PlayGrid[][] homeGrid, int gameSize){
+    public static void GameGridCommands_SetPlayGridToReady(PlayGrid[][] homeGrid){
+        int gameSize = homeGrid.length;
 
         // Setting the game up
         for (int i = 0; i < gameSize; i++) {
@@ -132,11 +141,11 @@ public class GameGridCommands extends PlayGrid{
             }
         }
 
-        GameGridCommands_setConditionals(homeGrid, gameSize); // Sets all tiles to empty and what not :)
-        GameGridCommands_setHomeLocation(homeGrid, gameSize);
-        GameGridCommands_setRandomCastles(homeGrid, gameSize);
-        GameGridCommands_setBossMonster(homeGrid, gameSize);
-        GameGridCommands_setRandomTowns(homeGrid, gameSize);
+        GameGridCommands_setConditionals(homeGrid); // Sets all tiles to empty and what not :)
+        GameGridCommands_setHomeLocation(homeGrid);
+        GameGridCommands_setRandomCastles(homeGrid);
+        GameGridCommands_setBossMonster(homeGrid);
+        GameGridCommands_setRandomTowns(homeGrid);
     }
 
     public static void GameGridCommands_GoNorth(PlayGrid[][] homeGrid){
@@ -146,7 +155,12 @@ public class GameGridCommands extends PlayGrid{
 
         if(homeGrid[x][y].getCanMoveNorth()){
             homeGrid[x-1][y].setIsCurrentLocation(true);
+
+            // Removing old current location
             homeGrid[x][y].setIsCurrentLocation(false);
+            GameGridCommands_FoundEnterableLocation(homeGrid);
+
+            homeGrid[x-1][y].setHasVisited(true);
         }
         else{
             System.out.println("You are unable to move North.");
@@ -160,7 +174,12 @@ public class GameGridCommands extends PlayGrid{
 
         if(homeGrid[x][y].getCanMoveEast()){
             homeGrid[x][y+1].setIsCurrentLocation(true);
+
+            // Removing old current location
             homeGrid[x][y].setIsCurrentLocation(false);
+            GameGridCommands_FoundEnterableLocation(homeGrid);
+
+            homeGrid[x][y+1].setHasVisited(true);
         }
         else{
             System.out.println("You are unable to move East.");
@@ -174,7 +193,12 @@ public class GameGridCommands extends PlayGrid{
 
         if(homeGrid[x][y].getCanMoveSouth()){
             homeGrid[x+1][y].setIsCurrentLocation(true);
+
+            // Removing old current location
             homeGrid[x][y].setIsCurrentLocation(false);
+            GameGridCommands_FoundEnterableLocation(homeGrid);
+
+            homeGrid[x+1][y].setHasVisited(true);
         }
         else{
             System.out.println("You are unable to move South.");
@@ -188,14 +212,19 @@ public class GameGridCommands extends PlayGrid{
 
         if(homeGrid[x][y].getCanMoveWest()){
             homeGrid[x][y-1].setIsCurrentLocation(true);
+
+            // Removing old current location
             homeGrid[x][y].setIsCurrentLocation(false);
+            GameGridCommands_FoundEnterableLocation(homeGrid);
+
+            homeGrid[x][y-1].setHasVisited(true);
         }
         else{
             System.out.println("You are unable to move West.");
         }
     }
 
-    private static Point GameGridCommands_FindLocation(PlayGrid[][] homeGrid){
+    public static Point GameGridCommands_FindLocation(PlayGrid[][] homeGrid){
         Point temp = new Point();
 
         for(int i = 0; i < homeGrid.length; i++){
@@ -210,5 +239,42 @@ public class GameGridCommands extends PlayGrid{
         }
 
         return null;
+    }
+    
+    public static boolean GameGridCommands_CanEnter(PlayGrid[][] homeGrid){
+        boolean results = false;
+        Point cords = GameGridCommands_FindLocation(homeGrid);
+        int x = (int)cords.getX();
+        int y = (int)cords.getY();
+
+        if(homeGrid[x][y].getIsBossTile()){
+            results = true;
+        }
+        else if(homeGrid[x][y].getIsCastleTile()){
+            results = true;
+        }
+        else if(homeGrid[x][y].getIsTownTile()){
+            results = true;
+        }
+
+        return results;
+    }
+
+    private static void GameGridCommands_FoundEnterableLocation(PlayGrid[][] homeGrid){
+        Point cords = GameGridCommands_FindLocation(homeGrid);
+        int x = (int)cords.getX();
+        int y = (int)cords.getY();
+
+        if(homeGrid[x][y].getIsCurrentLocation() && !homeGrid[x][y].getHasVisited()){
+            if(homeGrid[x][y].getIsBossTile()){
+                System.out.println("You have found an enemy lair.");
+            }
+            else if(homeGrid[x][y].getIsTownTile()){
+                System.out.println("You have found a new town. Congrats.");
+            }
+            else if(homeGrid[x][y].getIsCastleTile()){
+                System.out.println("You have found a majestic castle. Wonder what secrets it holds?");
+            }
+        }
     }
 }

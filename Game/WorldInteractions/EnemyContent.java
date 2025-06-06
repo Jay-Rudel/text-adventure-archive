@@ -1,9 +1,13 @@
-package Game.Enemy;
+package Game.WorldInteractions;
 
-import Game.Types;
-import Game.Types.*;
+// Game imports
+import Game.Enemy.Enemy;
+import Game.Player.PlayerCMDS;
 
-public class EnemyFight {
+// Defualt imports
+import java.util.Scanner;
+
+public class EnemyContent {
     public void BossFight(Enemy boss){
 
     }

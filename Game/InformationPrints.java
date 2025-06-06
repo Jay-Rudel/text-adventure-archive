@@ -3,9 +3,9 @@ package Game;
 import Game.GameGrid.*;
 
 public class InformationPrints {
-    public static void InformationPrints_PrintGameField(PlayGrid homeGrid[][], int gameSize){
-        for(int i = 0; i < gameSize; i++){
-            for(int j = 0; j < gameSize; j++){
+    public static void InformationPrints_PrintGameField(PlayGrid homeGrid[][]){
+        for(int i = 0; i < homeGrid.length; i++){
+            for(int j = 0; j < homeGrid.length; j++){
                 if(homeGrid[i][j].getIsCurrentLocation()){
                     System.out.print("[x] ");
                 }
@@ -33,7 +33,7 @@ public class InformationPrints {
         System.out.println("\tHow many custom lines:");
         System.out.println("\tTotal lines of code: ");
         System.out.println("\tTotal number of commits: ");
-        System.out.println("\tTotal Number of MD files outside the readme: 2");
+        System.out.println("\tTotal Number of MD files outside the readme: 3");
         System.out.println("\t\tThese files are what has been worked on and what been completed as well as what could be added");
     }
 
