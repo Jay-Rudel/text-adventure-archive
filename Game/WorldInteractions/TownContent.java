@@ -1,11 +1,11 @@
 package Game.WorldInteractions;
-import Game.Types.*;
+
 import Game.Content.ShopKeepLines;
 import Game.Content.SmithyLines;
-import Game.Player.Player;
+import Game.Player.PlayerCMDS;
 
 public class TownContent {
-    public void Shopping_buyGoodsMerchant(Player player){
+    public void Shopping_buyGoodsMerchant(PlayerCMDS player){
         int annoyLevel = player.friendly.getLikableGoodsMercScore();
         String choice = "";
 
@@ -46,7 +46,7 @@ public class TownContent {
         }
     }
 
-    public void Shopping_buyFromSmithy(Player player){
+    public void Shopping_buyFromSmithy(PlayerCMDS player){
         int annoyLevel = player.friendly.getLikableSmithyScore();
         String choice = "";
     
@@ -86,7 +86,7 @@ public class TownContent {
         }
     }
 
-    public void Shopping_buyFromKing(Player player){
+    public void Shopping_buyFromKing(PlayerCMDS player){
 
     }
 }
