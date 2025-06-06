@@ -8,7 +8,7 @@ public class SmithyLines {
     private static String dialogPur = "Smithy.purchase.";
     private static String dialogOut = "Smithy.backout.";
 
-    public void SmithyLines_Greating(PlayerCMDS player){
+    public static void SmithyLines_Greating(PlayerCMDS player){
         DialogManager dm;
         SmithyRepLevel(player);
 
@@ -190,7 +190,7 @@ public class SmithyLines {
         if (annoyLevel > 100){
             leftOvers = "favors";
         }
-        else if(annoyLevel > 50){
+        else if(annoyLevel >= 50){
             leftOvers = "likes";
         }
         else if(annoyLevel > -50 && annoyLevel < 50){
@@ -210,6 +210,10 @@ public class SmithyLines {
         dialogLeaves += leftOvers;
         dialogOut += leftOvers;
         dialogPur += leftOvers;
+        System.out.println(dialogEnters);
+        System.out.println(dialogLeaves);
+        System.out.println(dialogOut);
+        System.out.println(dialogPur);
     }
     // =============================================================================== //
     

@@ -44,6 +44,7 @@ public class Player {
             this.xpNeeded = 1260; 
             this.currentXP = 0;
             this.rights = "none";
+            friendly = new Likeable();
         }
 
 // ===================================================== Setters
