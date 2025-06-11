@@ -331,74 +331,113 @@
     "ShopKeep":{
         "enters":{
             "favors":{
-                "size":"0",
+                "size":"5",
                 "lines":{
-                    "line1":{"text" : "temp"}
+                    "line1":{"text" : "Welcome back friend! The shop is always brighter when you walk in."},
+                    "line2":{"text" : "My favorite customer is back! Come on in. Just restocked in hopes you would be back."},
+                    "line3":{"text" : "You always honor my simple shop with your presence. Please take your time. Everything is at your disposal."},
+                    "line4":{"text" : "There you are! I just got a special shippment. Let me show you what just came in."},
+                    "line5":{"text" : "My friend! You live! Welcome back!"}
                 }
             },
 
             "likes":{
                 "size":"0",
                 "lines":{
-                    "line1":{"text" : "temp"}
+                    "line1":{"text" : "Perfect timing. Just got some high quality potions that came in."},
+                    "line2":{"text" : "Well, if it isnt one of my better customers. Take a look around."},
+                    "line3":{"text" : "Welcome! Always a pleasure to have you here."},
+                    "line4":{"text" : "Good to see you again. Take a look around. I think you will like the new product."},
+                    "line5":{"text" : "Glad to have you back. Feel free to browse."}
                 }
             },
 
             "neutral":{
-                "size":"0",
+                "size":"5",
                 "lines":{
-                    "line1":{"text" : "temp"}
+                    "line1":{"text" : "Welcome. If you need anything let me know."},
+                    "line2":{"text" : "Everything is marked as is. Holler if you have the coin."},
+                    "line3":{"text" : "Break it you buy it."},
+                    "line4":{"text" : "The prices are fair. Don't you think about trying to haggle."},
+                    "line5":{"text" : "Looking to buy or just browsing?"}
                 }
             },
 
             "dislikes":{
-                "size":"0",
+                "size":"5",
                 "lines":{
-                    "line1":{"text" : "temp"}
+                    "line1":{"text" : "What do you want today?"},
+                    "line2":{"text" : "Make it quick. I don't have all day."},
+                    "line3":{"text" : "I didn't expect to see you again. Try not to cause trouble today."},
+                    "line4":{"text" : "You will be buying something this time right?"},
+                    "line5":{"text" : "Keep those hands where i can see them."}
                 }
             },
 
             "hates":{
-                "size":"0",
+                "size":"5",
                 "lines":{
-                    "line1":{"text" : "temp"}
+                    "line1":{"text" : "Get in, and get out. Don't test me today."},
+                    "line2":{"text" : "You have some nerve showing your face back here."},
+                    "line3":{"text" : "Better buy something today."},
+                    "line4":{"text" : "Don't touch anything, or I will call the guards."},
+                    "line5":{"text" : "Touch anything, and you won't be able to pick up a sword."}
                 }
             }
         },
 
         "leaves":{
             "favors":{
-                "size":"0",
+                "size":"5",
                 "lines":{
-                    "line1":{"text" : "temp"}
+                    "line1":{"text" : "Take care out there! Come back anytime."},
+                    "line2":{"text" : "You are welcome anytime, friend."},
+                    "line3":{"text" : "See you again soon! Be safe!"},
+                    "line4":{"text" : "Safe travels! Good luck out there!"},
+                    "line5":{"text" : "Always good to see you. Come back anytime."}
                 }
             },
 
             "likes":{
-                "size":"0",
+                "size":"5",
                 "lines":{
-                    "line1":{"text" : "temp"}
+                    "line1":{"text" : "Come back if you ever need anything."},
+                    "line2":{"text" : "Hope you found everything you need."},
+                    "line3":{"text" : "I will see you around."},
+                    "line4":{"text" : "Don't be a stranger!"},
+                    "line5":{"text" : "Thanks for coming back. See you around."}
                 }
             },
 
             "neutral":{
-                "size":"0",
+                "size":"6",
                 "lines":{
-                    "line1":{"text" : "temp"}
+                    "line1":{"text" : "Later"},
+                    "line2":{"text" : "Come back if you have the coin."},
+                    "line3":{"text" : "Next!"},
+                    "line4":{"text" : "Bye."},
+                    "line5":{"text" : "Shop is open if you need something else."},
+                    "line6":{"text" : "Safe travels."}
                 }
             },
 
             "dislikes":{
-                "size":"0",
+                "size":"5",
                 "lines":{
-                    "line1":{"text" : "temp"}
+                    "line1":{"text" : "Come back when you have a better attitude."},
+                    "line2":{"text" : "Maybe dont cause so much trouble next time?"},
+                    "line3":{"text" : "Finally."},
+                    "line4":{"text" : "Just go."},
+                    "line5":{"text" : "Don't let the door hit you."}
                 }
             },
 
             "hates":{
-                "size":"0",
+                "size":"3",
                 "lines":{
-                    "line1":{"text" : "temp"}
+                    "line1":{"text" : "Get out."},
+                    "line2":{"text" : "Good riddance."},
+                    "line3":{"text" : "Don't think this means I trust you."}
                 }
             }
         },
@@ -445,6 +484,44 @@
                 "size":"0",
                 "lines":{
                     "line1":{"text" : "temp"}
+                }
+            },
+
+            "likes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "neutral":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "dislikes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "hates":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            }
+        },
+
+        "whatdo":{
+            "favors":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "Oh my good friend what would you like today?"},
+                    "line2":{"text" : ""}
                 }
             },
 

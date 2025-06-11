@@ -8,6 +8,7 @@ public class ShopKeepLines {
     private static String dialogPur = "ShopKeep.purchase.";
     private static String dialogOut = "ShopKeep.backout.";
     private static String dialogTemplate = "ShopKeep.template.";
+    private static String dialogWhatDo = "ShopKeep.whatdo.";
 
     public static void ShopKeeperLines_Greating(PlayerCMDS player){
         DialogManager dm;
@@ -61,6 +62,19 @@ public class ShopKeepLines {
         }
     }
 
+    private void ShopKeeperLines_WhatDo(PlayerCMDS player){
+        DialogManager dm;
+        ShopKeepRepLevel(player);
+
+        try{
+            dm = new DialogManager(dialogWhatDo);
+            System.out.println(dm.getRandomLine());
+        }
+        catch(Exception e){
+            System.out.println("Error in : " + dialogWhatDo);
+        }
+    }
+
     private static void ShopKeepRepLevel(PlayerCMDS player){
         int annoyLevel = player.friendly.getLikableSmithyScore();
         String leftOvers = "";
@@ -88,6 +102,7 @@ public class ShopKeepLines {
         dialogLeaves += leftOvers;
         dialogOut += leftOvers;
         dialogPur += leftOvers;
+        dialogWhatDo += leftOvers;
 
         dialogTemplate += leftOvers;
     }
