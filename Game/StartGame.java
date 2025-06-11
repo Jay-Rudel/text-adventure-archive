@@ -10,8 +10,12 @@ import Game.GameGrid.PlayGrid;
 import Game.Player.Player;
 import Game.Player.PlayerCMDS;
 
-import java.awt.Point;
+// World Interactions
+import Game.WorldInteractions.CastleContent;
+import Game.WorldInteractions.EnemyContent;
+
 // Default built in imports used
+import java.awt.Point;
 import java.util.Scanner;
 
 
@@ -90,7 +94,7 @@ public class StartGame {
                     CastleContent.CastleLoop(player, inputScanner);
                 }
                 else if(playArea[x][y].getIsBossTile()){
-
+                    EnemyContent.EnemyLoop(player, inputScanner);
                 }
             }
         }
