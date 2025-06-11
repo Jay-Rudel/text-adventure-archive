@@ -8,11 +8,15 @@ import Game.Player.PlayerCMDS;
 import java.util.Scanner;
 
 public class EnemyContent {
-    public void BossFight(Enemy boss){
+    public static void EnemyLoop(PlayerCMDS player, Scanner inputScanner){
+        
+    }
+
+    private void BossFight(Enemy boss){
 
     }
-    
-    public void enemyFight(Enemy enemy){
+
+    private void enemyFight(Enemy enemy){
         int type = enemy.getEnemyType();
         String choice;
     

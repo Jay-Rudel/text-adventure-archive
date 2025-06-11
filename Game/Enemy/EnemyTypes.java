@@ -1,29 +1,30 @@
 package Game.Enemy;
-import java.util.Random;
 
-import Game.Types;
-import Game.Types.*;
+// Game imports
+
+// Default imports
+import java.util.Random;
 
 public class EnemyTypes {
         
     /**
      * choice: if 0 then it will randomize
      */
-    void LowTier(Enemy newEnemy, int choice){
+    public void LowTier(Enemy newEnemy, int choice){
         newEnemy.setEnemyType(0);
     }
 
     /**
      * choice: if 0 then it will randomize
      */
-    void MidTier(Enemy newEnemy, int choice){
+    public void MidTier(Enemy newEnemy, int choice){
         newEnemy.setEnemyType(1);
     }
 
     /**
      * choice: if 0 then it will randomize
      */
-    void HighTier(Enemy newEnemy, int choice){
+    public void HighTier(Enemy newEnemy, int choice){
         newEnemy.setEnemyType(2);
     }
 
@@ -35,7 +36,7 @@ public class EnemyTypes {
      * 4: Naga
      * 5: Necramancer
      */
-    void bosses(Enemy newEnemy, int choice){
+    public void bosses(Enemy newEnemy, int choice){
         int randomNumber;
         Random rand = new Random();
         if(choice != 0){

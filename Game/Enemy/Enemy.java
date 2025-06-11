@@ -5,9 +5,19 @@ public class Enemy{
         private String enemyName;
         private int hp;
         private int damage;
-        private int type; //0: low, 1: mid, 2: high, 3: boss
+        private int type; //0: low, 1: mid, 2: high, 3: boss, 4: loading
         private double damageResistance;
         private String weakness;
+
+        public Enemy(){
+            this.isAlive = true;
+            this.enemyName = "";
+            this.hp = 0;
+            this.damage = 0;
+            this.type = 4;
+            this.damageResistance = 0;
+            this.weakness = "None";
+        }
 
         public void setIsEnemyAlive(boolean status){
             isAlive = status;
