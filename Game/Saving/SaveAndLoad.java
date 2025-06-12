@@ -1,14 +1,13 @@
 package Game.Saving;
 
-
-import Game.*;
 import Game.Player.PlayerCMDS;
 
 public class SaveAndLoad {
-    private PlayerCMDS player;
+    private static PlayerCMDS player;
+    private String Players = "players";
 
-    public void Saving(PlayerCMDS player){
-        FileChecker();
+    public static void Saving(PlayerCMDS player){
+        FileCreator();
 
         System.out.println("Saving to file. Please do not exit");
 
@@ -16,7 +15,7 @@ public class SaveAndLoad {
         
     }
 
-    public PlayerCMDS loading(String playerName){
+    public static PlayerCMDS loading(String playerName){
 
 
 
@@ -24,7 +23,28 @@ public class SaveAndLoad {
         return player;
     }
 
-    private void FileChecker(){
-        // TODO: Add the code to make sure the file is infact there if not create it
+    private static void FileCreator(){
+        if(FileChecker()){
+            return;
+        }
+        // Creates new files
+    }
+
+    /**
+     * 
+     * @return False if doesnt exist true if it does
+     */
+    private static boolean FileChecker(){
+        boolean results = false;
+
+
+
+        return results;
+    }
+
+    public static boolean returnIfCanLoad(){
+        boolean results = FileChecker();
+
+        return results;
     }
 }
