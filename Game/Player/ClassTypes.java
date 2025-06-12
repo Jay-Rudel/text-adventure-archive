@@ -1,4 +1,4 @@
-package Game.PlayerCMDS;
+package Game.Player;
 
 public class ClassTypes {
     public void Cleric(PlayerCMDS Cleric){
