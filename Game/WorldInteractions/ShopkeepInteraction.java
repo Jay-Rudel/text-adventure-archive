@@ -22,60 +22,24 @@ public class ShopkeepInteraction {
             if(userInput.equals("quit") || userInput.equals("leave")){
                 break;
             }
-            else{
-                continue;
-                switch(userInput){
-                    "shop":{
-
-                        break;
-                    }
-
-
-                    default:{
-                        System.out.println("That doesn't seem like an option here. Try again.");
-                        timesRepeat++;
+            else{ 
+                if(userInput.equals("?") || timesRepeat == 5){
+                    System.out.println("Options: browse, buy, leave");
+                    if(timesRepeat == 5){
+                        timesRepeat = 0;
+                        player.friendly.changeOfLikenessNarrator(-2);
                     }
                 }
-            }
-        }
-    }
+                else if(userInput.equals("browse")){
 
-    private void Shopping_buyGoodsMerchant(PlayerCMDS player){
-        int annoyLevel = player.friendly.getLikableGoodsMercScore();
-        String choice = "";
+                }
+                else if(userInput.equals("buy")){
 
-        if(annoyLevel > 0){
-            if(annoyLevel > 50){
-                while(choice != "leave"){
-            
                 }
-            }
-            else if(annoyLevel > 85){
-                while(choice != "leave"){
-            
-                }
-            }
-            else if(annoyLevel > 100){
-                while(choice != "leave"){
-            
-                }
-            }
-        }
-        else if(annoyLevel < 0){
-            if(annoyLevel < -50){
-                while(choice != "leave"){
-            
-                }
-            }
-            else if(annoyLevel < -85){
-                while(choice != "leave"){
-            
-                }
-            }
-            else if(annoyLevel < -100){
-                while(choice != "leave"){
-                    System.out.println("Well look who it is. What is it that you need today?\n");
-                    
+                else if(userInput.equals("leave"));
+                else{
+                    System.out.println("That doesn't seem like an option here. Try again.");
+                    timesRepeat++;
                 }
             }
         }

@@ -12,7 +12,16 @@ import java.util.Scanner;
 
 public class TownContent {
 
-    public void Shopping_buyFromKing(PlayerCMDS player){
+    public void TownContent(PlayerCMDS player, Scanner inputScanner){
+        // town calls
 
+    }
+
+    private void TownShop(){
+
+    }
+
+    private void TownSmithy(){
+        
     }
 }
