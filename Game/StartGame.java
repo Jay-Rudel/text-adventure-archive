@@ -14,6 +14,9 @@ import Game.Player.PlayerCMDS;
 import Game.WorldInteractions.CastleContent;
 import Game.WorldInteractions.EnemyContent;
 
+// Saving
+import Game.Saving.SaveAndLoad;
+
 // Default built in imports used
 import java.awt.Point;
 import java.util.Scanner;
@@ -31,12 +34,26 @@ public class StartGame {
     private static Scanner inputScanner;
 
     public static void main(String[] args) { //TODO: functionality to add GUI
+        boolean loadable = false;
+        String load;
+        String playerName; 
         inputScanner = new Scanner(System.in);
 
-        System.out.print("Please enter a username: ");
-        String playerName = inputScanner.nextLine();
+        if(SaveAndLoad.returnIfCanLoad()){
+            loadable = true;
+            System.out.print("Would you like to load a save? ");
+        }
+        if(loadable){
+            load = ConsoleYorN(inputScanner);
+            System.out.print("Please enter a saved username: ");
 
-        System.out.print("Please enter the game size: ");
+        }
+        else{
+            System.out.print("Please enter a username: ");
+            playerName = inputScanner.nextLine();
+        }
+
+        System.out.print("Please enter today's game size: ");
         int gameSize = inputScanner.nextInt();
         String userInput = inputScanner.nextLine();
 
@@ -106,6 +123,8 @@ public class StartGame {
             UpdateGUI();
         }
 
+        System.out.println("Would you like to save your game?");
+        userInput = ConsoleYorN(inputScanner);
         inputScanner.close();
     }
 
@@ -115,10 +134,35 @@ public class StartGame {
      */
     private static String ConsoleReading(){
         String returnString = "";
-        returnString = inputScanner.nextLine();
+        returnString = inputScanner.nextLine().toLowerCase();
 
 
 
+        return returnString;
+    }
+
+    /*
+     * Returns Yes or No
+     */
+    private static String ConsoleYorN(Scanner inputScanner){
+        String returnString = "";
+        boolean answered = false;
+        while(!answered){
+            returnString = inputScanner.nextLine().toLowerCase();
+            if(returnString.equals("n")){
+                returnString = "no";
+            }
+            else if (returnString.equals("y")){
+                returnString = "yes";
+            }
+
+            if(returnString.equals("no") || returnString.equals("yes")){
+                answered = true;
+            }
+            else{
+                System.out.println("That doesnt seem like a valid choice. Please say <Yes> or <No>.");
+            }
+        }
         return returnString;
     }
 
