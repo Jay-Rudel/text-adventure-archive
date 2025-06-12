@@ -1,29 +1,27 @@
-package Game.Player;
-
-import Game.Types.*;
+package Game.PlayerCMDS;
 
 public class ClassTypes {
-    public void Cleric(Player Cleric){
+    public void Cleric(PlayerCMDS Cleric){
 
     }
     
-    public void Rogue(Player rogue){
+    public void Rogue(PlayerCMDS rogue){
     
     }
     
-    public void Warlock(Player warlock){
+    public void Warlock(PlayerCMDS warlock){
     
     }
     
-    public void Knight(Player knight){
+    public void Knight(PlayerCMDS knight){
     
     }
     
-    public void Mage(Player mage){
+    public void Mage(PlayerCMDS mage){
     
     }
     
-    public void Healer(Player healer){
+    public void Healer(PlayerCMDS healer){
         
     }
 }
