@@ -76,19 +76,19 @@ public class StartGame {
             System.out.println("What would you like to do?");
             userInput = ConsoleReading();
             
-            if(userInput.equals("n") || userInput.equals("north")){
+            if(userInput.equals("north")){
                 GameGridCommands.GameGridCommands_GoNorth(playArea);
             }
 
-            if(userInput.equals("e") || userInput.equals("east")){
+            if(userInput.equals("east")){
                 GameGridCommands.GameGridCommands_GoEast(playArea);
             }
 
-            if(userInput.equals("s") || userInput.equals("south")){
+            if(userInput.equals("south")){
                 GameGridCommands.GameGridCommands_GoSouth(playArea);
             }
 
-            if(userInput.equals("w") || userInput.equals("west")){
+            if(userInput.equals("west")){
                 GameGridCommands.GameGridCommands_GoWest(playArea);
             }
             
@@ -139,9 +139,17 @@ public class StartGame {
      */
     private static String ConsoleReading(){
         String returnString = "";
-        returnString = inputScanner.nextLine().toLowerCase();
+        String[] ValidArray = {"north", "south", "east", "west", "?", "print", "enter", "quit"};
+        String[] lettersExpand = {"n", "s", "e", "w", "p", "q"}; // All these will be expanded into the ones above.
+        boolean validResult = false;
+        
+        while(!validResult){
+            returnString = inputScanner.nextLine().toLowerCase();
 
+            for(int i = 0; i < ValidArray.length; i++){
 
+            }
+        }
 
         return returnString;
     }
