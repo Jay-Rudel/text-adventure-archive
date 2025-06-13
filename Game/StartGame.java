@@ -74,7 +74,7 @@ public class StartGame {
 
         while(!toQuit && player.getIsAlive() != false){
             System.out.println("What would you like to do?");
-            userInput = ConsoleReading();
+            userInput = GameConsoleReading(inputScanner);
             
             if(userInput.equals("north")){
                 GameGridCommands.GameGridCommands_GoNorth(playArea);
@@ -137,7 +137,7 @@ public class StartGame {
      * Reads from the console line and removes hanging space
      * @returns Cut version of console line (input: "go north" returns: north);
      */
-    private static String ConsoleReading(Scanner inputScanner){
+    private static String GameConsoleReading(Scanner inputScanner){
         String returnString = "";
         String[] ValidArray = {"north", "south", "east", "west", "?", "print", "enter", "quit"};
         String[] lettersExpand = {"n", "s", "e", "w", "p", "q"}; // All these will be expanded into the ones above.
