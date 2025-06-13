@@ -137,7 +137,7 @@ public class StartGame {
      * Reads from the console line and removes hanging space
      * @returns Cut version of console line (input: "go north" returns: north);
      */
-    private static String ConsoleReading(){
+    private static String ConsoleReading(Scanner inputScanner){
         String returnString = "";
         String[] ValidArray = {"north", "south", "east", "west", "?", "print", "enter", "quit"};
         String[] lettersExpand = {"n", "s", "e", "w", "p", "q"}; // All these will be expanded into the ones above.
@@ -147,11 +147,45 @@ public class StartGame {
             returnString = inputScanner.nextLine().toLowerCase();
 
             for(int i = 0; i < ValidArray.length; i++){
-
+                if(returnString.equals(ValidArray[i])){
+                    validResult = true;
+                    break;
+                }
+                for(int j = 0; j < lettersExpand.length; j++){
+                    if(returnString.equals(lettersExpand[j])){
+                        returnString = ExpandString(returnString);
+                        break;
+                    }
+                }
             }
         }
 
         return returnString;
+    }
+
+    private static String ExpandString(String string){
+        String result = "";
+
+        if(string.equals("n")){
+            result = "north";
+        }
+        else if(string.equals("e")){
+            result = "east";
+        }
+        else if(string.equals("s")){
+            result = "south";
+        }
+        else if(string.equals("w")){
+            result = "west";
+        }
+        else if(string.equals("p")){
+            result = "print";
+        }
+        else if(string.equals("q")){
+            result = "quit";
+        }
+
+        return result;
     }
 
     /*
