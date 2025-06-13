@@ -35,8 +35,8 @@ public class StartGame {
 
     public static void main(String[] args) { //TODO: functionality to add GUI
         boolean loadable = false;
-        String load;
-        String playerName; 
+        String load = "";
+        String playerName = ""; 
         inputScanner = new Scanner(System.in);
 
         if(SaveAndLoad.returnIfCanLoad()){
@@ -114,17 +114,22 @@ public class StartGame {
                     EnemyContent.EnemyLoop(player, inputScanner);
                 }
             }
+
+            if(userInput.equals("?") && !useGUI){
+                System.out.println("Options: ");
+            }
+            else if(userInput.equals("?")){
+                System.out.println("Options: ");
+            }
         }
 
-        if(!useGUI){
-            InformationPrints.InformationPrints_PrintGameField(playArea);
-        }
-        else{
-            UpdateGUI();
-        }
-
+        // Final Question before quitting.
         System.out.println("Would you like to save your game?");
         userInput = ConsoleYorN(inputScanner);
+        if(userInput.equals("yes")){
+            SaveAndLoad.Saving(player);
+        }
+        // Potentially need to close the GUI file if open
         inputScanner.close();
     }
 
