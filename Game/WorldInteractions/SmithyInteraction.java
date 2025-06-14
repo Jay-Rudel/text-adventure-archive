@@ -9,7 +9,7 @@ import java.util.Scanner;
 
 public class SmithyInteraction {
 
-    public void SmithyLoop(PlayerCMDS player, Scanner inputScanner){
+    public static void SmithyLoop(PlayerCMDS player, Scanner inputScanner){
 
 
     }

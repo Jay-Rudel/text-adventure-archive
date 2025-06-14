@@ -8,7 +8,7 @@ import Game.Content.ShopKeepLines;
 import java.util.Scanner;
 
 public class ShopkeepInteraction {
-    public void ShopKeepLoop(PlayerCMDS player, Scanner inputScanner){
+    public static void ShopKeepLoop(PlayerCMDS player, Scanner inputScanner){
         String userInput = "";
         int narrAnnoyance = 0;
         int timesRepeat = 0;
