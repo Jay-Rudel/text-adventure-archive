@@ -46,7 +46,7 @@ public class ShopkeepInteraction {
     }
 
 
-    private String readConsole(Scanner inputScanner){
+    private static String readConsole(Scanner inputScanner){
         String results = "";
         String[] validOptions = {"browse", "buy", "leave", "?"};
         boolean validResult = false;
