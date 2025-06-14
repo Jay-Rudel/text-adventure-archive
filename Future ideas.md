@@ -6,3 +6,8 @@
 2. Castle
 * Military
 * Wealth
+
+3. Explorable Areas
+ -> Dungeons (enemy)
+ -> Towns
+ -> Castles
