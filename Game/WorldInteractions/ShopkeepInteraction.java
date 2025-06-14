@@ -31,10 +31,10 @@ public class ShopkeepInteraction {
                     }
                 }
                 else if(userInput.equals("browse")){
-
+                    timesRepeat = 0;
                 }
                 else if(userInput.equals("buy")){
-
+                    timesRepeat = 0;
                 }
                 else if(userInput.equals("leave"));
                 else{
@@ -45,9 +45,21 @@ public class ShopkeepInteraction {
         }
     }
 
+
     private String readConsole(Scanner inputScanner){
         String results = "";
+        String[] validOptions = {"browse", "buy", "leave", "?"};
+        boolean validResult = false;
 
+        while(!validResult){
+            results = inputScanner.nextLine();
+            for(int i = 0; i < validOptions.length; i++){
+                if(results.equals(validOptions[i])){
+                    validResult = true;
+                    break;
+                }
+            }
+        }
 
         return results;
     }
