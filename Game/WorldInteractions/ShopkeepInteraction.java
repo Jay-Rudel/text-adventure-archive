@@ -8,7 +8,7 @@ import Game.Content.ShopKeepLines;
 import java.util.Scanner;
 
 public class ShopkeepInteraction {
-    public static void ShopKeepLoop(PlayerCMDS player, Scanner inputScanner){
+    public static int ShopKeepLoop(PlayerCMDS player, Scanner inputScanner){
         String userInput = "";
         int narrAnnoyance = 0;
         int timesRepeat = 0;
@@ -16,10 +16,13 @@ public class ShopkeepInteraction {
         ShopKeepLines.ShopKeeperLines_Greating(player); // Welcome to the shop.
         ShopKeepLines.ShopKeeperLines_WhatDo(player); // What would you like to do today?
         
-        while(!userInput.equals("quit") || !userInput.equals("leave")){
+        while(!userInput.equals("quit") && !userInput.equals("leave")){
             userInput = readConsole(inputScanner);
 
-            if(userInput.equals("quit") || userInput.equals("leave")){
+            if(userInput.equals("quit")){
+                return 1;
+            }
+            else if(userInput.equals("leave")){
                 break;
             }
             else{ 
@@ -43,8 +46,8 @@ public class ShopkeepInteraction {
                 }
             }
         }
+        return 0;
     }
-
 
     private static String readConsole(Scanner inputScanner){
         String results = "";

@@ -13,7 +13,7 @@ import Game.Player.PlayerCMDS;
 // World Interactions
 import Game.WorldInteractions.CastleContent;
 import Game.WorldInteractions.EnemyContent;
-
+import Game.WorldInteractions.TownContent;
 // Saving
 import Game.Saving.SaveAndLoad;
 
@@ -37,6 +37,7 @@ public class StartGame {
         boolean loadable = false;
         String load = "";
         String playerName = ""; 
+        int validReturn = 2; // Valid Entry is 0 or 2, 1 is exit. 2 - is default;
         inputScanner = new Scanner(System.in);
 
         if(SaveAndLoad.returnIfCanLoad()){
@@ -94,6 +95,7 @@ public class StartGame {
             
             if(userInput.equals("quit")){
                 toQuit = true;
+                break;
             }
             
             if(userInput.equals("print") && !useGUI){
@@ -105,13 +107,22 @@ public class StartGame {
                 int x = (int)temp.getX();
                 int y = (int)temp.getY();
                 if(playArea[x][y].getIsTownTile()){
-
+                    validReturn = TownContent.TownContent(player, inputScanner);
+                    if(validReturn == 1){
+                        toQuit = true;    
+                    }
                 }
                 else if(playArea[x][y].getIsCastleTile()){
-                    CastleContent.CastleLoop(player, inputScanner);
+                    validReturn = CastleContent.CastleLoop(player, inputScanner);
+                    if(validReturn == 1){
+                        toQuit = true;    
+                    }
                 }
                 else if(playArea[x][y].getIsBossTile()){
-                    EnemyContent.EnemyLoop(player, inputScanner);
+                    validReturn = EnemyContent.EnemyLoop(player, inputScanner);
+                    if(validReturn == 1){
+                        toQuit = true;    
+                    }
                 }
             }
 

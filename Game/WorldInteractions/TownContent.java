@@ -18,10 +18,11 @@ import java.util.Scanner;
 
 public class TownContent {
 
-    public static void TownContent(PlayerCMDS player, Scanner inputScanner){
+    public static int TownContent(PlayerCMDS player, Scanner inputScanner){
         System.out.println("You have entered the town. What would you like to do?");
         String userInput = "";
         boolean inTown = true;
+        int validReturn = 2;
 
         while(inTown && !userInput.equals("quit")){
             userInput = townConsoleRead(inputScanner);
@@ -30,19 +31,27 @@ public class TownContent {
                 System.out.println("Options: ?, smithy, shop, leave, quit"); 
             }
             else if(userInput.equals("smithy")){
-                SmithyInteraction.SmithyLoop(player, inputScanner);
+                validReturn = SmithyInteraction.SmithyLoop(player, inputScanner);
+                if(validReturn == 1){
+                    return validReturn;
+                }
             }
             else if(userInput.equals("shop")){
-                ShopkeepInteraction.ShopKeepLoop(player, inputScanner);
+                validReturn = ShopkeepInteraction.ShopKeepLoop(player, inputScanner);
+                if(validReturn == 1){
+                    return validReturn;
+                }
             }
             else if(userInput.equals("leave")){
                 inTown = false;
                 break;
             }
             else if(userInput.equals("quit")){
-                // TODO: allow the entire program to exit any time quit happens.
+                return 1;
             }
         }
+        
+        return 0;
     }
 
     private static String townConsoleRead(Scanner inputScanner){
