@@ -22,7 +22,7 @@ public class TownContent {
         System.out.println("You have entered the town. What would you like to do?");
         String userInput = "";
         boolean inTown = true;
-        int validReturn = 2;
+        int validReturn = 0;
 
         while(inTown && !userInput.equals("quit")){
             userInput = townConsoleRead(inputScanner);
@@ -32,13 +32,13 @@ public class TownContent {
             }
             else if(userInput.equals("smithy")){
                 validReturn = SmithyInteraction.SmithyLoop(player, inputScanner);
-                if(validReturn == 1){
+                if(validReturn == -1){
                     return validReturn;
                 }
             }
             else if(userInput.equals("shop")){
                 validReturn = ShopkeepInteraction.ShopKeepLoop(player, inputScanner);
-                if(validReturn == 1){
+                if(validReturn == -1){
                     return validReturn;
                 }
             }
@@ -47,7 +47,7 @@ public class TownContent {
                 break;
             }
             else if(userInput.equals("quit")){
-                return 1;
+                return -1;
             }
         }
         

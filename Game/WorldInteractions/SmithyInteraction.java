@@ -9,9 +9,12 @@ import java.util.Scanner;
 
 public class SmithyInteraction {
 
-    public static void SmithyLoop(PlayerCMDS player, Scanner inputScanner){
+    public static int SmithyLoop(PlayerCMDS player, Scanner inputScanner){
+        int validReturn = 0;
 
 
+
+        return validReturn;
     }
 
     private static String readConsole(Scanner inputScanner){

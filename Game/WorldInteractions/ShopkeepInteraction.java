@@ -12,6 +12,7 @@ public class ShopkeepInteraction {
         String userInput = "";
         int narrAnnoyance = 0;
         int timesRepeat = 0;
+        int validReturn = 0;
 
         ShopKeepLines.ShopKeeperLines_Greating(player); // Welcome to the shop.
         ShopKeepLines.ShopKeeperLines_WhatDo(player); // What would you like to do today?
@@ -20,7 +21,7 @@ public class ShopkeepInteraction {
             userInput = readConsole(inputScanner);
 
             if(userInput.equals("quit")){
-                return 1;
+                return -1;
             }
             else if(userInput.equals("leave")){
                 break;
@@ -46,7 +47,7 @@ public class ShopkeepInteraction {
                 }
             }
         }
-        return 0;
+        return validReturn;
     }
 
     private static String readConsole(Scanner inputScanner){
