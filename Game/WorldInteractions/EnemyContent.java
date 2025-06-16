@@ -8,8 +8,12 @@ import Game.Player.PlayerCMDS;
 import java.util.Scanner;
 
 public class EnemyContent {
-    public static void EnemyLoop(PlayerCMDS player, Scanner inputScanner){
-        
+    public static int EnemyLoop(PlayerCMDS player, Scanner inputScanner){
+        int validReturn = 0;
+
+
+
+        return validReturn;
     }
 
     private void BossFight(Enemy boss){
