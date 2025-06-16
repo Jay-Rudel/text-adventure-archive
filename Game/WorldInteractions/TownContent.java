@@ -64,17 +64,4 @@ public class TownContent {
 
         return results;
     }
-
-    private static String townConsoleYorN(Scanner inputScanner){
-        String results = "";
-        boolean validResult = false;
-
-        String[] validStrings = {"?", "yes", "no", "quit"};
-        String[] validReducedStrings = {"n", "y"};
-
-        // while(){
-
-        // }
-        return results;
-    }
 }
