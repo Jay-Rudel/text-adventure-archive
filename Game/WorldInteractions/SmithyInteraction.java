@@ -10,10 +10,44 @@ import java.util.Scanner;
 public class SmithyInteraction {
 
     public static int SmithyLoop(PlayerCMDS player, Scanner inputScanner){
+        String userInput = "";
+        int narrAnnoyance = 0;
+        int timesRepeat = 0;
         int validReturn = 0;
 
+        SmithyLines.SmithyLines_Greating(player); // Welcome to the shop.
+        SmithyLines.SmithyLines_WhatDo(player); // What would you like to do today?
+        
+        while(!userInput.equals("quit") && !userInput.equals("leave")){
+            userInput = readConsole(inputScanner);
 
-
+            if(userInput.equals("quit")){
+                return -1;
+            }
+            else if(userInput.equals("leave")){
+                break;
+            }
+            else{ 
+                if(userInput.equals("?") || timesRepeat == 5){
+                    System.out.println("Options: browse, buy, leave");
+                    if(timesRepeat == 5){
+                        timesRepeat = 0;
+                        player.friendly.changeOfLikenessNarrator(-2);
+                    }
+                }
+                else if(userInput.equals("browse")){
+                    timesRepeat = 0;
+                }
+                else if(userInput.equals("buy")){
+                    timesRepeat = 0;
+                }
+                else if(userInput.equals("leave"));
+                else{
+                    System.out.println("That doesn't seem like an option here. Try again.");
+                    timesRepeat++;
+                }
+            }
+        }
         return validReturn;
     }
 
