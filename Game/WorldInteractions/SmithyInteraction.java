@@ -34,4 +34,17 @@ public class SmithyInteraction {
 
         return results;
     }
+
+    private static String SmithyConsoleYorN(Scanner inputScanner){
+        String results = "";
+        boolean validResult = false;
+
+        String[] validStrings = {"?", "yes", "no", "quit"};
+        String[] validReducedStrings = {"n", "y"};
+
+        // while(){
+
+        // }
+        return results;
+    }
 }
