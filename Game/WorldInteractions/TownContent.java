@@ -4,6 +4,7 @@ package Game.WorldInteractions;
     // Content
 import Game.Content.ShopKeepLines;
 import Game.Content.SmithyLines;
+import Game.Content.TownLines;
 
     // Player
 import Game.Player.PlayerCMDS;
@@ -11,7 +12,6 @@ import Game.Player.PlayerCMDS;
     // WorldInteractions
 import Game.WorldInteractions.SmithyInteraction;
 import Game.WorldInteractions.ShopkeepInteraction;
-
 
 // Default imports
 import java.util.Scanner;
