@@ -707,5 +707,51 @@
 
     "Narrator":{
 
+    },
+
+    "Castle":{
+        "Enter1st":{
+           "size":"0",
+            "lines":{
+                "line1":{"text" : "temp"}
+            } 
+        },
+
+        "Leave":{
+            "size":"0",
+            "lines":{
+                "line1":{"text" : "temp"}
+            }
+        },
+
+        "Enter2+":{
+            "size":"0",
+            "lines":{
+                "line1":{"text" : "temp"}
+            }
+        }
+    },
+
+    "Town":{
+        "Enter1st":{
+            "size":"0",
+            "lines":{
+                "line1":{"text" : "temp"}
+            }
+        },
+
+        "Leave":{
+            "size":"0",
+            "lines":{
+                "line1":{"text" : "temp"}
+            }
+        },
+
+        "Enter2+":{
+            "size":"0",
+            "lines":{
+                "line1":{"text" : "temp"}
+            }
+        }
     }
 }
