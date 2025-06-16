@@ -75,5 +75,6 @@ public class TownContent {
         // while(){
 
         // }
+        return results;
     }
 }
