@@ -67,4 +67,17 @@ public class ShopkeepInteraction {
 
         return results;
     }
+
+    private static String SKConsoleYorN(Scanner inputScanner){
+        String results = "";
+        boolean validResult = false;
+
+        String[] validStrings = {"?", "yes", "no", "quit"};
+        String[] validReducedStrings = {"n", "y"};
+
+        // while(){
+
+        // }
+        return results;
+    }
 }
