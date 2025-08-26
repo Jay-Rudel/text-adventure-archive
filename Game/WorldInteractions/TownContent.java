@@ -18,7 +18,7 @@ import java.util.Scanner;
 
 public class TownContent {
 
-    public static int TownContent(PlayerCMDS player, Scanner inputScanner){
+    public static int TownContentLoop(PlayerCMDS player, Scanner inputScanner){
         System.out.println("You have entered the town. What would you like to do?");
         String userInput = "";
         boolean inTown = true;
@@ -57,10 +57,17 @@ public class TownContent {
     private static String townConsoleRead(Scanner inputScanner){
         String results = "";
         boolean validResult = false;
-        String[] validStrings = {"?","smithy", "shop", "leave", "quit"};
+        String[] validStrings = {"?", "smithy", "shop", "leave", "quit"};
 
-
-
+        while(!validResult){
+            results = inputScanner.nextLine().toLowerCase();
+            for(int i = 0; i < validStrings.length; i++){
+                if(){
+                    validResult = true;
+                    break;
+                }
+            }
+        }
 
         return results;
     }

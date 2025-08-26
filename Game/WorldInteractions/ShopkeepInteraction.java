@@ -72,12 +72,24 @@ public class ShopkeepInteraction {
         String results = "";
         boolean validResult = false;
 
-        String[] validStrings = {"?", "yes", "no", "quit"};
+        String[] validStrings = {"?", "yes", "no", "quit", "n", "y"};
         String[] validReducedStrings = {"n", "y"};
+        String[] fixer = {"no", "yes"};
 
-        // while(){
+        while(!validResult){
+            results = inputScanner.nextLine();
+            for(int i = 0; i < validStrings.length; i++){
+                if(){
+                    validResult = true;
+                    if(validReducedStrings[i].equals(results)){
+                        results = fixer[i];
+                    }
+                    break;
+                }
+            }
+        // TODO: Fix this function to check to see and its valid and if not to fix it.
+        }
 
-        // }
         return results;
     }
 }

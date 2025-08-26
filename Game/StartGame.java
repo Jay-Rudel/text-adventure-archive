@@ -107,7 +107,7 @@ public class StartGame {
                 int x = (int)temp.getX();
                 int y = (int)temp.getY();
                 if(playArea[x][y].getIsTownTile()){
-                    validReturn = TownContent.TownContent(player, inputScanner);
+                    validReturn = TownContent.TownContentLoop(player, inputScanner);
                     if(validReturn == -1){
                         toQuit = true;    
                     }
