@@ -9,10 +9,11 @@ public class SaveAndLoad {
     public static void Saving(PlayerCMDS player){
         FileCreator();
 
-        System.out.println("Saving to file. Please do not exit");
+        System.out.println("Attempting to save to file. Please do not exit.");
 
         // In the new file we will save it as Name: XXXX Lvl: XX NextLvl: XX CurrXP: XX HP: XX MaxHP: XX etc...
         
+        System.out.println("File save complete. Thanks for playing.");
     }
 
     public static PlayerCMDS loading(String playerName){
