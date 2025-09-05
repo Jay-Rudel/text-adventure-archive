@@ -13,18 +13,21 @@ public class SmithyInteraction {
         String userInput = "";
         int narrAnnoyance = 0;
         int timesRepeat = 0;
+        int timesNonRepeat = 0;
         int validReturn = 0;
+        boolean inSmithy = true;
 
         SmithyLines.SmithyLines_Greating(player); // Welcome to the shop.
         SmithyLines.SmithyLines_WhatDo(player); // What would you like to do today?
         
-        while(!userInput.equals("quit") && !userInput.equals("leave")){
+        while(inSmithy){
             userInput = readConsole(inputScanner);
 
             if(userInput.equals("quit")){
                 return -1;
             }
             else if(userInput.equals("leave")){
+                inSmithy = false;
                 break;
             }
             else{ 
@@ -45,6 +48,7 @@ public class SmithyInteraction {
                 else{
                     System.out.println("That doesn't seem like an option here. Try again.");
                     timesRepeat++;
+                    timesNonRepeat= 0;
                 }
             }
         }
