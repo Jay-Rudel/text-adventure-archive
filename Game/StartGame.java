@@ -127,7 +127,13 @@ public class StartGame {
             }
 
             if(userInput.equals("?") && !useGUI){
-                System.out.println("Options: ");
+                System.out.println("Available options for the start board:");
+                    System.out.println("\tPrint -> Prints the game board for easy viewing");
+                    System.out.println("\tDirections: ");
+                        System.out.println("\t\tNorth -> Move character one space upward");
+                        System.out.println("\t\tEast -> Move character one space to the right");
+                        System.out.println("\t\tSouth -> Move character one space down");
+                        System.out.println("\t\tWest -> Move character one space to the left");
             }
             else if(userInput.equals("?")){
                 System.out.println("Options: ");
