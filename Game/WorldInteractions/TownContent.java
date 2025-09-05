@@ -24,7 +24,7 @@ public class TownContent {
         boolean inTown = true;
         int validReturn = 0;
 
-        while(inTown && !userInput.equals("quit")){
+        while(inTown){
             userInput = townConsoleRead(inputScanner);
 
             if(userInput.equals("?")){
@@ -51,7 +51,7 @@ public class TownContent {
             }
         }
         
-        return 0;
+        return validReturn;
     }
 
     private static String townConsoleRead(Scanner inputScanner){
