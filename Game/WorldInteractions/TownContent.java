@@ -62,7 +62,7 @@ public class TownContent {
         while(!validResult){
             results = inputScanner.nextLine().toLowerCase();
             for(int i = 0; i < validStrings.length; i++){
-                if(){
+                if(validStrings[i].equals(results)){
                     validResult = true;
                     break;
                 }
