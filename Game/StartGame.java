@@ -162,10 +162,13 @@ public class StartGame {
                     validResult = true;
                     break;
                 }
-                for(int j = 0; j < lettersExpand.length; j++){
-                    if(returnString.equals(lettersExpand[j])){
-                        returnString = ExpandString(returnString);
-                        break;
+                if(!validResult){
+                    for(int j = 0; j < lettersExpand.length; j++){
+                        if(returnString.equals(lettersExpand[j])){
+                            returnString = ExpandString(returnString);
+                            validResult = true;
+                            break;
+                        }
                     }
                 }
             }
