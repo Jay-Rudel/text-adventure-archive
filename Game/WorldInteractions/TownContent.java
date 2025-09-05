@@ -28,7 +28,12 @@ public class TownContent {
             userInput = townConsoleRead(inputScanner);
 
             if(userInput.equals("?")){
-                System.out.println("Options: ?, smithy, shop, leave, quit"); 
+                System.out.println("Here are the valid options inside of the Town:");
+                    System.out.println("\t? -> Will show this menu");
+                    System.out.println("\tSmithy -> Will enter the smithy");
+                    System.out.println("\tShop -> Will enter the shop");
+                    System.out.println("\tLeave -> Leave the town and continue on your quest ");
+                    System.out.println("\tQuit -> Quit the game fully.");
             }
             else if(userInput.equals("smithy")){
                 validReturn = SmithyInteraction.SmithyLoop(player, inputScanner);
