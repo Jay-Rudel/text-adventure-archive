@@ -1,9 +1,17 @@
 package Game.WorldInteractions;
 
 // Game imports
+    // Content
+import Game.Content.ShopKeepLines;
+import Game.Content.SmithyLines;
+import Game.Content.TownLines;
+
+    // Player
 import Game.Player.PlayerCMDS;
-// ShopKeepInteraction
-// SmithyInteraction
+
+    // WorldInteractions
+import Game.WorldInteractions.SmithyInteraction;
+import Game.WorldInteractions.ShopkeepInteraction;
 
 // Defualt imports
 import java.util.Scanner;
