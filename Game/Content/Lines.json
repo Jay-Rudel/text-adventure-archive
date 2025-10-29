@@ -702,6 +702,43 @@
                     "line1":{"text" : "temp"}
                 }
             }
+        },
+
+        "whatDo":{
+            "favors":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "likes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "neutral":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "dislikes":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            },
+
+            "hates":{
+                "size":"0",
+                "lines":{
+                    "line1":{"text" : "temp"}
+                }
+            }
         }
     },
 
