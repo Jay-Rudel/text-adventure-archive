@@ -8,6 +8,7 @@ public class SmithyLines {
     private static String dialogPur = "Smithy.purchase.";
     private static String dialogOut = "Smithy.backout.";
     private static String dialogTemplate = "Smithy.template.";
+    private static String dialogWhatDo = "Smithy.whatDo.";
 
     public static void SmithyLines_Greating(PlayerCMDS player){
         DialogManager dm;
@@ -61,6 +62,19 @@ public class SmithyLines {
         }
     }
 
+    public static void SmithyLines_WhatDo(PlayerCMDS player){
+        DialogManager dm;
+        SmithyRepLevel(player);
+
+        try{
+            dm = new DialogManager(dialogWhatDo);
+            System.out.println(dm.getRandomLine());
+        }
+        catch(Exception e){
+            System.out.println("Error in : " + dialogWhatDo);
+        }
+    }
+
     private static void SmithyRepLevel(PlayerCMDS player){
         int annoyLevel = player.friendly.getLikableSmithyScore();
         String leftOvers = "";
@@ -88,6 +102,7 @@ public class SmithyLines {
         dialogLeaves += leftOvers;
         dialogOut += leftOvers;
         dialogPur += leftOvers;
+        dialogWhatDo += leftOvers;
 
         dialogTemplate += leftOvers;
     }
@@ -99,7 +114,7 @@ public class SmithyLines {
      * On its own this function does nothing. You must change and provide things for it to work.
      */
     @SuppressWarnings("unused")
-    private void SmithyLines_Template(PlayerCMDS player){
+    private static void SmithyLines_Template(PlayerCMDS player){
         DialogManager dm;
         SmithyRepLevel(player);
 
