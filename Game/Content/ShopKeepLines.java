@@ -62,7 +62,7 @@ public class ShopKeepLines {
         }
     }
 
-    private void ShopKeeperLines_WhatDo(PlayerCMDS player){
+    public static void ShopKeeperLines_WhatDo(PlayerCMDS player){
         DialogManager dm;
         ShopKeepRepLevel(player);
 

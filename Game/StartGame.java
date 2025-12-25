@@ -55,6 +55,8 @@ public class StartGame {
         }
 
         System.out.print("Please enter today's game size: ");
+
+        //TODO: FIXME: add try catch block and fix if not inputed as a int
         int gameSize = inputScanner.nextInt();
         String userInput = inputScanner.nextLine();
 

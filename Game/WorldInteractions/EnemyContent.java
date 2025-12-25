@@ -6,6 +6,7 @@ import Game.Player.PlayerCMDS;
 
 // Defualt imports
 import java.util.Scanner;
+import java.util.Random;
 
 public class EnemyContent {
     public static int EnemyLoop(PlayerCMDS player, Scanner inputScanner){

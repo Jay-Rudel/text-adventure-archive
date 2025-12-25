@@ -25,7 +25,7 @@ public class CastleContent {
         int validReturn = 0;
 
         while(inCastle){
-
+            // TODO: ADD SCANNER
 
             if(userInput.equals("?")){
                 System.out.println("Here are the valid options inside of the castle:");
@@ -66,7 +66,7 @@ public class CastleContent {
     private static String CastleConsoleReader(Scanner inputScanner){
         String results = "";
 
-
+        // TODO: FIx the reader
 
 
         return results;
