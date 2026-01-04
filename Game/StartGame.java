@@ -55,9 +55,31 @@ public class StartGame {
         }
 
         System.out.print("Please enter today's game size: ");
+        int gameSize = -1; // Game size?
 
-        //TODO: FIXME: add try catch block and fix if not inputed as a int
-        int gameSize = inputScanner.nextInt();
+        boolean intVal = false;
+
+        while(intVal == false){
+            try{
+                gameSize = inputScanner.nextInt();
+                if(gameSize > 1){
+                    intVal = true; 
+                }
+            }
+            catch(Exception e){
+                inputScanner.nextLine();
+            }
+            
+            if(gameSize <= 0){
+                System.out.println("Please enter a positive integer.");
+                System.out.print("Please enter today's game size: ");
+            }
+
+            if(gameSize == 1){
+                System.out.println("Please choose a larger play grid.");
+            }
+        }
+
         String userInput = inputScanner.nextLine();
 
         // Time to set up the player grid
