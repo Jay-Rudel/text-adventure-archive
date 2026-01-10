@@ -10,6 +10,8 @@ public class ShopKeepLines {
     private static String dialogTemplate = "ShopKeep.template.";
     private static String dialogWhatDo = "ShopKeep.whatdo.";
 
+    private static int valTester = 0;
+
     public static void ShopKeeperLines_Greating(PlayerCMDS player){
         DialogManager dm;
         ShopKeepRepLevel(player);
@@ -77,34 +79,53 @@ public class ShopKeepLines {
 
     private static void ShopKeepRepLevel(PlayerCMDS player){
         int annoyLevel = player.friendly.getLikableSmithyScore();
-        String leftOvers = "";
 
-        if (annoyLevel >= 100){
-            leftOvers = "favors";
+        if(valTester == 0){
+            String leftOvers = "";
+
+            if (annoyLevel >= 100){
+                leftOvers = "favors";
+            }
+            else if(annoyLevel >= 50){
+                leftOvers = "likes";
+            }
+            else if(annoyLevel > -50 && annoyLevel < 50){
+                leftOvers = "neutral";
+            }
+            else if(annoyLevel <= -50){
+                leftOvers = "dislikes";
+            }
+            else if(annoyLevel <= -100){
+                leftOvers = "hates";
+            }
+            else{
+                System.out.println("Error applying annoy level : ShopKeep");
+            }
+        
+            dialogEnters += leftOvers;
+            dialogLeaves += leftOvers;
+            dialogOut += leftOvers;
+            dialogPur += leftOvers;
+            dialogWhatDo += leftOvers;
+
+            dialogTemplate += leftOvers;
+            valTester++;
         }
-        else if(annoyLevel >= 50){
-            leftOvers = "likes";
-        }
-        else if(annoyLevel > -50 && annoyLevel < 50){
-            leftOvers = "neutral";
-        }
-        else if(annoyLevel <= -50){
-            leftOvers = "dislikes";
-        }
-        else if(annoyLevel <= -100){
-            leftOvers = "hates";
+        else if(valTester > 3){
+            valTester = 0;
+
+            dialogEnters = "ShopKeep.enters.";
+            dialogLeaves = "ShopKeep.leaves.";
+            dialogPur = "ShopKeep.purchase.";
+            dialogOut = "ShopKeep.backout.";
+            dialogTemplate = "ShopKeep.template.";
+            dialogWhatDo = "ShopKeep.whatdo.";
+
+            ShopKeepRepLevel(player);
         }
         else{
-            System.out.println("Error applying annoy level : Smithy");
+            valTester++;
         }
-    
-        dialogEnters += leftOvers;
-        dialogLeaves += leftOvers;
-        dialogOut += leftOvers;
-        dialogPur += leftOvers;
-        dialogWhatDo += leftOvers;
-
-        dialogTemplate += leftOvers;
     }
 
     // =============================================================================== //

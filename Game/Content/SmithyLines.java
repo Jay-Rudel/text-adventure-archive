@@ -10,6 +10,8 @@ public class SmithyLines {
     private static String dialogTemplate = "Smithy.template.";
     private static String dialogWhatDo = "Smithy.whatDo.";
 
+    private static int valTester = 0;
+
     public static void SmithyLines_Greating(PlayerCMDS player){
         DialogManager dm;
         SmithyRepLevel(player);
@@ -77,34 +79,53 @@ public class SmithyLines {
 
     private static void SmithyRepLevel(PlayerCMDS player){
         int annoyLevel = player.friendly.getLikableSmithyScore();
-        String leftOvers = "";
 
-        if (annoyLevel >= 100){
-            leftOvers = "favors";
+        if(valTester == 0){
+            String leftOvers = "";
+
+            if (annoyLevel >= 100){
+                leftOvers = "favors";
+            }
+            else if(annoyLevel >= 50){
+                leftOvers = "likes";
+            }
+            else if(annoyLevel > -50 && annoyLevel < 50){
+                leftOvers = "neutral";
+            }
+            else if(annoyLevel <= -50){
+                leftOvers = "dislikes";
+            }
+            else if(annoyLevel <= -100){
+                leftOvers = "hates";
+            }
+            else{
+                System.out.println("Error applying annoy level : Smithy");
+            }
+        
+            dialogEnters += leftOvers;
+            dialogLeaves += leftOvers;
+            dialogOut += leftOvers;
+            dialogPur += leftOvers;
+            dialogWhatDo += leftOvers;
+
+            dialogTemplate += leftOvers;
+            valTester++;
         }
-        else if(annoyLevel >= 50){
-            leftOvers = "likes";
-        }
-        else if(annoyLevel > -50 && annoyLevel < 50){
-            leftOvers = "neutral";
-        }
-        else if(annoyLevel <= -50){
-            leftOvers = "dislikes";
-        }
-        else if(annoyLevel <= -100){
-            leftOvers = "hates";
+        else if(valTester > 3){
+            valTester = 0;
+
+            dialogEnters = "Smithy.enters.";
+            dialogLeaves = "Smithy.leaves.";
+            dialogPur = "Smithy.purchase.";
+            dialogOut = "Smithy.backout.";
+            dialogTemplate = "Smithy.template.";
+            dialogWhatDo = "Smithy.whatDo.";
+
+            SmithyRepLevel(player);
         }
         else{
-            System.out.println("Error applying annoy level : Smithy");
+            valTester++;
         }
-    
-        dialogEnters += leftOvers;
-        dialogLeaves += leftOvers;
-        dialogOut += leftOvers;
-        dialogPur += leftOvers;
-        dialogWhatDo += leftOvers;
-
-        dialogTemplate += leftOvers;
     }
 
     // =============================================================================== //

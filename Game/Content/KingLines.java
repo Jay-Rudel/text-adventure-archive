@@ -10,6 +10,8 @@ public class KingLines {
     private static String dialogLOQ = "KingLines.leaveonquest.";
     private static String dialogFQ = "KingLines.finishquest.";
     private static String dialogTemplate = "KingLines.template.";
+
+    private static int valTester = 0;
     
     /**
      * What the king will say when it enters the castle
@@ -114,35 +116,55 @@ public class KingLines {
 
     private static void KingRepLevel(PlayerCMDS player){
         int annoyLevel = player.friendly.getLikableSmithyScore();
-        String leftOvers = "";
 
-        if (annoyLevel >= 100){
-            leftOvers = "favors";
+        if(valTester == 0){
+            String leftOvers = "";
+
+            if (annoyLevel >= 100){
+                leftOvers = "favors";
+            }
+            else if(annoyLevel >= 50){
+                leftOvers = "likes";
+            }
+            else if(annoyLevel > -50 && annoyLevel < 50){
+                leftOvers = "neutral";
+            }
+            else if(annoyLevel <= -50){
+                leftOvers = "dislikes";
+            }
+            else if(annoyLevel <= -100){
+                leftOvers = "hates";
+            }
+            else{
+                System.out.println("Error applying annoy level : King");
+            }
+        
+            dialogEnters += leftOvers;
+            dialogLeaves += leftOvers;
+            dialogStartQuest += leftOvers;
+            dialogROQ += leftOvers;
+            dialogLOQ += leftOvers;
+            dialogFQ += leftOvers;
+
+            dialogTemplate += leftOvers;
+            valTester++;
         }
-        else if(annoyLevel >= 50){
-            leftOvers = "likes";
-        }
-        else if(annoyLevel > -50 && annoyLevel < 50){
-            leftOvers = "neutral";
-        }
-        else if(annoyLevel <= -50){
-            leftOvers = "dislikes";
-        }
-        else if(annoyLevel <= -100){
-            leftOvers = "hates";
+        else if(valTester > 3){
+            valTester = 0;
+
+            dialogEnters = "KingLines.greeting.";
+            dialogLeaves = "KingLines.leaving.";
+            dialogStartQuest = "KingLines.startquest.";
+            dialogROQ = "KingLines.returnonquest.";
+            dialogLOQ = "KingLines.leaveonquest.";
+            dialogFQ = "KingLines.finishquest.";
+            dialogTemplate = "KingLines.template.";
+
+            KingRepLevel(player);
         }
         else{
-            System.out.println("Error applying annoy level : Smithy");
+            valTester++;
         }
-    
-        dialogEnters += leftOvers;
-        dialogLeaves += leftOvers;
-        dialogStartQuest += leftOvers;
-        dialogROQ += leftOvers;
-        dialogLOQ += leftOvers;
-        dialogFQ += leftOvers;
-
-        dialogTemplate += leftOvers;
     }
 
     // ===============================================================================
