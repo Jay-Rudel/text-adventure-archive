@@ -19,13 +19,13 @@ import java.util.Scanner;
 public class CastleContent {
     // All methods here will include the scanner is how we read the Content.
     public static int CastleLoop(PlayerCMDS player, Scanner inputScanner){
-        System.out.println("You have entered the town. What would you like to do?");
+        System.out.println("You have entered the Castle. What would you like to do?");
         String userInput = "";
         boolean inCastle = true;
         int validReturn = 0;
 
         while(inCastle){
-            // TODO: ADD SCANNER
+            userInput = inputScanner.nextLine();
 
             if(userInput.equals("?")){
                 System.out.println("Here are the valid options inside of the castle:");
@@ -36,13 +36,13 @@ public class CastleContent {
                     System.out.println("\tLeave -> Leave the Castle and continue on your quest");
                     System.out.println("\tQuit -> Quit the game fully.");
             }
-            else if(userInput.equals("shop")){
+            else if(userInput.toLowerCase().equals("shop")){
                 validReturn = ShopkeepInteraction.ShopKeepLoop(player, inputScanner);
                 if(validReturn == -1){
                     return validReturn;
                 }
             }
-            else if(userInput.equals("smithy")){
+            else if(userInput.toLowerCase().equals("smithy")){
                 validReturn = SmithyInteraction.SmithyLoop(player, inputScanner);
                 if(validReturn == -1){
                     return validReturn;
@@ -51,11 +51,11 @@ public class CastleContent {
             // else if(userInput.equals("quest")){
                 
             // }
-            else if(userInput.equals("leave")){
+            else if(userInput.toLowerCase().equals("leave")){
                 inCastle = false;
                 break;
             }
-            else if(userInput.equals("quit")){
+            else if(userInput.toLowerCase().equals("quit")){
                 return -1;
             }
         }
