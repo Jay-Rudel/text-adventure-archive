@@ -12,6 +12,8 @@ public class SmithyLines {
 
     private static int valTester = 0;
 
+    // =============================================================================== //
+
     public static void SmithyLines_Greating(PlayerCMDS player){
         DialogManager dm;
         SmithyRepLevel(player);
@@ -76,6 +78,8 @@ public class SmithyLines {
             System.out.println("Error in : " + dialogWhatDo);
         }
     }
+
+    // =============================================================================== //
 
     private static void SmithyRepLevel(PlayerCMDS player){
         int annoyLevel = player.friendly.getLikableSmithyScore();

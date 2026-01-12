@@ -12,6 +12,8 @@ public class KingLines {
     private static String dialogTemplate = "KingLines.template.";
 
     private static int valTester = 0;
+
+    // =============================================================================== //
     
     /**
      * What the king will say when it enters the castle

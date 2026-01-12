@@ -12,6 +12,8 @@ public class ShopKeepLines {
 
     private static int valTester = 0;
 
+    // =============================================================================== //
+
     public static void ShopKeeperLines_Greating(PlayerCMDS player){
         DialogManager dm;
         ShopKeepRepLevel(player);
@@ -76,6 +78,8 @@ public class ShopKeepLines {
             System.out.println("Error in : " + dialogWhatDo);
         }
     }
+
+    // =============================================================================== //
 
     private static void ShopKeepRepLevel(PlayerCMDS player){
         int annoyLevel = player.friendly.getLikableSmithyScore();
