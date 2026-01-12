@@ -5,25 +5,29 @@ public class TownLines {
     private static String leave = "Town.Leave";
     private static String welcomeBack = "Town.Enter2+";
 
-    public static void FirstEnterOfTown(){
+    private static boolean enteredTown = false;
+
+    public static void EnteringTheTown(){
         DialogManager dm;
-        try{
+
+        if(!enteredTown){
+            try{
             dm = new DialogManager(firstEnter);
             System.out.println(dm.getRandomLine());
+            enteredTown = true;
+            }
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: " + firstEnter);
+            }
         }
-        catch(Exception e){
-            System.out.println("Error Grabbing a random line. Category: " + firstEnter);
-        }
-    }
-
-    public static void WelcomeBackToTown(){
-        DialogManager dm;
-        try{
-            dm = new DialogManager(welcomeBack);
-            System.out.println(dm.getRandomLine());
-        }
-        catch(Exception e){
-            System.out.println("Error Grabbing a random line. Category: " + welcomeBack);
+        else{
+            try{
+                dm = new DialogManager(welcomeBack);
+                System.out.println(dm.getRandomLine());
+            }
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: " + welcomeBack);
+            }
         }
     }
 

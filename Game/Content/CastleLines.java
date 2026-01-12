@@ -5,25 +5,29 @@ public class CastleLines {
     private static String leave = "Castle.Leave";
     private static String welcomeBack = "Castle.Enter2+";
 
+    private static boolean enteredCastle = false;
+
     public static void FirstEnterOfCastle(){
         DialogManager dm;
-        try{
-            dm = new DialogManager(firstEnter);
-            System.out.println(dm.getRandomLine());
-        }
-        catch(Exception e){
-            System.out.println("Error Grabbing a random line. Category: " + firstEnter);
-        }
-    }
 
-    public static void WelcomeBackToCastle(){
-        DialogManager dm;
-        try{
-            dm = new DialogManager(welcomeBack);
-            System.out.println(dm.getRandomLine());
+        if(!enteredCastle){
+            try{
+                dm = new DialogManager(firstEnter);
+                System.out.println(dm.getRandomLine());
+                enteredCastle = true;
+            }
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: " + firstEnter);
+            }
         }
-        catch(Exception e){
-            System.out.println("Error Grabbing a random line. Category: " + welcomeBack);
+        else{
+            try{
+                dm = new DialogManager(welcomeBack);
+                System.out.println(dm.getRandomLine());
+            }
+            catch(Exception e){
+                System.out.println("Error Grabbing a random line. Category: " + welcomeBack);
+            }
         }
     }
 
