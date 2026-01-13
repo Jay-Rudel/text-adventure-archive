@@ -31,7 +31,7 @@ public class InformationPrints {
         System.out.println("\tHow many files: 17");
         System.out.println("\t\tThere were a total of 14 files in c before being depricated and transfered to c");
         System.out.println("\tHow many custom lines:");
-        System.out.println("\tTotal lines of code: ");
+        System.out.println("\tTotal lines of code: 2726"); // as of 1/13/2026 10:26AM MST
         System.out.println("\tTotal number of commits: ");
         System.out.println("\tTotal Number of MD files outside the readme: 3");
         System.out.println("\t\tThese files are what has been worked on and what been completed as well as what could be added");
