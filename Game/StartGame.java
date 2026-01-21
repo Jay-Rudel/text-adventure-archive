@@ -158,7 +158,12 @@ public class StartGame {
                         System.out.println("\t\tEast -> Move character one space to the right");
                         System.out.println("\t\tSouth -> Move character one space down");
                         System.out.println("\t\tWest -> Move character one space to the left");
-            }
+                    System.out.println("\tEnter -> Enterable locations");
+                        System.out.println("\t\tCastles");
+                        System.out.println("\t\tTowns");
+                        System.out.println("\t\tDeep Forests");
+                        System.out.println("\t\tEnemy Lairs");
+            }   
             else if(userInput.equals("?")){
                 System.out.println("Options: ");
             }
