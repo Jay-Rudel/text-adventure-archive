@@ -2,17 +2,20 @@
     "KingLines":{
         "greeting":{
             "favors":{
-                "size" : "1",
+                "size" : "3",
                 "lines":{
-                    "line1":{"text" : "Ahh there you are! My day just keeps getting brighter!"}
+                    "line1":{"text" : "Ahh there you are! My day just keeps getting brighter!"},
+                    "line2":{"text" : "The Kingdom's Protector is back! Welcome back."},
+                    "line3":{"text" : "Welcome... Oh my friend! Welcome back! The kingdom missed you."}
                 }
             },
 
             "likes":{
-                "size" : "2",
+                "size" : "3",
                 "lines":{
                     "line1":{"text" : "The line you walk is thin, yet you have kept your balance. Good work."},
-                    "line2":{"text" : "You have proven worthy. Let us see if you keep doing so."}
+                    "line2":{"text" : "You have proven worthy. Let us see if you keep doing so."},
+                    "line3":{"text" : "Proven worthy you have. Does it stick, only time will tell."}
                 }
             },
 
@@ -29,9 +32,10 @@
             },
 
             "dislikes":{
-                "size" : "1",
+                "size" : "2",
                 "lines":{
-                    "line1":{"text" : ""}
+                    "line1":{"text" : "Ugh. Your back. What do you need."},
+                    "line2":{"text" : "Yes I see you. What can the busiest man do for you?"}
                 }
             },
 
@@ -748,9 +752,11 @@
 
     "Castle":{
         "Enter1st":{
-           "size":"0",
+           "size":"3",
             "lines":{
-                "line1":{"text" : "temp"}
+                "line1":{"text" : "Welcome to the castle. We will assist you shortly."},
+                "line2":{"text" : "Welcome. How may the servents of the king assist you today?"},
+                "line3":{"text" : "Sorry we are all very busy, if you take a seat we will get to help you soon!"}
             } 
         },
 
@@ -762,9 +768,11 @@
         },
 
         "Enter2+":{
-            "size":"0",
+            "size":"3",
             "lines":{
-                "line1":{"text" : "temp"}
+                "line1":{"text" : "Welcome back! Glad you made it safe."},
+                "line2":{"text" : "We see you made it back safely! That pleases us greatly."},
+                "line3":{"text" : "Wow! Look at you adventurer! Making it back safely.."}
             }
         }
     },

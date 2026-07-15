@@ -14,13 +14,16 @@ import Game.Player.PlayerCMDS;
 import Game.WorldInteractions.CastleContent;
 import Game.WorldInteractions.EnemyContent;
 import Game.WorldInteractions.TownContent;
+
 // Saving
 import Game.Saving.SaveAndLoad;
+
+// Utilities
+import Game.utils.*;
 
 // Default built in imports used
 import java.awt.Point;
 import java.util.Scanner;
-
 
 /**
  * This is the Launcher for the entire text based game. 
@@ -30,24 +33,22 @@ import java.util.Scanner;
  */
 public class StartGame {
     private static boolean useGUI = false;
-    private String rights = "none"; // Unused unless in dev branch.
     private static Scanner inputScanner;
 
     public static void main(String[] args) { //TODO: functionality to add GUI
-        boolean loadable = false;
         String load = "";
         String playerName = ""; 
-        int validReturn = 0; // Valid Entry is 0+, 1 is exit. 0 - is default;
+        int validReturn = 0; // Valid Entry is 0 or 1 - 1 is exit. 0 - is default;
         inputScanner = new Scanner(System.in);
 
         if(SaveAndLoad.returnIfCanLoad()){
-            loadable = true;
             System.out.print("Would you like to load a save? ");
+            load = Readers.readersYesNo(inputScanner);
         }
-        if(loadable){
-            load = ConsoleYorN(inputScanner);
-            System.out.print("Please enter a saved username: ");
 
+        if(load.equalsIgnoreCase("yes")){
+            System.out.print("Please enter a saved username: ");
+            //TODO: Add the loadable logic call here.
         }
         else{
             System.out.print("Please enter a username: ");
@@ -55,10 +56,11 @@ public class StartGame {
         }
 
         System.out.print("Please enter today's game size: ");
-        int gameSize = -1; // Game size?
+        int gameSize = -1;
 
         boolean intVal = false;
 
+        // Value check of the game Size
         while(intVal == false){
             try{
                 gameSize = inputScanner.nextInt();
@@ -99,7 +101,7 @@ public class StartGame {
 
         while(!toQuit && player.getIsAlive() != false){
             System.out.println("What would you like to do?");
-            userInput = GameConsoleReading(inputScanner);
+            userInput = Readers.gameReader(inputScanner);
             
             if(userInput.equals("north")){
                 GameGridCommands.GameGridCommands_GoNorth(playArea);
@@ -171,95 +173,12 @@ public class StartGame {
 
         // Final Question before quitting.
         System.out.println("Would you like to save your game?");
-        userInput = ConsoleYorN(inputScanner);
+        userInput = Readers.readersYesNo(inputScanner);
         if(userInput.equals("yes")){
             SaveAndLoad.Saving(player);
         }
         // Potentially need to close the GUI file if open
         inputScanner.close();
-    }
-
-    /**
-     * Reads from the console line and removes hanging space
-     * @returns Cut version of console line (input: "go north" returns: north);
-     */
-    private static String GameConsoleReading(Scanner inputScanner){
-        String returnString = "";
-        String[] ValidArray = {"north", "south", "east", "west", "?", "print", "enter", "quit"};
-        String[] lettersExpand = {"n", "s", "e", "w", "p", "q"}; // All these will be expanded into the ones above.
-        boolean validResult = false;
-        
-        while(!validResult){
-            returnString = inputScanner.nextLine().toLowerCase();
-
-            for(int i = 0; i < ValidArray.length; i++){
-                if(returnString.equals(ValidArray[i])){
-                    validResult = true;
-                    break;
-                }
-                if(!validResult){
-                    for(int j = 0; j < lettersExpand.length; j++){
-                        if(returnString.equals(lettersExpand[j])){
-                            returnString = ExpandString(returnString);
-                            validResult = true;
-                            break;
-                        }
-                    }
-                }
-            }
-        }
-
-        return returnString;
-    }
-
-    private static String ExpandString(String string){
-        String result = "";
-
-        if(string.equals("n")){
-            result = "north";
-        }
-        else if(string.equals("e")){
-            result = "east";
-        }
-        else if(string.equals("s")){
-            result = "south";
-        }
-        else if(string.equals("w")){
-            result = "west";
-        }
-        else if(string.equals("p")){
-            result = "print";
-        }
-        else if(string.equals("q")){
-            result = "quit";
-        }
-
-        return result;
-    }
-
-    /*
-     * Returns Yes or No
-     */
-    private static String ConsoleYorN(Scanner inputScanner){
-        String returnString = "";
-        boolean answered = false;
-        while(!answered){
-            returnString = inputScanner.nextLine().toLowerCase();
-            if(returnString.equals("n")){
-                returnString = "no";
-            }
-            else if (returnString.equals("y")){
-                returnString = "yes";
-            }
-
-            if(returnString.equals("no") || returnString.equals("yes")){
-                answered = true;
-            }
-            else{
-                System.out.println("That doesnt seem like a valid choice. Please say <Yes> or <No>.");
-            }
-        }
-        return returnString;
     }
 
     private static void UpdateGUI(){
